@@ -1,0 +1,42 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/0/05/Raikichi_basic_Attack.gif/revision/latest?cb=20250627030557"
+        ],
+        "name": "Thunder Dial",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/6/6b/Icon_ability_Raikichi_runes.png/revision/latest?cb=20250624184730"
+        ],
+        "description": {
+            "general": "By attacking his opponent, Raikichi charges his bracelets with Sparks ; he needs 3 Sparks to use a Stunt and 6 Sparks to use an amplified Stunt . Raikichi spends all of his Sparks at once.",
+            "detailed": "With Breath Control talent, Non-amplified Stunt uses up 3 Sparks instead of all of them.\nWith One, Two, Six! talent, The last attack in the series, that brought Raikichi his 6th Spark, pushes his opponent away."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/2/2c/Raikichi_Heavy_Attack_stunt.gif/revision/latest?cb=20250627033130",
+            "https://static.wikia.nocookie.net/shadowfight/images/b/b2/Raikichi_shield_Amplified.gif/revision/latest?cb=20250627033547"
+        ],
+        "name": "Stunts to Dazzle Them",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/9/9c/Icon_ability_Raikichi_abilities.png/revision/latest?cb=20250624184731"
+        ],
+        "description": {
+            "general": "Raikichi can use 2 Stunts : Electric Field temporarily absorbs a portion of incoming damage. Amplified Field absorbs all damage and also pushes back the opponent, interrupting their attack. Dash propels Raikichi forward during his weapon attack. Amplified Dash increases his damage and breaks opponent's block.",
+            "detailed": "With Stable Field talent, The duration of the Electric Field is increased.\nWith Sparkling Duel talent, While Electric Field is active, Raikichi receives Sparks from opponent's attacks.\nWith Through Gritted Teeth talent, After taking fatal damage, Raikichi activates an amplified Electric Field.\nWith Cool Talent talent, Raikichi can use Dash while attacking with his legs."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/8/85/Raikichi_Overload_state.gif/revision/latest?cb=20250627033654"
+        ],
+        "name": "Lightning Hyotan",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/a/a3/Icon_ability_Raikichi_overcharge.png/revision/latest?cb=20250624184733"
+        ],
+        "description": {
+            "general": "By performing Stunts , Raikichi fills his Overload bar. In the Overload state, Raikichi is protected by an Electric Field , and the number of Sparks cannot drop below 3.",
+            "detailed": "With Sprinter talent, Raikichi needs to perform fewer Stunts to enter Overload.\nWith Athlete Reflex talent, When Raikichi's health drops below 20%, he enters Overload.\nWith Champion's Thrill talent, The more full the Overload bar is, the more damage Raikichi deals. Raikichi deals maximum damage when Overloaded."
+        }
+    }
+]

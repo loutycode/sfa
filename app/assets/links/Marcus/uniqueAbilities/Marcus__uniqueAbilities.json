@@ -1,0 +1,30 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/4/41/Marcus_ability_through_the_glitch.gif/revision/latest?cb=20250801070855"
+        ],
+        "name": "Through the Glitch",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/b/b3/Icon_ability_Marcus_01.png/revision/latest?cb=20230927180725"
+        ],
+        "description": {
+            "general": "Marcus can temporarily enter a Glitch state. In this state, his weapon attacks and shadow abilities become faster and more dangerous.",
+            "detailed": "With Stable Instability talent, Marcus remains in Glitch state for longer.\nWith Loop Retreat talent, When entering Glitch state, Marcus teleports backward.\nWith Glitch-Block talent, When Marcus enters Glitch state, his next weapon attack will break through the opponent's block.\nWith Power Through Pain talent, The first time you enter Glitch state, Marcus' random attribute is enhanced. Each subsequent entry into the Glitch state further enhances this attribute."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/0/0a/Marcus_Unstoppable_Will.gif/revision/latest?cb=20250804005540",
+            "https://static.wikia.nocookie.net/shadowfight/images/0/01/Marcus_Unstoppable_Will_2.gif/revision/latest?cb=20250804005656"
+        ],
+        "name": "Unstoppable Will (Appears after the second talent is chosen.)",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/2/2e/Icon_ability_Marcus_02_1_boom.png/revision/latest?cb=20250804151444",
+            "https://static.wikia.nocookie.net/shadowfight/images/0/03/Marcus_02.png/revision/latest?cb=20250804151623"
+        ],
+        "description": {
+            "general": "Marcus can enter a state of Invincibility , in which he takes no damage and no enemy attack is able to interrupt his actions.",
+            "detailed": "With Shadow Lord talent, When dealing shadow damage with a weapon or shadow ability, Marcus becomes temporarily invincible.\nWith Legion's Hero talent, After losing a third of his health, Marcus becomes temporarily invincible.\nWith Hand of Darkness talent, In shadow form, Marcus' attacks deal shadow damage. Each time Marcus deals shadow damage in shadow form, the duration of shadow form is extended.\nWith Heart of Peace talent, When Marcus dodges an attack using a Glitch or blocks an attack with invincibility, he restores his health."
+        }
+    }
+]

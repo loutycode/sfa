@@ -1,0 +1,58 @@
+{
+    "Original": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/5/53/Ironclad_ability_stubborn_as_a_mule.gif/revision/latest?cb=20210420150934"
+            ],
+            "name": "Stubborn as a Mule",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/f/f4/Icon_ability_Ironclad_01.png/revision/latest?cb=20230927163012"
+            ],
+            "description": {
+                "general": "Every time Ironclad is hit by a successful attack he gets a Stubbornness Charge . Each Charge increases his defense.",
+                "detailed": "With Innate Stubbornness talent, Ironclad will gain 5 Stubbornness Charges at the start of each round.\nWith Berserk talent, after gaining 20 Stubbornness Charges, he will start to deal bonus damage.\nWith Shadow Respite talent, Ironclad will enter shadow form and spend all of his Stubbornness Charges, restoring a small amount of health for each of them.\nWith Adrenalin talent, for every 5 Stubbornness Charges gained, Ironclad's attack will deal critical damage and break the opponent's block. This effect goes away if Ironclad missed or his attack gets interrupted.\nWith Like A Rock talent, Ironclad will not fall when receiving critical attacks and instead will gain 3 Stubbornness Charges.\nWith Phenomenal Stubbornness talent, if Ironclad has less than 30% health, he will gradually gain 10 Stubbornness Charges.\nWith Eternal Stubbornness talent, Ironclad can gain unlimited Stubbornness Charges.\nWith High Pain Threshold talent, Stubbornness Charges increase defense against shadow abilities and their alternatives."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/3/3d/Ironclad_ability_nonstop.gif/revision/latest?cb=20210505053915"
+            ],
+            "name": "Non-Stop",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/5/54/Icon_ability_Ironclad_02.png/revision/latest?cb=20230927163040"
+            ],
+            "description": {
+                "general": "Ranged attacks by an opponent make Ironclad temporarily unbreakable.",
+                "detailed": "With Persistence talent, ranged attacks by an opponent make Ironclad temporarily invincible."
+            }
+        }
+    ],
+    "Ironclad, the Gold-blooded Beast": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/4/4f/Beast_StubbornAsAMule.gif/revision/latest?cb=20260522060034"
+            ],
+            "name": "Stubborn as a Mule",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/f/f4/Icon_ability_Ironclad_01.png/revision/latest?cb=20230927163012"
+            ],
+            "description": {
+                "general": "Every time Ironclad is hit by a successful attack he gets a Stubbornness Charge . Each Charge increases his defense.",
+                "detailed": "With Innate Stubbornness talent, Ironclad will gain 5 Stubbornness Charges at the start of each round.\nWith Berserk talent, after gaining 20 Stubbornness Charges, he will start to deal bonus damage.\nWith Shadow Respite talent, Ironclad will enter shadow form and spend all of his Stubbornness Charges, restoring a small amount of health for each of them.\nWith Adrenalin talent, for every 5 Stubbornness Charges gained, Ironclad's attack will deal critical damage and break the opponent's block. This effect goes away if Ironclad missed or his attack gets interrupted.\nWith Like A Rock talent, Ironclad will not fall when receiving critical attacks and instead will gain 3 Stubbornness Charges.\nWith Phenomenal Stubbornness talent, if Ironclad has less than 30% health, he will gradually gain 10 Stubbornness Charges.\nWith Eternal Stubbornness talent, Ironclad can gain unlimited Stubbornness Charges.\nWith High Pain Threshold talent, Stubbornness Charges increase defense against shadow abilities and their alternatives."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/6/68/Beast_Nonstop.gif/revision/latest?cb=20260522060032"
+            ],
+            "name": "Non-Stop",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/5/54/Icon_ability_Ironclad_02.png/revision/latest?cb=20230927163040"
+            ],
+            "description": {
+                "general": "Ranged attacks by an opponent make Ironclad temporarily unbreakable.",
+                "detailed": "With Persistence talent, ranged attacks by an opponent make Ironclad temporarily invincible."
+            }
+        }
+    ]
+}

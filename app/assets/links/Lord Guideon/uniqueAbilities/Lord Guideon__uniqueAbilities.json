@@ -1,0 +1,82 @@
+{
+    "Original": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/7/73/GideonabilityA.gif/revision/latest?cb=20241125060233"
+            ],
+            "name": "Perfect Moment",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/f/fc/Icon_ability_Gideon_perfect_moment.png/revision/latest?cb=20240729162837"
+            ],
+            "description": {
+                "general": "After performing a full series of attacks with his weapon, Gideon temporarily takes aim and then can make an extra-fast ranged attack. Note that at least one attack in the series must hit your opponent!",
+                "detailed": "With One, Two, Three talent, Perfect Moment lasts longer."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/e/ed/GideonabiliyB.gif/revision/latest?cb=20241125060330"
+            ],
+            "name": "Bounty Hunter",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/9/92/Icon_ability_bounty_hunter.png/revision/latest?cb=20240729162932"
+            ],
+            "description": {
+                "general": "After making 7 weapon attacks, Gideon designates the opponent as the Contract Target . Gideon's next ranged attack (or Soul Scorcher ) deals critical damage and, on a hit, fulfills the Contract .",
+                "detailed": "With Bounty Hunter's Pride talent, When Gideon fulfills a Contract, he restores some health.\nWith In Shadows, Death Awaits talent, When Gideon or his opponent enters shadow form, Gideon instantly designates his opponent as a Contract Target.\nWith Cycle of Blood and Gold talent, When Gideon fulfills a Contract, after a short delay, he designates his opponent as the Contract Target again.\nWith Waltz of Lead talent, Gideon instantly reloads his rifle upon designating the opponent as the Contract Target."
+            }
+        },
+        {
+            "previews": [],
+            "name": "Guardian Specter",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/5/5c/Gideon_ability_1.png/revision/latest?cb=20260621040939",
+                "https://static.wikia.nocookie.net/shadowfight/images/f/f0/Icon_ability_gideon_guardian_specter.png/revision/latest?cb=20240729163018"
+            ],
+            "description": {
+                "general": "When Gideon is running low on health, he temporarily takes less shadow damage and shadow damage cannot lower his health below one.",
+                "detailed": "With Shadow Embrace talent, Guardian Specter's duration and effectiveness are increased."
+            }
+        }
+    ],
+    "Gideon, the Hunger Itself": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/c/c6/HungerabilityA.gif/revision/latest?cb=20261217154059"
+            ],
+            "name": "Perfect Moment",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/f/fc/Icon_ability_Gideon_perfect_moment.png/revision/latest?cb=20240729162837"
+            ],
+            "description": {
+                "general": "After performing a full series of attacks with his weapon, Gideon temporarily takes aim and then can make an extra-fast ranged attack. Note that at least one attack in the series must hit your opponent!",
+                "detailed": "With One, Two, Three talent, Perfect Moment lasts longer."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/9/9f/HungerabiliyB.gif/revision/latest?cb=20261217154250"
+            ],
+            "name": "Bounty Hunter",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/9/92/Icon_ability_bounty_hunter.png/revision/latest?cb=20240729162932"
+            ],
+            "description": {
+                "general": "After making 7 weapon attacks, Gideon designates the opponent as the Contract Target . Gideon's next ranged attack (or Soul Scorcher ) deals critical damage and, on a hit, fulfills the Contract .",
+                "detailed": "With Bounty Hunter's Pride talent, When Gideon fulfills a Contract, he restores some health.\nWith In Shadows, Death Awaits talent, When Gideon or his opponent enters shadow form, Gideon instantly designates his opponent as a Contract Target.\nWith Cycle of Blood and Gold talent, When Gideon fulfills a Contract, after a short delay, he designates his opponent as the Contract Target again.\nWith Waltz of Lead talent, Gideon instantly reloads his rifle upon designating the opponent as the Contract Target."
+            }
+        },
+        {
+            "previews": [],
+            "name": "Guardian Specter",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/5/5c/Gideon_ability_1.png/revision/latest?cb=20260621040939",
+                "https://static.wikia.nocookie.net/shadowfight/images/f/f0/Icon_ability_gideon_guardian_specter.png/revision/latest?cb=20240729163018"
+            ],
+            "description": {
+                "general": "When Gideon is running low on health, he temporarily takes less shadow damage and shadow damage cannot lower his health below one.",
+                "detailed": "With Shadow Embrace talent, Guardian Specter's duration and effectiveness are increased."
+            }
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/6/67/Shogun_thresholds_of_shadow.gif/revision/latest?cb=20260714163248"
+        ],
+        "name": "Thresholds of Shadow",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/8/85/Icon_ability_Shogun_shadow_form.png/revision/latest?cb=20260709082609"
+        ],
+        "description": {
+            "general": "Shogun can accumulate more shadow energy than any other Hero. He automatically enters shadow form as soon as he has accumulated enough shadow energy. After that, the shadow energy bar continues to fill. When it reaches its threshold, the Shadow Cataclysm begins. A successful use of shadow ability immediately fills the shadow energy bar up to the threshold.",
+            "detailed": "With Craving Darkness talent, Shogun needs less shadow energy to enter shadow form.\nWith Heart of Darkness talent, when Shogun deals shadow damage, he restores health.\nWith Overlord of Shadow talent, Shadow abilities are becoming even more powerful: When Shogun uses Despotic dominance, the odachi blade absorbs all damage in front of it. Fierce reprisal during Shadow Cataclysm deals massive bonus damage twice."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/b/bf/Shogun_shadow_cataclysm.gif/revision/latest?cb=20260714163410"
+        ],
+        "name": "Shadow Cataclysm",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/c/cc/Icon_ability_Shogun_demon_form.png/revision/latest?cb=20260709082608"
+        ],
+        "description": {
+            "general": "When Shogun's shadow energy hits the threshold, it erupts from him and the Shadow Cataclysm begins. The first successful attack by Shogun or his opponent will deal massive damage that cannot be reduced. After that, Shogun's shadow energy bar will be depleted.",
+            "detailed": "With Possessed by Shadow talent, A successful attack by the opponent during the Shadow Cataclysm will increase Shogun's defense. A successful attack by Shogun during the Shadow Cataclysm will decrease the opponents defense.\nWith Foreshadowing the End talent, When the Shadow Cataclysm begins, Shogun's shadow abilities reloads."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/5/5a/Shogun_dog_attack.gif/revision/latest?cb=20260714164027"
+        ],
+        "name": "Absolute Power",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/4/4d/Icon_ability_Shogun_minion.png/revision/latest?cb=20260709082606"
+        ],
+        "description": {
+            "general": "Shogun's enslaved servant, nicknamed Dog , constantly pursues the opponent. As soon as Shogun commands, Dog attacks in front of him, stunning the target on a hit. After the attack, Dog needs time to recover. The command to Dog can be given while performing other moves or taking damage.",
+            "detailed": "With Obedience Training talent, The damage dealt by Dog's attacks is increased, and the duration of the stun is extended.\nWith Conqueror's Privilege talent, Dog's attacks drain the opponent's shadow energy and give it to Shogun.\nWith Overlord of Oppression talent, When Shogun takes fatal damage, he uses Dog to restore some health. Dog falls into Agony - for a short time, he moves and recovers faster. When Agony ends, Dog loses consciousness and becomes unavailable until the end of the round."
+        }
+    }
+]

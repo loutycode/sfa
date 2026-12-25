@@ -1,0 +1,59 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/9/91/WidowabilityC.gif/revision/latest?cb=20241125055755"
+        ],
+        "name": "Price of Love",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/2/2c/Price_of_love.png/revision/latest?cb=20241122101635"
+        ],
+        "description": {
+            "general": "When the opponent's health is restored, a portion of it becomes enchanted by Widow. Widow's Shadow Ability completely destroys all enchanted health.",
+            "detailed": "Widow's appearance changes according to the amount of opponent's enchanted health. If the shadow ability is instakill, her horns grow bigger and more blue.\nWith Obsession talent, she enchants more of the opponent's health.\nWith Devotion talent, A portion of the opponent's health is always enchanted.\nWith Malevolent Love talent, The more enchanted health the opponent has, the more physical damage Widow deals.\nWith Sacrifice Savouring talent, Destroying enchanted health with Shadow Ability will restore some of Widow's health."
+        },
+        "previews local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Price of Love\\Price of Love___WidowabilityC.gif"
+        ],
+        "icons local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Price of Love\\Price of Love___Price_of_love.png"
+        ]
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/f/f5/Widow_Ranged_Attack.gif/revision/latest?cb=20241124020305"
+        ],
+        "name": "Sanguine Silk",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/0/0e/Sanguine_silk.png/revision/latest?cb=20241122101608"
+        ],
+        "description": {
+            "general": "Widow teleports behind the opponent's back, creating a swirl of silks. Upon enveloping the opponent in silk, Widow will heal both herself and her victim.",
+            "detailed": "With Craving Attention talent, The opponent's health restoration reduces the cooldown of Sanguine Silk.\nWith Pleasure talent, Sanguine Silk has two charges.\nWith Widow's Kiss talent, Instead of restoring health, Widow destroys all of her opponent's enchanted health upon successful use of Sanguine Silk in shadow form."
+        },
+        "previews local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Sanguine Silk\\Sanguine Silk___Widow_Ranged_Attack.gif"
+        ],
+        "icons local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Sanguine Silk\\Sanguine Silk___Sanguine_silk.png"
+        ]
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/0/06/WidowabilityA.gif/revision/latest?cb=20241125055728"
+        ],
+        "name": "Demonic Intuition",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/0/07/Demonic_Intuition.png/revision/latest?cb=20241122101432"
+        ],
+        "description": {
+            "general": "Widow foresees her opponent's attacks. If she interrupts an enemy attack at the perfect moment, Demonic Intuition is activated - Widow's attacks deal increased damage.",
+            "detailed": "With Pain talent, Each attack under the effect of Demonic Intuition permanently reduces the opponent's maximum health."
+        },
+        "previews local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Demonic Intuition\\Demonic Intuition___WidowabilityA.gif"
+        ],
+        "icons local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Demonic Intuition\\Demonic Intuition___Demonic_Intuition.png"
+        ]
+    }
+]

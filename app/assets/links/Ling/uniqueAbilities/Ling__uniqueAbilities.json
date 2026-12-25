@@ -1,0 +1,28 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/0/04/Ling_ability_slashing_strike.gif/revision/latest?cb=20220527100648"
+        ],
+        "name": "Slashing Strike",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/4/4f/Icon_ability_Ling_01_2.png/revision/latest?cb=20230927213207"
+        ],
+        "description": {
+            "general": "After two successful katana attacks, the third one will break the opponent's block and deal critical damage. Successful opponent's attacks reset the Slashing Strike's counter.",
+            "detailed": "With Powerful Slash talent, Slashing Strike deals increased damage.\nWith Flask of Concentration talent, a ranged attack charges the Slashing Strike by one.\nWith Flask Throw talent, instead of a katana strike, Ling can instead throw a flask that deals critical damage.\nWith Samurai Focus talent, attacks against Ling only reduce the Slashing Strike counter by one."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/f/fe/Ling_ability_ling_flask.gif/revision/latest?cb=20220527100745"
+        ],
+        "name": "Ling's Flask",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/3/33/Icon_ability_Ling_02.png/revision/latest?cb=20230927213234"
+        ],
+        "description": {
+            "general": "Ling drinks from his Flask and exhales its contents on his opponent, dealing damage.",
+            "detailed": "With Improved Flask talent, Ling's flask recharges faster and deals slightly more damage.\nWith Flask of Concentration talent, a ranged attack charges the Slashing Strike by one.\nWith Healing Flask talent, when Ling drinks from his flask, he restores his health.\nWith Shadow Flask talent, when Ling drinks from his flask, he gains shadow energy.\nWith Big Flask talent, Ling can continue drinking from his flask for more health or shadow energy for up to 4 seconds."
+        }
+    }
+]

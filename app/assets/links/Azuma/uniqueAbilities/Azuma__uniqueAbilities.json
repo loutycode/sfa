@@ -1,0 +1,28 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/6/61/Azuma_ability_neutralization.gif/revision/latest?cb=20260619052132"
+        ],
+        "name": "Neutralization",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/5/57/Icon_ability_Feldsher_01.png/revision/latest?cb=20230927145703"
+        ],
+        "description": {
+            "general": "Azuma's successful attacks accumulate charges of Neutralization . With 4 charges, Azuma applies Neutralization to his opponent, preventing them from using shadow energy.",
+            "detailed": "With Radical Neutralization talent, a Neutralized opponent takes increased shadow damage.\nWith Suppressing Explosion talent, Azuma enters shadow form with an explosion, that causes Neutralization.\nWith Intensive Treatment talent, the application of Neutralization infuses Azurma's kunai with shadow energy. This ranged attack now deals shadow damage.\nWith Precision and Efficiency talent, the application of Neutralization requires 1 less charge.\nWith Sustainable Neutralization talent, each new Neutralization on the opponent lasts longer than the previous one.\nWith Painful Neutralization talent, the application of Neutralization deals shadow damage."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/2/2e/Azuma_ability_consequence_management.gif/revision/latest?cb=20260619053036"
+        ],
+        "name": "Consequence Management",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/1/15/Icon_ability_Feldsher_02.png/revision/latest?cb=20230927145632"
+        ],
+        "description": {
+            "general": "The application of Neutralization knocks the enemy out of their shadow form.",
+            "detailed": "With Shadow Suppression talent, the more shadow energy the opponent has, the more damage Azuma deals with regular and shadow Naginata attacks."
+        }
+    }
+]

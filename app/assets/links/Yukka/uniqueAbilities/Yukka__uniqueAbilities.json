@@ -1,0 +1,41 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/0/0e/Yukka_Slashes_Attack.gif/revision/latest?cb=20210715112858"
+        ],
+        "name": "Open Wounds",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/c/c9/Icon_ability_Yukka_01.png/revision/latest?cb=20230927214715"
+        ],
+        "description": {
+            "general": "Successful attacks will leave Wounds on the opponent. Each Wound causes damage over time.",
+            "detailed": "With Numerous Wounds talent, The maximum amount of Wounds is increased to 7.\nWith Deep Wounds talent, Wounds last longer.\nWith Fresh Wounds talent, Blocked attacks prolong Wounds duration."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/0/03/Yukka_ability_guillotine.gif/revision/latest?cb=20210512034247"
+        ],
+        "name": "Guillotine",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/4/48/Icon_ability_Yukka_02.png/revision/latest?cb=20230927214657"
+        ],
+        "description": {
+            "general": "Yukka's heavy attack removes all Wounds from the opponent, dealing a lot of bonus damage for each Wound .",
+            "detailed": "With Moral Boost talent, When the Guillotine activates, Yukka restores some of her health."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/b/b2/Yukka_ability_shade_turn.gif/revision/latest?cb=20210715113930"
+        ],
+        "name": "Shade's Turn",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/8/8d/Icon_ability_Yukka_03.png/revision/latest?cb=20230927214638"
+        ],
+        "description": {
+            "general": "Yukka's cat, Shade , lunges at the opponent and deals damage on hit. This ranged attack can be used at any time. The charge accumulates faster for hitting the opponent.",
+            "detailed": "With Cat Training talent, When Shade returns to Yukka, she restores some of her health.\nWith Shade's Revenge talent, When Yukka takes critical damage, Shade will deal critical damage in response with his next attack.\nWith Teamwork talent, If Yukka successfully hits her opponent with a heavy attack, Shade's next attack will be critical.\nWith Shadow Charge talent, After a successful Shade attack, Yukka receives a large amount of shadow energy.\nWith Quick Shade talent, Shade returns faster."
+        }
+    }
+]

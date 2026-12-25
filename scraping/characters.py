@@ -1,10 +1,15 @@
+import json
+from collections.abc import Callable
+from typing import Any
+
 import GLOBAL_VAR
 from bs4 import BeautifulSoup
 from rich.progress import Progress
+from save_data.unique_abilities import UniqueAbilities
 from scraping.playable_character import PlayableCharacter
 
 
-class Character(PlayableCharacter):
+class Character(PlayableCharacter, UniqueAbilities):
     def __init__(
         self,
         name: str,
@@ -21,11 +26,61 @@ class Character(PlayableCharacter):
         self.image_url = image_url
         self.name_from_url = url.split("/")[-1]
         self.isShadow = isShadow
+        self.__detailed_attributes()
+
+    def __detailed_attributes(self):
+        with GLOBAL_VAR.PROGRESS as progress:
+            file_path = (
+                GLOBAL_VAR.ASSET_FOLDER
+                / f"links/{self.name.lower()}/uniqueAbilities/{self.name.lower()}__uniqueAbilities.json"
+            )
+            if not file_path.is_file():
+                self.save_details_json_file(
+                    name=self.name,
+                    progress=progress,
+                    destination="uniqueAbilities",
+                    h2_identifire="Unique Abilities[]",
+                    func=self.unique_abilities,
+                )
+            UAbilities = json.loads(file_path.read_text(encoding="utf-8"))
+
+            super().__init__(
+                character_h2s=self.details(progress=progress),
+                name=self.name,
+                name_from_url=self.name_from_url,
+                UAbilities=UAbilities,
+                category=self.category,
+            )
 
     def json_file_path_extractor(self, section: str):
         return (
             GLOBAL_VAR.ASSET_FOLDER
             / f"links/{self.name_from_url}/{section}/{self.name_from_url}_{section}.json"
+        )
+
+    def save_details_json_file(
+        self,
+        name: str,
+        progress: Progress,
+        destination: str,
+        h2_identifire: str,
+        func: Callable[[BeautifulSoup], Any],
+    ):
+        folder = GLOBAL_VAR.ASSET_FOLDER / f"links/{name}/{destination}"
+        folder.mkdir(parents=True, exist_ok=True)
+
+        file_path = folder / f"{name}__{destination}.json"
+        H2S = self.details(progress=progress)
+
+        data = PlayableCharacter(H2S).unique_abilities()
+        task = progress.add_task(f"[bold cyan]Saving {name}'s {destination} details...")
+        file_path.write_text(
+            json.dumps(data, indent=4, ensure_ascii=False), encoding="utf-8"
+        )
+
+        progress.remove_task(task)
+        progress.console.log(
+            f"[bolde green]✔[bold green] {name} {destination.replace('_', ' ')} details saved to [bold cyan]{file_path}"
         )
 
     def details(self, progress: Progress):
@@ -57,7 +112,7 @@ class Character(PlayableCharacter):
         progress.remove_task(task)
 
         progress.console.log(
-            f"[bold cyan]\x1b[1m✔\x1b[22m {self.name.upper()} h2 tags retrieved."
+            f"[bold green]✔[/][bold cyan] {self.name.upper()} h2 tags retrieved."
         )
 
         return h2s

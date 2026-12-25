@@ -1,0 +1,62 @@
+{
+    "Original": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/0/02/Itu_Time_Manipulation.gif/revision/latest?cb=20230113161739"
+            ],
+            "name": "Time Manipulation",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/b/b5/Icon_ability_Itu_Time_Manipulation.png/revision/latest?cb=20230927141525"
+            ],
+            "description": {
+                "general": "Itu manipulates time, slowing down his opponent considerably and slightly - himself. Any attack will interrupt this effect. The charge accumulates faster for hitting the opponent.",
+                "detailed": "With Paradox talent, Itu takes no damage while under its effects.\nWith Quintessence talent, every successful attack during Time Manipulation is guaranteed to be a critical hit.\nWith Ambassador of Infinity talent, Time Manipulation recharges faster if Itu is at a critical state."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/e/e8/Itu_Ability_Spacetime_Slash.gif/revision/latest?cb=20230113161728",
+                "https://static.wikia.nocookie.net/shadowfight/images/d/d2/Itu_shadow_wave.gif/revision/latest?cb=20250422164542",
+                "https://static.wikia.nocookie.net/shadowfight/images/2/25/Behold_the_future.gif/revision/latest?cb=20250422164613"
+            ],
+            "name": "Spacetime Slash",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/6/65/Icon_ability_Itu_Spacetime_Slash.png/revision/latest?cb=20230927141545"
+            ],
+            "description": {
+                "general": "Special shadow ability: Itu concentrates on the dash forward. Concentration slowly drains energy. Its duration affects the range and damage of the dash.",
+                "detailed": "With Cutting Edge talent, it releases a burst of shadow energy that inflicts damage on the enemy upon impact if Spacetime Slash ever failed to strike its target.\nWith Metaphysical Calculation talent, Itu recovers some health while concentrating before delivering Spacetime Slash.\nWith Forget The Past talent, it does not require a full shadow energy meter to perform the technique.\nWith Behold The Future talent, a fully concentrated Spacetime Slash becomes a technique that unleashes a flurry of slashes that simultaneously cuts through time and space, making it impossible to avoid it."
+            }
+        }
+    ],
+    "Itu, the Void's Dream": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/b/b8/Void_Time_Manipulation.gif/revision/latest?cb=20250530141252"
+            ],
+            "name": "Time Manipulation",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/b/b5/Icon_ability_Itu_Time_Manipulation.png/revision/latest?cb=20230927141525"
+            ],
+            "description": {
+                "general": "Itu manipulates time, slowing down his opponent considerably and slightly - himself. Any attack will interrupt this effect. The charge accumulates faster for hitting the opponent.",
+                "detailed": "With Paradox talent, Itu takes no damage while under its effects.\nWith Quintessence talent, every successful attack during Time Manipulation is guaranteed to be a critical hit.\nWith Ambassador of Infinity talent, Time Manipulation recharges faster if Itu is at a critical state."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/f/f0/Void_Ability_Spacetime_Slash.gif/revision/latest?cb=20250530141545",
+                "https://static.wikia.nocookie.net/shadowfight/images/c/c4/Void_shadow_wave.gif/revision/latest?cb=20250530142204",
+                "https://static.wikia.nocookie.net/shadowfight/images/9/96/Void_Behold_the_future.gif/revision/latest?cb=20250530141616"
+            ],
+            "name": "Spacetime Slash",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/6/65/Icon_ability_Itu_Spacetime_Slash.png/revision/latest?cb=20230927141545"
+            ],
+            "description": {
+                "general": "Special shadow ability: Itu concentrates on the dash forward. Concentration slowly drains energy. Its duration affects the range and damage of the dash.",
+                "detailed": "With Cutting Edge talent, it releases a burst of shadow energy that inflicts damage on the enemy upon impact if Spacetime Slash ever failed to strike its target.\nWith Metaphysical Calculation talent, Itu recovers some health while concentrating before delivering Spacetime Slash.\nWith Forget The Past talent, it does not require a full shadow energy meter to perform the technique.\nWith Behold The Future talent, a fully concentrated Spacetime Slash becomes a technique that unleashes a flurry of slashes that simultaneously cuts through time and space, making it impossible to avoid it."
+            }
+        }
+    ]
+}

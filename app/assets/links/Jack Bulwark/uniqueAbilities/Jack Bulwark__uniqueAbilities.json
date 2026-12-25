@@ -1,0 +1,28 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/b/bf/Jack_Bulwark_Spinning_Attack.gif/revision/latest?cb=20210710093652"
+        ],
+        "name": "Bone Break",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/8/81/Icon_ability_Bulwark_01.png/revision/latest?cb=20231223105255"
+        ],
+        "description": {
+            "general": "Bulwark's successful attacks put Fractures on the opponent. The damage the opponent takes increases with the number of Fractures .",
+            "detailed": "With Aggression talent, 10 Fractures (the max without Persistent Bone Breaker) will increase the damage Jack Bulwark deals.\nWith Heated Gun talent, Bulwark's gun deals critical damage.\nWith Inevitability talent, Jack will apply Fractures on enemy blocks.\nWith Persistent Bone Breaker talent, Fractures can stack infinitely."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/1/13/Jack_Bulwark_Shadow_Fortress.gif/revision/latest?cb=20220608101059"
+        ],
+        "name": "Shadow Fortress",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/c/c4/Icon_ability_Mercenary_02.png/revision/latest?cb=20250804151234"
+        ],
+        "description": {
+            "general": "If the opponent is in shadow form, Bulwark activates the Shadow Fortress : when attacking, he covers himself with a shield and becomes temporarily invulnerable.",
+            "detailed": "With Incredible Endurance talent, Shadow Fortress activates if Jack is on low health.\nWith Fortress of Healing talent, any attacks blocked by Shadow Fortress will heal Jack.\nWith Great Reaction talent, Shadow Fortress will automatically block ranged attacks for Jack when idle.\nWith Fortress of the Legion talent, Shadow Fortress will knock the opponent out of shadow form if their melee attack hits Jack during his unbreakable phase.\nWith Assault Fortress talent, Shadow Fortress activates when Jack enters shadow form."
+        }
+    }
+]

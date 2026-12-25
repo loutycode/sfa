@@ -1,0 +1,39 @@
+[
+    {
+        "previews": [],
+        "name": "Shadow Generator",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/6/64/Shadowgen.png/revision/latest?cb=20230929163607"
+        ],
+        "description": {
+            "general": "Fireguard auto-generates shadow energy.",
+            "detailed": "Without talents, Fireguard fills his shadow energy bar in about 14 seconds.\nWith Effective Generator talent, Fireguard fills his shadow energy bar in 11 seconds.\nWith Heating Engines talent, Fireguard's shadow damage increases every time he enters shadow form.\nWith Reinforced Body talent, Fireguard is invulnerable to damage, but not flinching while in shadow form."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/8/86/Fireguard_ability_flamethrower.gif/revision/latest?cb=20210509034107"
+        ],
+        "name": "Flamethrower",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/a/ad/Flamethrower.png/revision/latest?cb=20230929163644"
+        ],
+        "description": {
+            "general": "Fireguard exhales fire on his opponent, making them Burn and take damage over time.",
+            "detailed": "With Raging Flames talent, the opponent burns for a longer amount of time.\nWith Earth on Fire talent, Flamethrower leaves a small fire zone on the ground that applies burning effect that lasts about 1.5 seconds.\nWith Shadow Flames talent, the opponent gradually loses shadow energy as they burn.\nWith Effective Flamethrower talent, Fireguard's ranged attack charges faster.\nWith Painful Burns talent, opponents afflicted by burns will take bonus damage from Fireguard's attacks."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/9/9b/Fireguard_ability_countdown.gif/revision/latest?cb=20220608111908"
+        ],
+        "name": "Countdown",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/0/05/Countdown.png/revision/latest?cb=20230929163714"
+        ],
+        "description": {
+            "general": "A few seconds after taking fatal damage, Fireguard explodes.",
+            "detailed": "With Trial Countdown talent, Countdown will activate when Fireguard goes below 50% health, making him temporarily invulnerable to damage, but not flinching.\nWith Critical Mass talent, the area-of-effect and damage of Countdown's explosion are increased."
+        }
+    }
+]

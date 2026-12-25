@@ -1,0 +1,86 @@
+{
+    "Original": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/3/34/Lynx_Invisibility.gif/revision/latest?cb=20210715112827"
+            ],
+            "name": "Hunter in the Shadows",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/4/41/Hunterintheshadows.png/revision/latest?cb=20230929180131",
+                "https://static.wikia.nocookie.net/shadowfight/images/3/39/Lynx_ability_1.png/revision/latest?cb=20250527085611"
+            ],
+            "description": {
+                "general": "Ranged attack - Lynx with an explosion becomes temporarily invisible. Successful attacks while invisible break the opponent's block. (Now it accumulates faster with attacks; it is not mentioned in the game yet.)",
+                "detailed": "The effect is removed if Lynx blocks an attack, is hit, or successfully attacks.\nWith Tactical Retreat talent, the size and damage of the explosion when activating the Hunter in the Shadows ability is increased.\nWith Perfect Stealth talent, the duration of the Hunter in the Shadows ability is increased.\nWith Unrivaled Assassin talent, a successful attack while invisible greatly reduces the cooldown time of the Hunter in the Shadows ability."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/4/4b/Lynx_Bomb_Explodes.gif/revision/latest?cb=20210715112817"
+            ],
+            "name": "Mark of the Order",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/b/b7/Markorder.png/revision/latest?cb=20230929180227"
+            ],
+            "description": {
+                "general": "Each successful Lynx attack will leave a temporary Mark on the opponent. When Lynx enters shadow form, the Mark explodes.",
+                "detailed": "With Mark of the Order's Leader talent, the Mark of the Order duration is increased.\nWith Egoist talent, as long as the opponent bears the Mark of the Order, he/she cannot gain any shadow energy."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/6/6e/Lynx_Demonic_Power.gif/revision/latest?cb=20210715112823"
+            ],
+            "name": "Demonic Power",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/8/8a/Demonicpower.png/revision/latest?cb=20230929180313"
+            ],
+            "description": {
+                "general": "When entering shadow form, Lynx awakens his Demonic Power - the size of his claws increases significantly. This effect lasts for a while after the shadow form.",
+                "detailed": "With Body of a Demon talent, the Demonic Power duration is increased.\nWith Titan's Whispers talent, all of Lynx's attacks are amplified - they deal bonus damage.\nWith Insatiable Demon talent, when Demonic Power is active, all Lynx's attacks restore his health, in proportion to the damage dealt.\nWith Demonic Prince talent, during the duration of the Demonic Power Lynx receives additional shadow energy for his attacks."
+            }
+        }
+    ],
+    "Lynx, the Namestealer": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/2/29/Namestealer_Invisibility.gif/revision/latest?cb=20250530005806"
+            ],
+            "name": "Hunter in the Shadows",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/4/41/Hunterintheshadows.png/revision/latest?cb=20230929180131",
+                "https://static.wikia.nocookie.net/shadowfight/images/3/39/Lynx_ability_1.png/revision/latest?cb=20250527085611"
+            ],
+            "description": {
+                "general": "Ranged attack - Lynx with an explosion becomes temporarily invisible. Successful attacks while invisible break the opponent's block. (Now it accumulates faster with attacks; it is not mentioned in the game yet.)",
+                "detailed": "The effect is removed if Lynx blocks an attack, is hit, or successfully attacks.\nWith Tactical Retreat talent, the size and damage of the explosion when activating the Hunter in the Shadows ability is increased.\nWith Perfect Stealth talent, the duration of the Hunter in the Shadows ability is increased.\nWith Unrivaled Assassin talent, a successful attack while invisible greatly reduces the cooldown time of the Hunter in the Shadows ability."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/c/cf/Namestealer_Bomb_Explodes.gif/revision/latest?cb=20250530005827"
+            ],
+            "name": "Mark of the Order",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/b/b7/Markorder.png/revision/latest?cb=20230929180227"
+            ],
+            "description": {
+                "general": "Each successful Lynx attack will leave a temporary Mark on the opponent. When Lynx enters shadow form, the Mark explodes.",
+                "detailed": "With Mark of the Order's Leader talent, the Mark of the Order duration is increased.\nWith Egoist talent, as long as the opponent bears the Mark of the Order, he/she cannot gain any shadow energy."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/5/5d/Namestealer_Demonic_Power.gif/revision/latest?cb=20250530010437"
+            ],
+            "name": "Demonic Power",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/8/8a/Demonicpower.png/revision/latest?cb=20230929180313"
+            ],
+            "description": {
+                "general": "When entering shadow form, Lynx awakens his Demonic Power - the size of his claws increases significantly. This effect lasts for a while after the shadow form.",
+                "detailed": "With Body of a Demon talent, the Demonic Power duration is increased.\nWith Titan's Whispers talent, all of Lynx's attacks are amplified - they deal bonus damage.\nWith Insatiable Demon talent, when Demonic Power is active, all Lynx's attacks restore his health, in proportion to the damage dealt.\nWith Demonic Prince talent, during the duration of the Demonic Power Lynx receives additional shadow energy for his attacks."
+            }
+        }
+    ]
+}

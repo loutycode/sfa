@@ -1,0 +1,43 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/2/24/SFA_PowerOfLight.gif/revision/latest?cb=20220603114854"
+        ],
+        "name": "Power of Light",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/c/c8/Icon_ability_Helga_03_light_power.png/revision/latest?cb=20230927162448"
+        ],
+        "description": {
+            "general": "Helga gains Power of Light by attacking her opponent. When it is fully charged, Helga can use a special attack - Shining Dash .",
+            "detailed": "With Shining Might talent, Shining Dash deals increased damage.\nWith Righteous Wrath talent, Helga gains a full bar of the Power of Light when the opponent enters shadow form.\nWith Justice of Light talent, Shield of Light replaces Unbreakable during Shining Dashes, as well as applying any Talents related to it."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/f/f0/SFA_Abdicator.gif/revision/latest?cb=20220603114950"
+        ],
+        "name": "Shield of Light",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/8/84/Icon_ability_Helga_02.png/revision/latest?cb=20230927162517",
+            "https://static.wikia.nocookie.net/shadowfight/images/b/b1/Helga_ability_2.png/revision/latest?cb=20250527085607"
+        ],
+        "description": {
+            "general": "When Helga takes fatal damage, the Shield of Light gives her a full charge of the Power of Light and also grants her full invulnerability for some time.",
+            "detailed": "With Shield of Healing talent, Helga restores health while under the protection of the Shield of Light.\nWith Apotheosis of Light talent, the duration of Shield of Light is prolonged and any attacks made by Helga have increased damage. This also applies to Shining Dashes if Justice of Light is chosen."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/a/a6/SFA_Smite.gif/revision/latest?cb=20220603115136"
+        ],
+        "name": "Smite",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/2/2d/Helgasmite2.png/revision/latest?cb=20230927162754",
+            "https://static.wikia.nocookie.net/shadowfight/images/6/6b/Helga_ability_1.png/revision/latest?cb=20250527085606"
+        ],
+        "description": {
+            "general": "When the opponent enters shadow form, Smite falls upon them, dealing damage on hit.",
+            "detailed": "With Powerful Smite talent, Smite's damage is increased.\nWith Smite Shot talent, a successful ranged attack triggers Smite.\nWith Healing Smite talent, Smites heal Helga slightly.\nWith Repentance talent, Smites knock down the opponent on hit."
+        }
+    }
+]

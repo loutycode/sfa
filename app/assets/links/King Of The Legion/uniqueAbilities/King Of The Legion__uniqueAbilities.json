@@ -1,0 +1,84 @@
+{
+    "Original": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/c/c8/Legion_King_ability_sacrificial_pach.gif/revision/latest?cb=20220528144940"
+            ],
+            "name": "Sacrificial Pact",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/4/43/Icon_ability_Legion_King_Sacrifice.png/revision/latest?cb=20230927183454"
+            ],
+            "description": {
+                "general": "By activating the ability, the King of the Legion sacrifices his health, gradually transforming it into shadow energy. Once the shadow energy bar is full, the King enters the shadow form.",
+                "detailed": "With Sovereignty of the Damned talent, The Sacrificial Pact allows the King of the Legion to instantly transform his health into shadow energy."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/2/22/Legion_King_ability_shadow_dominion.gif/revision/latest?cb=20220528144947"
+            ],
+            "name": "Shadow Dominion",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/9/9e/Icon_ability_Legion_King_Shadow_Form.png/revision/latest?cb=20230927183521"
+            ],
+            "description": {
+                "general": "The King of the Legion's unique shadow form gives him the ability to regenerate health for any damage he deals.",
+                "detailed": "With Remorseless Dominion talent, The King of the Legion enters the shadow form with a blast that stuns his opponent, but deals no damage.\nWith Ceaseless Night talent, Shadow form duration is increased.\nWith Reign of the Tyrant talent, All successful attacks in the shadow form deal critical damage."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/a/a8/Legion_King_ability_dark_incarnation.gif/revision/latest?cb=20220528144941"
+            ],
+            "name": "Dark Incarnation",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/1/1c/Icon_ability_Legion_King_Second_Life.png/revision/latest?cb=20230927183542"
+            ],
+            "description": {
+                "general": "Upon taking lethal damage, the King of the Legion enters the Dark Incarnation , stunning his opponent for a short period of time and receiving a full bar of temporary health for the rest of the round.",
+                "detailed": "With Promised Power talent, By entering the Dark incarnation, King of the Legion regains half of his shadow energy bar.\nWith Dark Veil talent, The amount of temporary health King of the Legion receives by entering Dark Incarnation is increased.\nWith Blasphemous Oath talent, The damage dealt by King of the Legion in the Dark Incarnation restores his temporary health."
+            }
+        }
+    ],
+    "King of the Legion, the Founder": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/9/9a/Founder_ability_sacrificial_pact.gif/revision/latest?cb=20250602081541"
+            ],
+            "name": "Sacrificial Pact",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/4/43/Icon_ability_Legion_King_Sacrifice.png/revision/latest?cb=20230927183454"
+            ],
+            "description": {
+                "general": "By activating the ability, the King of the Legion sacrifices his health, gradually transforming it into shadow energy. Once the shadow energy bar is full, the King enters the shadow form.",
+                "detailed": "With Sovereignty of the Damned talent, The Sacrificial Pact allows the King of the Legion to instantly transform his health into shadow energy."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/0/00/Founder_ability_shadow_dominion.gif/revision/latest?cb=20250602081644"
+            ],
+            "name": "Shadow Dominion",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/9/9e/Icon_ability_Legion_King_Shadow_Form.png/revision/latest?cb=20230927183521"
+            ],
+            "description": {
+                "general": "The King of the Legion's unique shadow form gives him the ability to regenerate health for any damage he deals.",
+                "detailed": "With Remorseless Dominion talent, The King of the Legion enters the shadow form with a blast that stuns his opponent, but deals no damage.\nWith Ceaseless Night talent, Shadow form duration is increased.\nWith Reign of the Tyran t talent, All successful attacks in the shadow form deal critical damage."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/1/16/Founder_ability_dark_incarnation.gif/revision/latest?cb=20250602081741"
+            ],
+            "name": "Dark Incarnation",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/1/1c/Icon_ability_Legion_King_Second_Life.png/revision/latest?cb=20230927183542"
+            ],
+            "description": {
+                "general": "Upon taking lethal damage, the King of the Legion enters the Dark Incarnation , stunning his opponent for a short period of time and receiving a full bar of temporary health for the rest of the round.",
+                "detailed": "With Promised Power talent, By entering the Dark incarnation, King of the Legion regains half of his shadow energy bar.\nWith Dark Veil talent, The amount of temporary health King of the Legion receives by entering Dark Incarnation is increased.\nWith Blasphemous Oath talent, The damage dealt by King of the Legion in the Dark Incarnation restores his temporary health."
+            }
+        }
+    ]
+}

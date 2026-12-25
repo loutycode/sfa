@@ -1,0 +1,42 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/0/0e/ButcherRangedAttack.gif/revision/latest?cb=20230113154551"
+        ],
+        "name": "Meat Hook",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/e/e0/Icon_ability_Butcher_Hook.png/revision/latest?cb=20230929000511"
+        ],
+        "description": {
+            "general": "Ranged attack - Butcher throws a Hook at his opponent and pulls them to himself.",
+            "detailed": "With Demon Hook talent, a successful Hook throw gives the Butcher a large amount of shadow energy.\nWith Wrath Hook talent, after a successful Hook throw, next cleaver attack will break through block."
+        },
+        "previews local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\uniqueAbilities\\Epic\\Meat Hook\\Meat Hook___ButcherRangedAttack.gif"
+        ],
+        "icons local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\uniqueAbilities\\Epic\\Meat Hook\\Meat Hook___Icon_ability_Butcher_Hook.png"
+        ]
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/1/1b/ButcherCattleCage.gif/revision/latest?cb=20230113154555"
+        ],
+        "name": "Cattle Cage",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/a/a8/Icon_ability_Butcher_Walls.png/revision/latest?cb=20230929000545",
+            "https://static.wikia.nocookie.net/shadowfight/images/a/a5/Butcher_ability_1.png/revision/latest?cb=20250527085606"
+        ],
+        "description": {
+            "general": "While the Butcher is in shadow form, he locks himself and his opponent in the Cage , and all his cleaver attacks break the block and deal shadow damage proportional to Shadow Power. While summoning the Cage the Butcher is invincible.",
+            "detailed": "With Demon Flesh talent, Shadow form duration is increased.\nWith Slaughterhouse talent, The Butcher deals extra damage to the opponent as he pummels him into the walls of the Cage.\nWith Demon's Crucible talent, the walls of the Cage appear closer together.\nWith Despair talent, inside the Cage the Butcher takes a lot less damage, and it cannot be lethal."
+        },
+        "previews local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\uniqueAbilities\\Epic\\Cattle Cage\\Cattle Cage___ButcherCattleCage.gif"
+        ],
+        "icons local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\uniqueAbilities\\Epic\\Cattle Cage\\Cattle Cage___Icon_ability_Butcher_Walls.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\uniqueAbilities\\Epic\\Cattle Cage\\Cattle Cage___Butcher_ability_1.png"
+        ]
+    }
+]

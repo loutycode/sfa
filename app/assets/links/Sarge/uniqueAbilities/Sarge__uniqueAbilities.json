@@ -1,0 +1,42 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/9/9b/Sarge_ability_shadow_squad_leader.gif/revision/latest?cb=20210503072758"
+        ],
+        "name": "Shadow Squad Leader",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/d/d8/Shadowsquadleader.png/revision/latest?cb=20230929175136"
+        ],
+        "description": {
+            "general": "While Sarge is in shadow form, he is completely invulnerable and all of his attacks deal shadow damage proportional to Shadow Power. While he is not in shadow form, he gets bonus shadow energy for all of his attacks.",
+            "detailed": "With Shadow Thirst talent, Sarge gets bonus shadow energy for damage taken while unbreakable.\nWith Unstoppable talent, While in Shadow Form, Sarge gradually restores his health.\nWith Shadow Training talent, Shadow form duration is increased.\nWith Experience talent, Sarge immediately enters shadow form.\nWith Perseverance talent, If Sarge receives an attack while he is Invulnerable, an explosion will burst around him, stunning the enemy."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/1/12/Sarge_ability_will_suppression.gif/revision/latest?cb=20210503072938"
+        ],
+        "name": "Will Suppression",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/e/e0/Willsuppression.png/revision/latest?cb=20230929175232",
+            "https://static.wikia.nocookie.net/shadowfight/images/4/46/Sarge_ability_1.png/revision/latest?cb=20250527085606"
+        ],
+        "description": {
+            "general": "When Sarge knocks down his opponent, he inflicts Will Suppression on him. An opponent with suppressed will takes more damage from Sarge's attacks for a while.",
+            "detailed": "With Will Destruction talent, the duration of Will Suppression is increased, and the opponent will now take roughly 60% more damage from Sarge's attacks.\nWith Revenge of the Fallen talent, Will Suppression's infliction damage will defeat the opponent immediately if it activates on an opponent with 25% health or less."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/3/3d/Sarge_Upper_Attack.gif/revision/latest?cb=20210710093715"
+        ],
+        "name": "Old School",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/f/f1/Oldschool.png/revision/latest?cb=20230929175307"
+        ],
+        "description": {
+            "general": "During the war, Sarge has mastered several advanced combat techniques. His upper attack knocks his opponent to the ground.",
+            "detailed": "With Dismissed! talent, Sarge's heavy kick can send his opponent flying back on hit, knocking them down.\nWith Trusty Hammer talent, Sarge's ranged attack becomes a hammer throw to the ground, which knocks the opponent down on hit and deals more damage than his throwing knives. However, that attack has a long windup time and only goes for about half of the arena's range.\nWith Commander's Press talent, Sarge's successful spinning attack stuns the opponent on hit for about 1.5 seconds."
+        }
+    }
+]

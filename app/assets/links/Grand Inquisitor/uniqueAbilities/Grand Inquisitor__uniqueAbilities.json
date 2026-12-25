@@ -1,0 +1,41 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/c/ce/Inquisitor_light_ability.gif/revision/latest?cb=20261114170344"
+        ],
+        "name": "Light's Grace",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/d/dd/Icon_ability_Inquisitor_light_energy.png/revision/latest?cb=20261117033805"
+        ],
+        "description": {
+            "general": "Attacking an opponent grants the Grand Inquisitor Power of Light . When the Light bar is full, he can enter the Form of Light . If an opponent knocks him out of the Form with a successful attack, he loses half of the bar.",
+            "detailed": "With Tower's Dogma talent, the Grand Inquisitor gains a special spinning attack in the Form of Light, during which he becomes invulnerable.\nWith Martyrdom talent, when the Grand Inquisitor's health drops below 25% for the first time in a round, he gradually restores Power of Light.\nWith Immaculate Vessel talent, the Grand Inquisitor is invulnerable when entering and exiting the Form of Light."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/1/1c/Inquisitor_ranged_attack.gif/revision/latest?cb=20261114170439"
+        ],
+        "name": "Salvation",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/2/22/Icon_ability_Inquisitor_ranged.png/revision/latest?cb=20261117033959"
+        ],
+        "description": {
+            "general": "Ranged attack - the Grand Inquisitor calls down a pillar of Light before him that deals damage to the opponent and brands them with Stigmata upon impact. Hitting the opponent speeds up the ability's cooldown.",
+            "detailed": "With Light's Will talent, after a short while, Salvation smites the same spot again.\nWith Righteousness talent, when Salvation hits an opponent, the Grand Inquisitor gains up to 12 Blessings. Each Blessing increases his defense and that of his allies."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/2/27/Inquisitor_stigmata_ability.gif/revision/latest?cb=20261114170531"
+        ],
+        "name": "Stigmata",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/6/69/Icon_ability_Inquisitor_seal.png/revision/latest?cb=20261117033915"
+        ],
+        "description": {
+            "general": "The opponent's Stigmata flashes and launches them into the air shortly after it is applied, unless it's dispelled by their successful attack. Outside the Form of Light , a completed series of attacks from the Grand Inquisitor triggers the flash early. The opponent's successful attack removes the Stigmata before it flahes.",
+            "detailed": "With Delivered Be the Blind talent, attacking opponents marked with Stigmata grants more Power of Light.\nWith Guided Be the Lost talent, attacking opponents marked with Stigmata increases the damage dealt by its Flash.\nWith Banishing Blasphemy talent, the opponent receives Stigmata upon entering shadow form. If Stigmata is already applied, it flashes instead."
+        }
+    }
+]

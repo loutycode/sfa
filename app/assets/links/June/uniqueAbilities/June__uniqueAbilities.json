@@ -1,0 +1,27 @@
+[
+    {
+        "previews": [],
+        "name": "Concentration Gauge",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/e/e1/Icon_ability_June_Corruption_Energy.png/revision/latest?cb=20231228235527"
+        ],
+        "description": {
+            "general": "Reflects June's control over her Dagger. If the Gauge moves past either end , June loses control and becomes unable to attack or block for a few seconds. Each Astral Ability pushes the Gauge toward one end , while each Meteorite pushes it toward the other .",
+            "detailed": "With Brinkmanship talent, When the Concentration Gauge is near either end, Astral Abilities and Meteorites deal more damage.\nWith Returning to Self talent, When June loses control, the Concentration Gauge returns to its center position.\nWith Crossing the Edge talent, When the Concentration Gauge moves past either end, June no longer loses control. Instead, she takes damage each time the Gauge is pushed past an end. This damage cannot be fatal."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/2/25/ControlForm.gif/revision/latest?cb=20261225131018",
+            "https://static.wikia.nocookie.net/shadowfight/images/c/c0/Junechaoticform.gif/revision/latest?cb=20261225131246"
+        ],
+        "name": "Focus",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/4/4e/Icon_ability_June_Dark_form.png/revision/latest?cb=20231228235528"
+        ],
+        "description": {
+            "general": "June can shift her focus between herself and the Dagger. Focus switch is always paired with a quick attack. The focus will shift sooner if you switch it during any Dagger attack. When focused on herself, the final hits of June's attack chains summon Meteorites that break through the opponent's block. When focused on the Dagger, June can use Astral Abilities , which also break through the block.",
+            "detailed": "With The Search for Harmony talent, Focus switch attack deals more damage.\nWith Mental Tenacity talent, You can perform Focus switch more often.\nWith Obscure Symbiosis talent, June does not take damage From opponents while using Astral Abilities.\nWith External Support talent, The Astral Ability or Meteorite used after Focus switch restores your health. It will not work if you miss.\nWith Assimilation of Chaos talent, Astral Abilities deal guaranteed critical damage.\nWith Parade of Planets talent, Each Meteorite or Astral ability that hits an opponent increases the damage of future Meteorites and Astral abilities. This effect is cumulative."
+        }
+    }
+]

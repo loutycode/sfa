@@ -1,0 +1,62 @@
+{
+    "Original": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/5/53/Ascension_MK.gif/revision/latest?cb=20210724040624",
+                "https://static.wikia.nocookie.net/shadowfight/images/2/2b/Jingu_Strike.gif/revision/latest?cb=20210724094921"
+            ],
+            "name": "Ascension",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/a/ab/Icon_ability_Monkey_King_Special2.png/revision/latest?cb=20230928192233"
+            ],
+            "description": {
+                "general": "Instead of jumping up, the Monkey King climbs on his staff. From there, he can perform a Heavenly Attack forward or backward; it breaks the opponent's block. Monkey King can also climb down from his staff right away instead of waiting by pressing down while in Ascension.",
+                "detailed": "With Heavenly Power talent, the more Monkey King is in Ascension, more is the Power of Jingu.\nWith Royal Combo talent, after using the Heavenly Jingu Strike, Monkey King automatically enters Ascension.\nWith Resourceful Monkey talent, during the Ascension, if the Monkey King misses an attack or completes the Ascension, his staff attacks briefly count as Heavenly Attacks; they break the opponent's block.\nWith Healing Winds talent, while in Ascension, Monkey King regenerates his health."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/5/5b/Heavenly_Jingu_Strike_front.gif/revision/latest?cb=20210724041219",
+                "https://static.wikia.nocookie.net/shadowfight/images/3/34/Heavenly_Jingu_Strike_down.gif/revision/latest?cb=20210724041125"
+            ],
+            "name": "King's Staff",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/2/25/Icon_ability_Monkey_King_Rage2.png/revision/latest?cb=20230928192157"
+            ],
+            "description": {
+                "general": "When attacking an opponent, Monkey King gains the Power of Jingu . Once he has a full charge, he can use special attacks- called Jingu Techniques . Monkey King can perform Jingu Techniques from the ground or while in Ascension .",
+                "detailed": "With Heavenly Energy talent, heavenly Attacks give more Power of Jingu.\nWith Troublemaker talent, by taking damage, the Monkey King gets Power of Jingu.\nWith Smugness talent, each successful staff attack increases the damage of a subsequent Jingu Technique. This effect stacks and persists between rounds.\nWith Rude Mockery talent, by using Taunts, the Monkey King gains the Power of Jingu."
+            }
+        }
+    ],
+    "Monkey King, the Crystal's Voice": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/1/1d/Ascension_Crystal.gif/revision/latest?cb=20260122050820",
+                "https://static.wikia.nocookie.net/shadowfight/images/5/55/Crystal_Jingu_Strike.gif/revision/latest?cb=20260122051126"
+            ],
+            "name": "Ascension",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/a/ab/Icon_ability_Monkey_King_Special2.png/revision/latest?cb=20230928192233"
+            ],
+            "description": {
+                "general": "Instead of jumping up, the Monkey King climbs on his staff. From there, he can perform a Heavenly Attack forward or backward; it breaks the opponent's block. Monkey King can also climb down from his staff right away instead of waiting by pressing down while in Ascension.",
+                "detailed": "With Heavenly Power talent, the more Monkey King is in Ascension, more is the Power of Jingu.\nWith Royal Combo talent, after using the Heavenly Jingu Strike, Monkey King automatically enters Ascension.\nWith Resourceful Monkey talent, during the Ascension, if the Monkey King misses an attack or completes the Ascension, his staff attacks briefly count as Heavenly Attacks; they break the opponent's block.\nWith Healing Winds talent, while in Ascension, Monkey King regenerates his health."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/6/66/Crystal_Heavenly_Jingu_Strike_front.gif/revision/latest?cb=20260121161139",
+                "https://static.wikia.nocookie.net/shadowfight/images/2/2a/Crystal_Heavenly_Jingu_Strike_down.gif/revision/latest?cb=20260122051318"
+            ],
+            "name": "King's Staff",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/2/25/Icon_ability_Monkey_King_Rage2.png/revision/latest?cb=20230928192157"
+            ],
+            "description": {
+                "general": "When attacking an opponent, Monkey King gains the Power of Jingu . Once he has a full charge, he can use special attacks- called Jingu Techniques . Monkey King can perform Jingu Techniques from the ground or while in Ascension .",
+                "detailed": "With Heavenly Energy talent, heavenly Attacks give more Power of Jingu.\nWith Troublemaker talent, by taking damage, the Monkey King gets Power of Jingu.\nWith Smugness talent, each successful staff attack increases the damage of a subsequent Jingu Technique. This effect stacks and persists between rounds.\nWith Rude Mockery talent, by using Taunts, the Monkey King gains the Power of Jingu."
+            }
+        }
+    ]
+}

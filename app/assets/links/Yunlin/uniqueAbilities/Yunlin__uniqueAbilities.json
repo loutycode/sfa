@@ -1,0 +1,94 @@
+{
+    "Original": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/3/33/Yunlin_ability_1.gif/revision/latest?cb=20231117233657"
+            ],
+            "name": "Rabbit's Blessing",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/d/d3/Icon_ability_Yunlin_Shadow_Parts.png/revision/latest?cb=20230929001524",
+                "https://static.wikia.nocookie.net/shadowfight/images/4/4a/Yunlin_ability_01.png/revision/latest?cb=20250527085831"
+            ],
+            "description": {
+                "general": "Yunlin can use shadow abilities without entering the shadow form - each Shadow Ability draws only a third of her shadow energy.",
+                "detailed": "With Rabbit of Chang'e talent, Shadow Abilities draw only a quarter of Yunlin's shadow energy."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/3/33/Yunlin_ability_1.gif/revision/latest?cb=20231117233657",
+                "https://static.wikia.nocookie.net/shadowfight/images/8/81/Yunlin_shadow.gif/revision/latest?cb=20250116074420",
+                "https://static.wikia.nocookie.net/shadowfight/images/6/69/Yunlin_heal.gif/revision/latest?cb=20250116074454"
+            ],
+            "name": "Lunar Flute Melodies",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/f/f7/Icon_ability_Yunlin_Flute.png/revision/latest?cb=20230929001629"
+            ],
+            "description": {
+                "general": "Yunlin's Shadow Abilities are divided into two types. The first type is the Flute Melodies . The first ability of this type, Enchantment Melody , stuns her opponent.",
+                "detailed": "With Healing Melody talent, a separate Flute Melody heals Yunlin when used.\nWith Replenishing Melody talent, a separate Flute Melody absorbs the opponent's shadow energy when used.\nWith Moonlight Sonata talent, Yunlin's Flute Melodies are enhanced: stun duration, healing, and shadow energy absorption are increased.\nWith Twilight Echoes talent, Yunlin's damage is increased with each Flute Melody used."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/8/88/Yunlin_ability_3.gif/revision/latest?cb=20231117235251",
+                "https://static.wikia.nocookie.net/shadowfight/images/9/9b/Yunlin_invisible.gif/revision/latest?cb=20250116074517",
+                "https://static.wikia.nocookie.net/shadowfight/images/8/89/Yunlin_ethreal.gif/revision/latest?cb=20250116074542"
+            ],
+            "name": "Chime of the Forest Charms",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/e/e2/Icon_ability_Yunlin_Bell.png/revision/latest?cb=20230929001756"
+            ],
+            "description": {
+                "general": "Yunlin's Shadow Abilities are divided into two types. The second type is the Charm Chimes . The first ability of this type, Charm of Winds , teleports Yunlin behind her opponent's back.",
+                "detailed": "With Charm of Spirits talent, a separate Charm Chime will make Yunlin ethereal when used.\nWith Charm of Mists talent, a separate Charm Chime will make Yunlin invisible when used.\nWith Facing the Fear talent, after a successful Charm Chime, the Flute-Staff's next attack deals increased damage and breaks the opponent's block. The effect resets when taking damage.\nWith Scorching Moonbeam talent, a Charm Chime will leave a moonbeam that will set Yunlin's opponent on fire."
+            }
+        }
+    ],
+    "Yunlin, Chang'e's Reflection": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/f/f6/Legendary_Yunlin_ability_1.gif/revision/latest?cb=20261026132812"
+            ],
+            "name": "Rabbit's Blessing",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/d/d3/Icon_ability_Yunlin_Shadow_Parts.png/revision/latest?cb=20230929001524",
+                "https://static.wikia.nocookie.net/shadowfight/images/4/4a/Yunlin_ability_01.png/revision/latest?cb=20250527085831"
+            ],
+            "description": {
+                "general": "Yunlin can use shadow abilities without entering the shadow form - each Shadow Ability draws only a third of her shadow energy.",
+                "detailed": "With Rabbit of Chang'e talent, Shadow Abilities draw only a quarter of Yunlin's shadow energy."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/f/f6/Legendary_Yunlin_ability_1.gif/revision/latest?cb=20261026132812",
+                "https://static.wikia.nocookie.net/shadowfight/images/1/1f/Legendary_Yunlin_shadow.gif/revision/latest?cb=20261026133618",
+                "https://static.wikia.nocookie.net/shadowfight/images/6/63/Legendary_Yunlin_heal.gif/revision/latest?cb=20261026134013"
+            ],
+            "name": "Lunar Flute Melodies",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/f/f7/Icon_ability_Yunlin_Flute.png/revision/latest?cb=20230929001629"
+            ],
+            "description": {
+                "general": "Yunlin's Shadow Abilities are divided into two types. The first type is the Flute Melodies . The first ability of this type, Enchantment Melody , stuns her opponent.",
+                "detailed": "With Healing Melody talent, a separate Flute Melody heals Yunlin when used.\nWith Replenishing Melody talent, a separate Flute Melody absorbs the opponent's shadow energy when used.\nWith Moonlight Sonata talent, Yunlin's Flute Melodies are enhanced: stun duration, healing, and shadow energy absorption are increased.\nWith Twilight Echoes talent, Yunlin's damage is increased with each Flute Melody used."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/8/85/Legendary_Yunlin_ability_3.gif/revision/latest?cb=20261026134632",
+                "https://static.wikia.nocookie.net/shadowfight/images/6/62/Legendary_Yunlin_invisible.gif/revision/latest?cb=20261026134854",
+                "https://static.wikia.nocookie.net/shadowfight/images/6/6f/Legendary_Yunlin_ethreal.gif/revision/latest?cb=20261026135234"
+            ],
+            "name": "Chime of the Forest Charms",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/e/e2/Icon_ability_Yunlin_Bell.png/revision/latest?cb=20230929001756"
+            ],
+            "description": {
+                "general": "Yunlin's Shadow Abilities are divided into two types. The second type is the Charm Chimes . The first ability of this type, Charm of Winds , teleports Yunlin behind her opponent's back.",
+                "detailed": "With Charm of Spirits talent, a separate Charm Chime will make Yunlin ethereal when used.\nWith Charm of Mists talent, a separate Charm Chime will make Yunlin invisible when used.\nWith Facing the Fear talent, after a successful Charm Chime, the Flute-Staff's next attack deals increased damage and breaks the opponent's block. The effect resets when taking damage.\nWith Scorching Moonbeam talent, a Charm Chime will leave a moonbeam that will set Yunlin's opponent on fire."
+            }
+        }
+    ]
+}

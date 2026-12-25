@@ -1,0 +1,63 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/9/9b/Xiang_Tzu_ability_1.gif/revision/latest?cb=20231117235727"
+        ],
+        "name": "Blazing Rage",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/e/e0/Xiangtzuabil.png/revision/latest?cb=20230929003823"
+        ],
+        "description": {
+            "general": "While dealing and taking damage, Xiang Tzu gains Rage . When he accumulates a full bar of Rage , he automatically goes on Rampage with an explosion that pushes the opponent away.",
+            "detailed": "With Three Styles Path talent, Xiang Tzu's staff attack grants him more rage.\nWith Adrenalin Trace talent, Xiang Tzu's lost adrenaline turn into rage.\nWith Seeing Red talent, the explosion pushes the opponent further and covers the distance of the entire map.\nWith Cycle of Rage talent, successful attacks in Rampage gives Xiang Tzu Rage.\nWith Pain is Everything talent, Xiang Tzu can stab a sai into his leg to gain a lot of rage while taking damage."
+        },
+        "previews local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Blazing Rage\\Blazing Rage___Xiang_Tzu_ability_1.gif"
+        ],
+        "icons local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Blazing Rage\\Blazing Rage___Xiangtzuabil.png"
+        ]
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/9/9b/Xiang_Tzu_ability_1.gif/revision/latest?cb=20231117235727"
+        ],
+        "name": "Rampage",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/f/fa/Xiangtzuabil2.png/revision/latest?cb=20230929004133",
+            "https://static.wikia.nocookie.net/shadowfight/images/4/48/Xiang_tzu_ability_2.png/revision/latest?cb=20250527085600"
+        ],
+        "description": {
+            "general": "While on a Rampage , Xiang Tzu is more vulnerable to damage, but his weapon attacks become more effective and break his opponent's block.",
+            "detailed": "With Prison Shank talent, he gains a knife as ranged attack, hitting the opponent with the ranged attack in Rampage causes them to be knocked down.\nWith All Or Nothing talent, successful attacks in Rampage set the opponent on fire, but Xiang Tzu becomes more vulnerable to damage."
+        },
+        "previews local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Rampage\\Rampage___Xiang_Tzu_ability_1.gif"
+        ],
+        "icons local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Rampage\\Rampage___Xiangtzuabil2.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Rampage\\Rampage___Xiang_tzu_ability_2.png"
+        ]
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/d/d3/Xiang_Tzu_ability_3.gif/revision/latest?cb=20231118000242"
+        ],
+        "name": "Adrenaline in the Blood",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/6/68/Xiangtzuabil1.png/revision/latest?cb=20230929004243",
+            "https://static.wikia.nocookie.net/shadowfight/images/1/16/Xiang_Tzu_ability_01.png/revision/latest?cb=20250527085829"
+        ],
+        "description": {
+            "general": "Xiang Tzu's lost health becomes Adrenaline . The level of Adrenaline gradually decreases. Xiang Tzu's successful attacks turn some of his Adrenaline back into health.",
+            "detailed": "With Immediate Payback talent, all the adrenaline turns back into health.\nWith Vendetta talent, the Adrenaline cannot drop down below a certain point.\nWith Pain Is Nothing talent, Xiang Tzu health directly turns into adrenaline instead of receiving damage, but losing adrenaline will cause Xiang Tzu to lose health."
+        },
+        "previews local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Adrenaline in the Blood\\Adrenaline in the Blood___Xiang_Tzu_ability_3.gif"
+        ],
+        "icons local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Adrenaline in the Blood\\Adrenaline in the Blood___Xiangtzuabil1.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Adrenaline in the Blood\\Adrenaline in the Blood___Xiang_Tzu_ability_01.png"
+        ]
+    }
+]

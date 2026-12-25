@@ -1,0 +1,38 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/5/57/Midnight_Shadow_Shift.gif/revision/latest?cb=20210719153250"
+        ],
+        "name": "Shadow Shift",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/9/9e/Shadowshift.png/revision/latest?cb=20230929202153",
+            "https://static.wikia.nocookie.net/shadowfight/images/7/75/Midnight_ability_1.png/revision/latest?cb=20250527085606"
+        ],
+        "description": {
+            "general": "If her attack does not hit the opponent, Midnight vanishes from this dimension for a short time.",
+            "detailed": "With Distant Shift talent, when Midnight uses her ranged weapon, Shadow Shift will activate.\nWith Precise Shift talent, if Midnight attacks or backs off in Shadow Shift, she will reappear closer or farther respectively."
+        }
+    },
+    {
+        "previews": [],
+        "name": "Evasion Technique",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/8/8e/Evasiontechnique.png/revision/latest?cb=20230929202250"
+        ],
+        "description": {
+            "general": "Every time Midnight dodges an attack, she gets shadow energy.",
+            "detailed": "With Best Agent talent, Every time Midnight uses Evasion Technique, the amount of Shadow Energy she gains from it will increase. This effect can stack and persist between rounds."
+        }
+    },
+    {
+        "previews": [],
+        "name": "Successful Experiment",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/6/60/Experiment.png/revision/latest?cb=20230929202340"
+        ],
+        "description": {
+            "general": "Midnight has unique shadow abilities: Removal - her ultra-precise attack, and Blink - the stance that allows you to counter the opponent's attack and instantly appear behind their back.",
+            "detailed": "With Survival Course talent, when Midnight successfully uses Blink, she will restore some health.\nWith Terror of the Shadow Squads talent, when Midnight successfully uses Removal, she can burn out all of the opponent's Shadow Energy.\nWith The Executioner Herald talent, when Midnight is in shadow form, her successful Sai attacks reset the cooldown of her Shadow Abilities and give her a full charge of shadow energy.\nWith For the Chancellor talent, when Midnight is in shadow form, her successful Sai attacks deal critical damage."
+        }
+    }
+]

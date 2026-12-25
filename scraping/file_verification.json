@@ -1,6 +1,10 @@
 {
     "Kate": {
-        "uniqueAbilities": [],
+        "uniqueAbilities": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\uniqueAbilities\\Common\\Liquidator's Daughter\\Liquidator's Daughter___Icon_ability_Liquidator_01.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\uniqueAbilities\\Common\\Liquidator's Daughter\\Liquidator's Daughter___Kate_ability_liquidator_daughter.gif",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\uniqueAbilities\\Common\\Experienced Soldier\\Experienced Soldier___Icon_abity_Liquidator_02.png"
+        ],
         "attacks": [],
         "shadowAbilities": [],
         "heroLevels": [],
@@ -140,7 +144,12 @@
         "voiceLines": []
     },
     "Shang": {
-        "uniqueAbilities": [],
+        "uniqueAbilities": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\uniqueAbilities\\Common\\Shadow Energy Adept\\Shadow Energy Adept___Icon_ability_Monk_01.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\uniqueAbilities\\Common\\Shadow Energy Adept\\Shadow Energy Adept___Shang_ability_shadow_energy_adept.gif",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\uniqueAbilities\\Common\\Shadow Protection\\Shadow Protection___Icon_ability_Monk_02.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\uniqueAbilities\\Common\\Shadow Protection\\Shadow Protection___Shang_ability_shadow_protection.gif"
+        ],
         "attacks": [],
         "shadowAbilities": [],
         "heroLevels": [],
@@ -210,7 +219,13 @@
         "voiceLines": []
     },
     "Butcher_(SF4)": {
-        "uniqueAbilities": [],
+        "uniqueAbilities": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\uniqueAbilities\\Epic\\Meat Hook\\Meat Hook___Icon_ability_Butcher_Hook.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\uniqueAbilities\\Epic\\Meat Hook\\Meat Hook___ButcherRangedAttack.gif",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\uniqueAbilities\\Epic\\Cattle Cage\\Cattle Cage___Icon_ability_Butcher_Walls.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\uniqueAbilities\\Epic\\Cattle Cage\\Cattle Cage___ButcherCattleCage.gif",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\uniqueAbilities\\Epic\\Cattle Cage\\Cattle Cage___Butcher_ability_1.png"
+        ],
         "attacks": [],
         "shadowAbilities": [],
         "heroLevels": [],
@@ -224,7 +239,12 @@
         "voiceLines": []
     },
     "Emperor_(SF4)": {
-        "uniqueAbilities": [],
+        "uniqueAbilities": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\uniqueAbilities\\Epic\\Emperor's Curse\\Emperor's Curse___Icon_ability_Emperor_04.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\uniqueAbilities\\Epic\\Emperor's Curse\\Emperor's Curse___Transformation_Emperor.gif",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\uniqueAbilities\\Epic\\Shadow Beast\\Shadow Beast___Icon_ability_Emperor_01.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\uniqueAbilities\\Epic\\Shadow Beast\\Shadow Beast___Shadow_Beast_basic_attacks.gif"
+        ],
         "attacks": [],
         "shadowAbilities": [],
         "heroLevels": [],
@@ -238,7 +258,16 @@
         "voiceLines": []
     },
     "Xiang_Tzu_(SF4)": {
-        "uniqueAbilities": [],
+        "uniqueAbilities": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Blazing Rage\\Blazing Rage___Xiangtzuabil.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Blazing Rage\\Blazing Rage___Xiang_Tzu_ability_1.gif",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Rampage\\Rampage___Xiangtzuabil2.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Rampage\\Rampage___Xiang_Tzu_ability_1.gif",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Rampage\\Rampage___Xiang_tzu_ability_2.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Adrenaline in the Blood\\Adrenaline in the Blood___Xiangtzuabil1.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Adrenaline in the Blood\\Adrenaline in the Blood___Xiang_Tzu_ability_3.gif",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Adrenaline in the Blood\\Adrenaline in the Blood___Xiang_Tzu_ability_01.png"
+        ],
         "attacks": [],
         "shadowAbilities": [],
         "heroLevels": [],
@@ -252,7 +281,14 @@
         "voiceLines": []
     },
     "Widow_(SF4)": {
-        "uniqueAbilities": [],
+        "uniqueAbilities": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Price of Love\\Price of Love___Price_of_love.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Price of Love\\Price of Love___WidowabilityC.gif",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Sanguine Silk\\Sanguine Silk___Sanguine_silk.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Sanguine Silk\\Sanguine Silk___Widow_Ranged_Attack.gif",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Demonic Intuition\\Demonic Intuition___Demonic_Intuition.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Demonic Intuition\\Demonic Intuition___WidowabilityA.gif"
+        ],
         "attacks": [],
         "shadowAbilities": [],
         "heroLevels": [],

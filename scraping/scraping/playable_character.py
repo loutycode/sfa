@@ -5,7 +5,8 @@ from bs4 import BeautifulSoup
 
 
 class PlayableCharacter:
-    def __init__(self, character_h2s: list[BeautifulSoup]):
+    def __init__(self, character_h2s: list[BeautifulSoup], **kwargs):
+        super().__init__(**kwargs)
         self.H2S = character_h2s
         self.uniqueAbility_h2 = next(
             filter(

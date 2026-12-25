@@ -1,0 +1,58 @@
+{
+    "Original": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/d/d5/SFA_ShadowOnslaught.gif/revision/latest?cb=20220530093534"
+            ],
+            "name": "Shadow Onslaught",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/9/9a/Shadowonslaught.png/revision/latest?cb=20230929173220"
+            ],
+            "description": {
+                "general": "If Kibo has more than half of her shadow energy, she dashes forward with the attack of her katana.",
+                "detailed": "With Fierce Onslaught talent, Shadow Onslaught's damage is increased.\nWith Shadow Agility talent, this ability is activated when Kibo hops, which significantly increases her hop distance.\nWith On the Edge talent, Shadow Onslaught activates if Kibo is on low health, and disregards the shadow bar at this state.\nWith Shadow Supremacy talent, Kibo is invulnerable when dashing with Shadow Onslaught."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/b/b5/SFA_Perfection.gif/revision/latest?cb=20220530153204"
+            ],
+            "name": "Perfection",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/6/60/Perfection.png/revision/latest?cb=20230929173300"
+            ],
+            "description": {
+                "general": "Each successful attack gives Kibo a large amount of shadow energy, but she loses energy if she misses.",
+                "detailed": "With Shadow Accuracy talent, Kibo gains a massive amount of shadow energy with a successful ranged weapon attack.\nWith Shadow Excellence talent, after taking fatal damage, Kibo emits a shadow impulse, gains a lot of shadow energy, and regains some health.\nWith Master talent talent, Kibo gets more shadow energy for her attacks."
+            }
+        }
+    ],
+    "Kibo, the Final Eclipse": [
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/1/1b/Kibo_ShadowOnslaught.gif/revision/latest?cb=20250817103856"
+            ],
+            "name": "Shadow Onslaught",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/9/9a/Shadowonslaught.png/revision/latest?cb=20230929173220"
+            ],
+            "description": {
+                "general": "If Kibo has more than half of her shadow energy, she dashes forward with the attack of her katana.",
+                "detailed": "With Fierce Onslaught talent, Shadow Onslaught's damage is increased.\nWith Shadow Agility talent, this ability is activated when Kibo hops, which significantly increases her hop distance.\nWith On the Edge talent, Shadow Onslaught activates if Kibo is on low health, and disregards the shadow bar at this state.\nWith Shadow Supremacy talent, Kibo is invulnerable when dashing with Shadow Onslaught."
+            }
+        },
+        {
+            "previews": [
+                "https://static.wikia.nocookie.net/shadowfight/images/e/e6/Kibo_Perfection.gif/revision/latest?cb=20250817103925"
+            ],
+            "name": "Perfection",
+            "icons": [
+                "https://static.wikia.nocookie.net/shadowfight/images/6/60/Perfection.png/revision/latest?cb=20230929173300"
+            ],
+            "description": {
+                "general": "Each successful attack gives Kibo a large amount of shadow energy, but she loses energy if she misses.",
+                "detailed": "With Shadow Accuracy talent, Kibo gains a massive amount of shadow energy with a successful ranged weapon attack.\nWith Shadow Excellence talent, after taking fatal damage, Kibo emits a shadow impulse, gains a lot of shadow energy, and regains some health.\nWith Master talent talent, Kibo gets more shadow energy for her attacks."
+            }
+        }
+    ]
+}

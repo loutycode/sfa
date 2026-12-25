@@ -1,0 +1,28 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/b/b9/Shang_ability_shadow_energy_adept.gif/revision/latest?cb=20220608112226"
+        ],
+        "name": "Shadow Energy Adept",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/e/ee/Icon_ability_Monk_01.png/revision/latest?cb=20230927211217"
+        ],
+        "description": {
+            "general": "Shang gains bonus shadow energy for every attack.",
+            "detailed": "With Scourge Arrow talent, Shang's ranged attack deals shadow damage and stuns the opponent.\nWith Shadow Genesis talent, Shang rapidly generates Shadow energy at the beginning of the round.\nWith Weak Points talent, any shadow damage dealt will increase his shadow power. This applies to shadow abilities and Scourge Arrow.\nWith Shadow Suppression talent, blocked attacks give Shang more shadow energy."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/4/4f/Shang_ability_shadow_protection.gif/revision/latest?cb=20220608112330"
+        ],
+        "name": "Shadow Protection",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/2/2f/Icon_ability_Monk_02.png/revision/latest?cb=20230927211234"
+        ],
+        "description": {
+            "general": "In the shadow form Shang absorbs damage using his shadow energy.",
+            "detailed": "With Shadow Consumption talent, Shang heals every time he enters shadow form.\nWith Shadow Finale talent, Shang enters shadow form upon taking fatal damage.\nWith Gloom Explosion talent, attacks that go past Shadow Protection's limit will cause Shang to unleash an explosion of shadow energy, knocking the opponent back.\nWith Trance talent, Shadow Protection is much tougher.\nStyle of the Dragon talent increases the area of effect of his abilities, while Style of the Viper talent reduces the startup time of his abilities."
+        }
+    }
+]

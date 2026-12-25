@@ -1,0 +1,30 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/e/eb/HongJoo_ability_triumph_anticipation.gif/revision/latest?cb=20210728060639"
+        ],
+        "name": "Triumph Anticipation",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/2/25/Rare_wpn_hongjoo.png/revision/latest?cb=20250527085709"
+        ],
+        "description": {
+            "general": "By continuously attacking the opponent, Hong-Joo builds up his energy. After filling his energy bar, Hong-Joo is ready to use his signature attack - Triumph .",
+            "detailed": "With Dramaturgy talent, each time Triumph is fully charged, the damage of Fireworks and Triumph is increased. This effect stacks and persists between rounds.\nWith Acrobat's Secret talent, Triumph restores Hong-Joo's health.\nWith Spectacular Landing talent, Triumph shakes the battlefield with force, stunning the opponent on the ground and knocks them off their feet.\nWith Encore talent, Hong-Joo may end the Triumph with another attack.\nWith Dancing Fool talent, Hong-Joo does not fall when he receives a critical attack, keeping his balance.\nWith Acting Mastery talent, during the Triumph, Hong-Joo becomes temporary invulnerable."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/b/bf/Hong-Joo_blazing_bite.gif/revision/latest?cb=20220606090916",
+            "https://static.wikia.nocookie.net/shadowfight/images/6/6e/Hong-Joo_Blazing_Flight.gif/revision/latest?cb=20220606090944"
+        ],
+        "name": "Blazing Bite/Blazing Flight",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/9/90/Icon_ability_HongJoo_02_1_%281%29.png/revision/latest?cb=20230928185402",
+            "https://static.wikia.nocookie.net/shadowfight/images/f/fc/Hong%C7%B0oo_ability_2_2.png/revision/latest?cb=20250526042038"
+        ],
+        "description": {
+            "general": "Hong-Joo uses his Firework to attack his opponent with a burst of sparks.",
+            "detailed": "Hong-Joo uses his Firework to attack his opponent with a burst of sparks.\nWith Blazing Bite talent: Ranged attack: Hong-Joo will use his firework to attack his opponent with a burst of sparks.\nWith Blazing Flight talent: Ranged attack: Hong-Joo will throw a firework that explodes and deals splash damage when it hits the opponent, the back wall or travelled through a set distance.\nWith Dramaturgy talent, each time Triumph is fully charged, the damage of Fireworks and Triumph is increased. This effect stacks and persists between rounds.\nWith Rehearsed Combo talent, Hong-Joo's Fireworks give him a lot of energy when they hit the opponent.\nWith Special Effects talent, Hong-Joo Fireworks temporarily blind the opponent on hit."
+        }
+    }
+]

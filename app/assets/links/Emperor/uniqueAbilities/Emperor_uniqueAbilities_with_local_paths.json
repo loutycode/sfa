@@ -1,0 +1,40 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/7/75/Transformation_Emperor.gif/revision/latest?cb=20241205130559"
+        ],
+        "name": "Emperor's Curse",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/7/78/Icon_ability_Emperor_04.png/revision/latest?cb=20230928135630"
+        ],
+        "description": {
+            "general": "When the Emperor enters shadow form, the Shadow Beast bursts out of him with an explosion and deals damage to the opponent.",
+            "detailed": "With Innate Shadow Energy talent, the Shadow Beast transforms with full shadow energy.\nWith Survival of the Fittest talent, the Shadow Beast restores health upon transformation.\nWith Wild Explosion talent, the blast sends a ripple of shadow energy across the ground as well as increasing the damage of the explosion."
+        },
+        "previews local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\uniqueAbilities\\Epic\\Emperor's Curse\\Emperor's Curse___Transformation_Emperor.gif"
+        ],
+        "icons local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\uniqueAbilities\\Epic\\Emperor's Curse\\Emperor's Curse___Icon_ability_Emperor_04.png"
+        ]
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/c/c1/Shadow_Beast_basic_attacks.gif/revision/latest?cb=20241205125553"
+        ],
+        "name": "Shadow Beast",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/c/c2/Icon_ability_Emperor_01.png/revision/latest?cb=20230928140505"
+        ],
+        "description": {
+            "general": "The Shadow Beast is constantly in shadow form. All its attacks restore its health.",
+            "detailed": "Aggression is critical to the Shadow Beast; compared to the Emperor, it is very fragile.\nThe Shadow Beast cannot be knocked out of Shadow form by Azuma or Jack Bulwark. Any other anti-shadow effects still apply.\nWith Sharp Claws talent, the Shadow Beast's attacks inflict Wounds on the opponent, dealing damage over time.\nWith Smell of Terror talent, all health restoration is increased.\nWith Shadow Glands talent, the Beast can perform two different shadow moves within a time period."
+        },
+        "previews local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\uniqueAbilities\\Epic\\Shadow Beast\\Shadow Beast___Shadow_Beast_basic_attacks.gif"
+        ],
+        "icons local": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\uniqueAbilities\\Epic\\Shadow Beast\\Shadow Beast___Icon_ability_Emperor_01.png"
+        ]
+    }
+]

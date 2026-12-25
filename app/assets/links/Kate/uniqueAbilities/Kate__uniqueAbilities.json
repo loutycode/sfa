@@ -1,0 +1,26 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/0/03/Kate_ability_liquidator_daughter.gif/revision/latest?cb=20220608111803"
+        ],
+        "name": "Liquidator's Daughter",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/5/5d/Icon_ability_Liquidator_01.png/revision/latest?cb=20230927154943"
+        ],
+        "description": {
+            "general": "Kate has mastered the Shadow Burning technique - her successful attacks drain her opponent's shadow energy.",
+            "detailed": "With Skillful Liquidator talent, Shadow Burning drains even more energy from the opponent.\nWith Liquidator's Tenacity talent, Shadow Burning drains shadow energy even if Kate's attack was blocked."
+        }
+    },
+    {
+        "previews": [],
+        "name": "Experienced Soldier",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/0/0d/Icon_abity_Liquidator_02.png/revision/latest?cb=20230927155023"
+        ],
+        "description": {
+            "general": "Kate's unique combat training gives her a huge arsenal of special talents and abilities.",
+            "detailed": "With At the Ready talent, Kate deals a lot more damage from the start of a round until she gets hit.\nWith Coup de Grâce talent, if your opponent has less than 30% health, Kate's successful heavy attack will defeat them instantly.\nWith Legionary Assault talent, blocked attacks deal extra damage and push the opponent further.\nWith Father's Pistol talent, Kate's crossbow is replaced by a pistol with 3 charges.\nWith Residual Shadow Energy talent, every time Kate enters shadow form, her shadow power increases. This effect stacks and lasts between rounds.\nWith Never Surrender! talent, Kate's successful attacks restore her health if she has less than 30% health left."
+        }
+    }
+]

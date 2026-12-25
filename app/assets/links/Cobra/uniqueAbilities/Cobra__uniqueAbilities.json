@@ -1,0 +1,42 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/d/d2/Cobra_Chargebite.gif/revision/latest?cb=20210904141711"
+        ],
+        "name": "Chargebite",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/6/6f/Icon_ability_Viper_charge.png/revision/latest?cb=20230929211429",
+            "https://static.wikia.nocookie.net/shadowfight/images/f/fd/Cobra_ability_1.png/revision/latest?cb=20250527085603"
+        ],
+        "description": {
+            "general": "Cobra charges up her katars for some time. Charged katars pierce the opponent's block.",
+            "detailed": "With Ardor talent, Cobra regains her health if she hits the opponent with the charged katars.\nWith Self-Sharpening Blades talent, Cobra's katars damage increases every time she hits the opponent with charged katars.\nWith Flagship Product talent, Chargebite's cooldown starts immediately after its activation."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/1/1a/Cobra_Serpentoxin.gif/revision/latest?cb=20210906092740"
+        ],
+        "name": "Serpentoxin",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/8/89/Icon_ability_Viper_toxin_lobby.png/revision/latest?cb=20230929211455",
+            "https://static.wikia.nocookie.net/shadowfight/images/6/69/Cobra_ability_3.png/revision/latest?cb=20250527085606"
+        ],
+        "description": {
+            "general": "A pod of Serpentoxin explodes automatically with every third of Cobra's lost health. Serpentoxin temporarily reduces the damage of the opponent in range.",
+            "detailed": "With Composure talent, the exploded pod of Serpentoxin gives Cobra shadow energy.\nWith Pernicious Toxin talent, Serpentoxin lasts longer, not allowing the opponent to regenerate health.\nWith Established Production talent, Cobra gets an extra pod of Serpentoxin, which now activates every quarter of her lost health.\nWith Plan B talent, Cobra deals increased damage if she has used up all Serpentoxin pods."
+        }
+    },
+    {
+        "previews": [],
+        "name": "Serpentoxin Cloud (appears after the third talent is chosen)",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/7/7f/Serpentoxincloud.png/revision/latest?cb=20230929211614",
+            "https://static.wikia.nocookie.net/shadowfight/images/5/58/Cobra_ability_2.png/revision/latest?cb=20250527085604"
+        ],
+        "description": {
+            "general": "The clouds afflict the opponent standing in it with Serpentoxin .",
+            "detailed": "With Persistent Diffusion talent, the pod explosion leaves a cloud of Serpentoxin.\nWith Diffusing Blast talent, use of a Shadow ability leaves behind a cloud of Serpentoxin.\nWith Secret Formula talent, Cobra regenerates her health in a cloud of Serpentoxin."
+        }
+    }
+]

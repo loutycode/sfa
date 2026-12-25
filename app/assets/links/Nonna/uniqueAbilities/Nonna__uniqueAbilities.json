@@ -1,0 +1,45 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/4/49/Nonna_fox.gif/revision/latest?cb=20251117043134"
+        ],
+        "name": "Blazing Hunt",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/4/4d/Icon_ability_Nonna_hunt.png/revision/latest?cb=20251117151609"
+        ],
+        "description": {
+            "general": "After performing 3 series of attacks, Nonna summons a Fire spirit in the shape of a Wolf , which charges at her opponent. Successful Wolf attacks bring Nonna Flames .",
+            "detailed": "With Unbreakable Chieftain talent, Nonna is less vulnerable to damage taken while Unbreakable. After taking damage while Unbreakable, Nonna is immediately ready to summon a Fire spirit in the form of a Wolf."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/c/c9/Nonna_owl.gif/revision/latest?cb=20251117043303"
+        ],
+        "name": "Fire Grip",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/2/21/Icon_ability_Nonna_grip.png/revision/latest?cb=20251117151627"
+        ],
+        "description": {
+            "general": "Nonna's ranged attack is a flying Fire spirit in the shape of an Owl that can latch onto an opponent or wall. When reactivated, the Owl flies back, stunning the opponent on hit. Successful Owl attacks bring Nonna Flames .",
+            "detailed": "With Flame Tongues talent, if the ranged attack was successful, it recharges immediately after Owl returns.\nWith Legends of the Northlands talent, if Nonna did not reactivate ranged attack, the Fire spirit in the form of an Owl will return on its own."
+        }
+    },
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/2/27/Nonna_flame_form.gif/revision/latest?cb=20251117043336",
+            "https://static.wikia.nocookie.net/shadowfight/images/d/de/Nonna_bear_special_attack.gif/revision/latest?cb=20251117043428",
+            "https://static.wikia.nocookie.net/shadowfight/images/1/19/Nonna_bear_heavy_attack.gif/revision/latest?cb=20251117043510",
+            "https://static.wikia.nocookie.net/shadowfight/images/f/f1/Nonna_bear_spinning_attack.gif/revision/latest?cb=20251117043540"
+        ],
+        "name": "True Self",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/5/52/Icon_ability_Nonna_bear_2.png/revision/latest?cb=20251118064358",
+            "https://static.wikia.nocookie.net/shadowfight/images/9/9f/Icon_ability_Nonna_bear.png/revision/latest?cb=20251117151643"
+        ],
+        "description": {
+            "general": "Nonna can enter Flame Form , in which her weapon breaks through block. During successful weapon attacks in this form, Nonna assumes her True Shape . Flame Form is available to Nonna even when her Flame bar is not full.",
+            "detailed": "With Survival of the Fittest talent, if the opponent has less than 25% health, a successful True Shape attack instantly defeats them.\nWith Hot Blood talent, when Nonna is low on health, she is invulnerable when entering Flame form.\nWith A Beast Hungry as Flame talent, the more Flames Nonna has when entering Flame Form, the more damage her True Shape attacks will deal.\nWith The Great Hearth talent, upon exiting Flame form, Nonna retains Flame form's power for one more attack."
+        }
+    }
+]

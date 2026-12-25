@@ -1,0 +1,16 @@
+[
+    {
+        "previews": [
+            "https://static.wikia.nocookie.net/shadowfight/images/d/df/Jet_Shadow_Harmony.gif/revision/latest?cb=20210719153210"
+        ],
+        "name": "Wasteland Harmony",
+        "icons": [
+            "https://static.wikia.nocookie.net/shadowfight/images/e/ef/Jet_blade.png/revision/latest?cb=20250805085047",
+            "https://static.wikia.nocookie.net/shadowfight/images/c/c2/Icon_ability_Jet_01_1.png/revision/latest?cb=20260610134703"
+        ],
+        "description": {
+            "general": "Jet gains a Harmony Charge for each successful attack and loses two if she gets hit. Each Harmony Charge increases Jet's physical damage.",
+            "detailed": "The more Charges Jet has, the more she glows blue. Jet can gain a maximum of 16 Charges at any time.\nWith Great Start talent, Jet receives 8 Harmony Charges at the beginning of each round.\nWith Soul of the Wasteland talent, the first 4 Harmony Charges are permanent.\nWith Shadow Oasis talent, all the Charges are spent when Jet enters shadow form, with each one restoring Jet's HP.\nWith Sand Storm talent, Harmony Charges also increase shadow damage."
+        }
+    }
+]
