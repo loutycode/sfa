@@ -13,13 +13,11 @@ from playwright.async_api import (
     APIResponse,
     Error,
     TimeoutError,
-    async_playwright,
 )
 from playwright.sync_api import sync_playwright
 from rich.console import Console
 from rich.progress import Progress, SpinnerColumn, TaskID, TextColumn
-
-from scraping import playable_character
+from scraping.playable_character import PlayableCharacter
 
 CONSOLE = Console()
 PROGRESS = Progress(
@@ -39,7 +37,7 @@ VERIFY_DOWNLOADS: dict[str:list] = {}
 BASE_PAGE_URL = "https://shadowfight.fandom.com"
 
 
-class Character:
+class Character(PlayableCharacter):
     def __init__(
         self,
         name: str,
@@ -47,7 +45,7 @@ class Character:
         category: str,
         url: str,
         image_url: str,
-        isShasow: bool = True,
+        isShadow: bool = True,
     ):
         self.name = name
         self.faction = faction
@@ -55,7 +53,7 @@ class Character:
         self.url = url
         self.image_url = image_url
         self.name_from_url = url.split("/")[-1]
-        self.isShadow = self.isShadow
+        self.isShadow = isShadow
 
     def json_file_path_extractor(self, section: str):
         return (
@@ -67,7 +65,7 @@ class Character:
         task = progress.add_task(
             f"[bold cyan]Fetching {self.name.upper()} page's H2 tags..."
         )
-        character_html_file = HTML_DIR / f"{self.name_from_url}.html"
+        character_html_file = HTML_DIR / f"{self.name.lower()}.html"
 
         if character_html_file.is_file():
             progress.update(
@@ -82,7 +80,10 @@ class Character:
                 name_from_url=self.name_from_url, name=self.name, progress=progress
             )
 
-        progress.update(task, description="[bold cyan]Retrieving html file h2 tags...")
+        progress.update(
+            task,
+            description=f"[bold cyan]Retrieving {self.name}'s html file h2 tags...",
+        )
         html = character_html_file.read_text(encoding="utf-8")
         soup = BeautifulSoup(html, "lxml")
         h2s = soup.find_all("h2")
@@ -95,14 +96,14 @@ class Character:
         return h2s
 
 
-async def SAVE_HTML(name: str, name_from_url: str, progress: Progress):
+def SAVE_HTML(name: str, name_from_url: str, progress: Progress):
     HTML_DIR.mkdir(exist_ok=True)
-    file_path = HTML_DIR / f"{name_from_url}.html"
+    file_path = HTML_DIR / f"{name.lower()}.html"
 
-    async with async_playwright() as p:
+    with sync_playwright() as p:
         task = progress.add_task("[bold cyan]Launching browser...")
-        browser = await p.firefox.launch(headless=True)
-        page = await browser.new_page()
+        browser = p.firefox.launch(headless=True)
+        page = browser.new_page()
         progress.remove_task(task)
 
         task = progress.add_task(f"[bold cyan]Fetching[/] {name.upper()}'s html page")
@@ -112,9 +113,17 @@ async def SAVE_HTML(name: str, name_from_url: str, progress: Progress):
         )
         progress.remove_task(task)
 
-        await browser.close()
+        task = progress.add_task(f"[bolde cyan]Saving {name}'s html page file...")
+        page.goto(
+            f"https://shadowfight.fandom.com/wiki/{name_from_url}",
+            wait_until="domcontentloaded",
+        )
+        file_path.write_text(page.content(), encoding="utf-8")
+        progress.remove_task(task)
+
+        browser.close()
     progress.console.log(
-        f"[bold cyan]\x1b[1m✔\x1b[22m {name.upper()}'s html file saved to[/] [bold white]{file_path}"
+        f"[bold cyan]\x1b[1m✔\x1b[22m {name.upper()}'s html file saved to[/] [bold #0087ff]{file_path}"
     )
 
 
@@ -200,11 +209,11 @@ def _POPULATE_VERIFICATION_DICT():
                     }
 
 
-def _SAVE_VERIFICATION_DICT():
-    global VERIFY_DOWNLOADS
+def _SAVE_VERIFICATION_DICT(verify_downloads: dict):
+    # global VERIFY_DOWNLOADS
     file = Path(__file__).parent / "file_verification.json"
     file.write_text(
-        json.dumps(VERIFY_DOWNLOADS, indent=4, ensure_ascii=False), encoding="utf-8"
+        json.dumps(verify_downloads, indent=4, ensure_ascii=False), encoding="utf-8"
     )
 
 
@@ -260,6 +269,7 @@ def get_links():
 
 
 def SAVE_DETAILS_JSON_FILE(
+    character: Character,
     name: str,
     progress: Progress,
     destination: str,
@@ -270,7 +280,7 @@ def SAVE_DETAILS_JSON_FILE(
     folder.mkdir(parents=True, exist_ok=True)
 
     file_path = folder / f"{name}__{destination}.json"
-    H2S = playable_character.character_detail(character_name=name, progress=progress)
+    H2S = character.details(progress=progress)
     for headers in H2S:
         if headers.get_text("", strip=True).replace("[]", "").strip() == h2_identifire:
             h2 = headers
@@ -309,8 +319,6 @@ with PROGRESS as progress:
         "[bold cyan]Initializing GLOBAL VARIABLES...", total=None
     )
 
-    _POPULATE_VERIFICATION_DICT()
-
     ASSET_FOLDER = Path(__file__).resolve().parent.parent / "app/assets"
     HTML_DIR = Path(__file__).resolve().parent / "html_files"
     SFA_CHARACTERS_HTML_FILE = HTML_DIR / "Characters_(SF4).html"
@@ -335,7 +343,7 @@ with PROGRESS as progress:
             browser.close()
 
         progress.console.log(
-            f"[bold green]]\x1b[1m✔\x1b[22m SF4 character htm file saved to[/] {SFA_CHARACTERS_HTML_FILE}"
+            f"[bold green]]\x1b[1m✔\x1b[22m SF4 character htm file saved to[/] [bold #0087ff]{SFA_CHARACTERS_HTML_FILE}"
         )
 
         html = SFA_CHARACTERS_HTML_FILE.read_text(encoding="utf-8")
@@ -343,12 +351,15 @@ with PROGRESS as progress:
         SFA_PAGE_H2S = SFA_SOUP.find_all("h2")
     else:
         progress.console.log(
-            f"[bold green]]\x1b[1m✔\x1b[22m SF4 character html file already exist at[/] {SFA_CHARACTERS_HTML_FILE}"
+            f"[bold green]]\x1b[1m✔\x1b[22m SF4 character html file already exist at[/] [bold #0087ff]{SFA_CHARACTERS_HTML_FILE}"
         )
 
         html = SFA_CHARACTERS_HTML_FILE.read_text(encoding="utf-8")
         SFA_SOUP = BeautifulSoup(html, "lxml")
         SFA_PAGE_H2S = SFA_SOUP.find_all("h2")
+
+    _POPULATE_VERIFICATION_DICT()
+    _SAVE_VERIFICATION_DICT(VERIFY_DOWNLOADS)
 
     # dybasty characters
 

@@ -1,0 +1,364 @@
+import GLOBAL_VAR
+from bs4 import BeautifulSoup
+from rich.progress import Progress
+from scraping.playable_character import PlayableCharacter
+
+
+class Character(PlayableCharacter):
+    def __init__(
+        self,
+        name: str,
+        faction: str,
+        category: str,
+        url: str,
+        image_url: str,
+        isShadow: bool = True,
+    ):
+        self.name = name
+        self.faction = faction
+        self.category = category
+        self.url = url
+        self.image_url = image_url
+        self.name_from_url = url.split("/")[-1]
+        self.isShadow = isShadow
+
+    def json_file_path_extractor(self, section: str):
+        return (
+            GLOBAL_VAR.ASSET_FOLDER
+            / f"links/{self.name_from_url}/{section}/{self.name_from_url}_{section}.json"
+        )
+
+    def details(self, progress: Progress):
+        task = progress.add_task(
+            f"[bold cyan]Fetching {self.name.upper()} page's H2 tags..."
+        )
+        character_html_file = GLOBAL_VAR.HTML_DIR / f"{self.name.lower()}.html"
+
+        if character_html_file.is_file():
+            progress.update(
+                task, description=f"[bold cyan]{self.name.upper()} html file exist."
+            )
+        else:
+            progress.update(
+                task,
+                description=f"[bold cyan]{self.name.upper()} html file does not exist!",
+            )
+            GLOBAL_VAR.SAVE_HTML(
+                name_from_url=self.name_from_url, name=self.name, progress=progress
+            )
+
+        progress.update(
+            task,
+            description=f"[bold cyan]Retrieving {self.name}'s html file h2 tags...",
+        )
+        html = character_html_file.read_text(encoding="utf-8")
+        soup = BeautifulSoup(html, "lxml")
+        h2s = soup.find_all("h2")
+        progress.remove_task(task)
+
+        progress.console.log(
+            f"[bold cyan]\x1b[1m✔\x1b[22m {self.name.upper()} h2 tags retrieved."
+        )
+
+        return h2s
+
+
+# dybasty characters
+
+SHANG = Character(
+    name="Shang",
+    faction="Dynasty",
+    category="Common",
+    url="https://shadowfight.fandom.com/wiki/Shang",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/4/4d/Preview_art_Monk_base.png",
+)
+
+BUTCHER = Character(
+    name="Butcher",
+    faction="Dynasty",
+    isShadow=False,
+    category="Epic",
+    url="https://shadowfight.fandom.com/wiki/Butcher_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/0/0b/Preview_art_Butcher_base.png",
+)
+
+EMPEROR = Character(
+    name="Emperor",
+    faction="Dysnasty",
+    category="Epic",
+    url="https://shadowfight.fandom.com/wiki/Emperor_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/4/43/Preview_art_Emperor_base.png",
+)
+
+XIANG_TZU = Character(
+    name="Xiang Tzu",
+    faction="Dynasty",
+    isShadow=False,
+    category="Epic",
+    url="https://shadowfight.fandom.com/wiki/Xiang_Tzu_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/1/12/Preview_art_Xiang_Tzu_base.png",
+)
+
+WIDOW = Character(
+    name="Widow",
+    faction="Dynasty",
+    category="Epic",
+    url="https://shadowfight.fandom.com/wiki/Widow_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/e/e0/Preview_art_Widow_base.png",
+)
+
+MONKEY_KING = Character(
+    name="Monkey King",
+    faction="Dynasty",
+    category="Legendary",
+    url="https://shadowfight.fandom.com/wiki/Monkey_King",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/8/88/Preview_art_Monkey_King_base.png",
+)
+
+JUNE = Character(
+    name="June",
+    faction="Dynasty",
+    category="Legendary",
+    url="https://shadowfight.fandom.com/wiki/June_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/8/86/Preview_art_June_default.png",
+)
+
+HONG_JOO = Character(
+    name="Hong-Joo",
+    faction="Dynasty",
+    category="Rare",
+    url="https://shadowfight.fandom.com/wiki/Hong-Joo",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/c/c9/Preview_art_HongJoo_base.png",
+)
+
+JET = Character(
+    name="Jet",
+    faction="Dynasty",
+    category="Rare",
+    url="https://shadowfight.fandom.com/wiki/Jet_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/6/61/Preview_art_Jet_base.png",
+)
+
+YUKKA = Character(
+    name="Yukka",
+    faction="Dynasty",
+    category="Rare",
+    url="https://shadowfight.fandom.com/wiki/Yukka_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/6/6d/Preview_art_Yukka_base.png",
+)
+
+YUNLIN = Character(
+    name="Yunlin",
+    faction="Dynasty",
+    isShadow=False,
+    category="Rare",
+    url="https://shadowfight.fandom.com/wiki/Yunlin_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/2/27/Preview_art_Yunlin_C_default.png",
+)
+
+# Herald characters
+
+AZUMA = Character(
+    name="Azuma",
+    faction="Heralds",
+    category="Common",
+    url="https://shadowfight.fandom.com/wiki/Azuma",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/d/de/Preview_art_Feldsher_base.png",
+)
+
+FIREGUARD = Character(
+    name="Fireguard",
+    faction="Heralds",
+    category="Common",
+    url="https://shadowfight.fandom.com/wiki/Fireguard",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/8/8e/Preview_art_Fireguard_base.png",
+)
+
+KIBO = Character(
+    name="Kibo",
+    faction="Heralds",
+    category="Epic",
+    url="https://shadowfight.fandom.com/wiki/Kibo_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/3/38/Preview_art_Kibo_base.png",
+)
+
+LYNX = Character(
+    name="Lynx",
+    faction="Heralds",
+    category="Epic",
+    url="https://shadowfight.fandom.com/wiki/Lynx_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/4/46/Preview_art_Lynx_base.png",
+)
+
+MIDNIGHT = Character(
+    name="Midnight",
+    faction="Heralds",
+    category="Epic",
+    url="https://shadowfight.fandom.com/wiki/Midnight_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/d/de/Preview_art_Midnight_base.png",
+)
+
+RAIKICHI = Character(
+    name="Raikichi",
+    faction="Heralds",
+    category="Epic",
+    url="https://shadowfight.fandom.com/wiki/Raikichi",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/9/9a/Preview_art_Raikichi_base.png",
+)
+
+ITU = Character(
+    name="Itu",
+    faction="Heralds",
+    isShadow=False,
+    category="Legendary",
+    url="https://shadowfight.fandom.com/wiki/Itu_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/f/fc/Preview_art_Itu_base.png",
+)
+
+SHOGUN = Character(
+    name="Shogun",
+    faction="Heralds",
+    category="Legendary",
+    url="https://shadowfight.fandom.com/wiki/Shogun_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/2/22/Preview_art_Shogun_base.png",
+)
+
+COBRA = Character(
+    name="Cobra",
+    faction="Heralds",
+    category="Rare",
+    url="https://shadowfight.fandom.com/wiki/Cobra",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/f/fc/Preview_art_Viper_base.png",
+)
+
+LING = Character(
+    name="Ling",
+    faction="Heralds",
+    category="Rare",
+    url="https://shadowfight.fandom.com/wiki/Ling_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/d/df/Preview_art_Ling_base.png",
+)
+
+# Legion characters
+
+KATE = Character(
+    name="Kate",
+    faction="Legion",
+    category="Common",
+    url="https://shadowfight.fandom.com/wiki/Kate",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/e/ea/Preview_art_Liquidator_base.png",
+)
+
+IRONCLAD = Character(
+    name="Ironclad",
+    faction="Legion",
+    category="Common",
+    url="https://shadowfight.fandom.com/wiki/Ironclad_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/c/ce/Preview_art_Ironclad_base.png",
+)
+
+JACK_BULWARK = Character(
+    name="Jack Bulwark",
+    faction="Legion",
+    category="Common",
+    url="https://shadowfight.fandom.com/wiki/Jack_Bulwark",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/e/ea/Preview_art_Bulwark_base.png",
+)
+
+MARCUS = Character(
+    name="Marcus",
+    faction="Legion",
+    category="Epic",
+    url="https://shadowfight.fandom.com/wiki/Marcus_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/8/89/Preview_art_Marcus_base.png",
+)
+
+LORD_GUIDEON = Character(
+    name="Lord Guideon",
+    faction="Legion",
+    category="Epic",
+    url="https://shadowfight.fandom.com/wiki/Lord_Gideon_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/6/6d/Preview_art_Lord_Gideon_base.png",
+)
+
+GRAND_INQUISITOR = Character(
+    name="Grand Inquisitor",
+    faction="Legion",
+    category="Epic",
+    url="https://shadowfight.fandom.com/wiki/Grand_Inquisitor",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/2/2f/Preview_art_inquisitor_base.png",
+)
+
+KOTL = Character(
+    name="King Of The Legion",
+    faction="Legion",
+    category="Legendary",
+    url="https://shadowfight.fandom.com/wiki/King_of_the_Legion_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/8/80/Preview_art_King_base.png",
+)
+
+NONNA = Character(
+    name="Nonna",
+    faction="Legion",
+    isShadow=False,
+    category="Legendary",
+    url="https://shadowfight.fandom.com/wiki/Nonna_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/3/34/Preview_art_Nonna_base.png",
+)
+
+HELGA = Character(
+    name="Helga",
+    faction="Legion",
+    category="Rare",
+    url="https://shadowfight.fandom.com/wiki/Helga_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/f/f1/Preview_art_Helga_base.png",
+)
+
+SARGE = Character(
+    name="Sarge",
+    faction="Legion",
+    isShadow=False,
+    category="Rare",
+    url="https://shadowfight.fandom.com/wiki/Sarge_(SF4)",
+    image_url="https://static.wikia.nocookie.net/shadowfight/images/b/b6/Preview_art_Sarge_base.png",
+)
+
+CHARACTERS: dict[list[Character]] = {
+    "dynasty": [
+        SHANG,
+        BUTCHER,
+        EMPEROR,
+        XIANG_TZU,
+        WIDOW,
+        MONKEY_KING,
+        JUNE,
+        HONG_JOO,
+        JET,
+        YUKKA,
+        YUNLIN,
+    ],
+    "heralds": [
+        AZUMA,
+        FIREGUARD,
+        KIBO,
+        LYNX,
+        MIDNIGHT,
+        RAIKICHI,
+        ITU,
+        SHOGUN,
+        COBRA,
+        LING,
+    ],
+    "legions": [
+        KATE,
+        IRONCLAD,
+        JACK_BULWARK,
+        MARCUS,
+        LORD_GUIDEON,
+        GRAND_INQUISITOR,
+        KOTL,
+        NONNA,
+        HELGA,
+        SARGE,
+    ],
+}

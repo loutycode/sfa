@@ -1,3 +1,4 @@
 {
-    "python.terminal.useEnvFile": true
+    "python.terminal.useEnvFile": true,
+    "cmake.sourceDirectory": "C:/Users/louty/Documents/sfa/app/linux"
 }
