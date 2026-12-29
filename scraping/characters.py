@@ -1,15 +1,16 @@
 import json
-from collections.abc import Callable
-from typing import Any
 
+# from collections.abc import Callable
+# from typing import Any
 import GLOBAL_VAR
 from bs4 import BeautifulSoup
 from rich.progress import Progress
+from save_data.move_lists import MoveList
 from save_data.unique_abilities import UniqueAbilities
 from scraping.playable_character import PlayableCharacter
 
 
-class Character(PlayableCharacter, UniqueAbilities):
+class Character(PlayableCharacter, UniqueAbilities, MoveList):
     def __init__(
         self,
         name: str,
@@ -30,25 +31,49 @@ class Character(PlayableCharacter, UniqueAbilities):
 
     def __detailed_attributes(self):
         with GLOBAL_VAR.PROGRESS as progress:
-            file_path = (
+            UA_filePath = (
                 GLOBAL_VAR.ASSET_FOLDER
                 / f"links/{self.name.lower()}/uniqueAbilities/{self.name.lower()}__uniqueAbilities.json"
             )
-            if not file_path.is_file():
+            ML_filePath = (
+                GLOBAL_VAR.ASSET_FOLDER
+                / f"links/{self.name.lower()}/moveLists/{self.name.lower()}__moveLists.json"
+            )
+            if not UA_filePath.is_file():
                 self.save_details_json_file(
                     name=self.name,
                     progress=progress,
                     destination="uniqueAbilities",
-                    h2_identifire="Unique Abilities[]",
-                    func=self.unique_abilities,
+                    section="Unique Abilities",
                 )
-            UAbilities = json.loads(file_path.read_text(encoding="utf-8"))
+            if not ML_filePath.is_file():
+                self.save_details_json_file(
+                    name=self.name,
+                    progress=progress,
+                    destination="moveLists",
+                    section="move Lists",
+                )
+            UAbilities = json.loads(UA_filePath.read_text(encoding="utf-8"))
+            MoveLists = json.loads(ML_filePath.read_text(encoding="utf-8"))
+            Attacks = MoveLists["attack"]
+            if self.isShadow:
+                ShadowAttacks = MoveLists["shadow"]
+            else:
+                ShadowAttacks = {}
 
             super().__init__(
-                character_h2s=self.details(progress=progress),
+                character_h2s=self.details(progress=progress, init=True),
+                # UA_name=self.name,
+                # ML_name=self.name,
                 name=self.name,
+                # UA_name_from_url=self.name_from_url,
+                # ML_name_from_url=self.name_from_url,
                 name_from_url=self.name_from_url,
                 UAbilities=UAbilities,
+                Attacks=Attacks,
+                ShadowAttacks=ShadowAttacks,
+                # UA_category=self.category,
+                # ML_category=self.category,
                 category=self.category,
             )
 
@@ -63,8 +88,9 @@ class Character(PlayableCharacter, UniqueAbilities):
         name: str,
         progress: Progress,
         destination: str,
-        h2_identifire: str,
-        func: Callable[[BeautifulSoup], Any],
+        section: str,
+        # h2_identifire: str,
+        # func: Callable[[BeautifulSoup], Any],
     ):
         folder = GLOBAL_VAR.ASSET_FOLDER / f"links/{name}/{destination}"
         folder.mkdir(parents=True, exist_ok=True)
@@ -72,7 +98,11 @@ class Character(PlayableCharacter, UniqueAbilities):
         file_path = folder / f"{name}__{destination}.json"
         H2S = self.details(progress=progress)
 
-        data = PlayableCharacter(H2S).unique_abilities()
+        if section == "Unique Abilities":
+            data = PlayableCharacter(H2S).unique_abilities()
+        elif section == "move Lists":
+            data = PlayableCharacter(H2S).move_lists()
+
         task = progress.add_task(f"[bold cyan]Saving {name}'s {destination} details...")
         file_path.write_text(
             json.dumps(data, indent=4, ensure_ascii=False), encoding="utf-8"
@@ -80,10 +110,10 @@ class Character(PlayableCharacter, UniqueAbilities):
 
         progress.remove_task(task)
         progress.console.log(
-            f"[bolde green]✔[bold green] {name} {destination.replace('_', ' ')} details saved to [bold cyan]{file_path}"
+            f"[bold green]✔[bold green] {name} {destination.replace('_', ' ')} details saved to [bold cyan]{file_path}"
         )
 
-    def details(self, progress: Progress):
+    def details(self, progress: Progress, init: bool = False):
         task = progress.add_task(
             f"[bold cyan]Fetching {self.name.upper()} page's H2 tags..."
         )
@@ -111,9 +141,10 @@ class Character(PlayableCharacter, UniqueAbilities):
         h2s = soup.find_all("h2")
         progress.remove_task(task)
 
-        progress.console.log(
-            f"[bold green]✔[/][bold cyan] {self.name.upper()} h2 tags retrieved."
-        )
+        if not init:
+            progress.console.log(
+                f"[bold green]✔[/][bold cyan] {self.name.upper()} h2 tags retrieved."
+            )
 
         return h2s
 

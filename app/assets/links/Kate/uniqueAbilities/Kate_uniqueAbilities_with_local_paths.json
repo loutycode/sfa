@@ -12,10 +12,10 @@
             "detailed": "With Skillful Liquidator talent, Shadow Burning drains even more energy from the opponent.\nWith Liquidator's Tenacity talent, Shadow Burning drains shadow energy even if Kate's attack was blocked."
         },
         "previews local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\uniqueAbilities\\Common\\Liquidator's Daughter\\Liquidator's Daughter___Kate_ability_liquidator_daughter.gif"
+            null
         ],
         "icons local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\uniqueAbilities\\Common\\Liquidator's Daughter\\Liquidator's Daughter___Icon_ability_Liquidator_01.png"
+            null
         ]
     },
     {
@@ -30,7 +30,7 @@
         },
         "previews local": [],
         "icons local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\uniqueAbilities\\Common\\Experienced Soldier\\Experienced Soldier___Icon_abity_Liquidator_02.png"
+            null
         ]
     }
 ]

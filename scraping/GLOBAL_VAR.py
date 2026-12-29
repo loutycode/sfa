@@ -16,16 +16,25 @@ from playwright.async_api import (
 )
 from playwright.sync_api import sync_playwright
 from rich.console import Console
-from rich.progress import Progress, SpinnerColumn, TaskID, TextColumn
+from rich.progress import (
+    Progress,
+    SpinnerColumn,
+    TaskID,
+    TextColumn,
+)
+from rich.table import Column
 
 # from scraping.playable_character import PlayableCharacter
 
 CONSOLE = Console()
 PROGRESS = Progress(
     SpinnerColumn(),
-    TextColumn("[progress.description]{task.description}"),
+    TextColumn(
+        "[progress.description]{task.description}", table_column=Column(no_wrap=False)
+    ),
     console=CONSOLE,
     transient=True,
+    expand=True,
 )
 ASSET_FOLDER: Path
 HTML_DIR: Path
@@ -79,16 +88,21 @@ async def DOWNLOAD(
     destination_file: Path,
     result: list,
     idx: int = 0,
+    indent: int = 1,
 ):
     if url is None:
         progress.update(
             task_id=task_id,
-            description=f"\t[green]{global_action.title()}'s {task_name.title()} done",
+            description=f"{'\t' * indent}[green]{global_action.title()}'s {task_name.title()} done",
+        )
+    elif destination_file.is_file():
+        progress.console.log(
+            f"[bold green]✔ [bold cyan]{global_action}'s {idx + 1}-th {task_name} already exist!!!"
         )
     else:
         progress.update(
             task_id=task_id,
-            description=f"\t[cyan]{global_action.title()}'s {idx + 1}-th {task_name}",
+            description=f"{'\t' * indent}[cyan]{global_action.title()}'s {idx + 1}-th {task_name}",
         )
         async with sem:
             for attempt in range(RETRIES):
@@ -98,7 +112,7 @@ async def DOWNLOAD(
                         raise RuntimeError(f"HTTP {response.status}")
                     destination_file.parent.mkdir(parents=True, exist_ok=True)
                     destination_file.write_bytes(await response.body())
-                    progress.console.log(f"[green]✔ [cyan]{destination_file}")
+                    progress.console.log(f"[bold green]✔ [cyan]{destination_file}")
                     break
                 except (RuntimeError, TimeoutError, Error) as e:
                     if attempt == RETRIES - 1:
@@ -270,9 +284,3 @@ with PROGRESS as progress:
     progress.remove_task(main_task)
 
     progress.console.log("[bold green]✔[bold green] GLOBAL VARIABLES INITIALIZED.")
-
-
-if __name__ == "__main__":
-    import characters
-
-    print(characters.KATE.uniqueAbility_h2.get_text("", strip=True))

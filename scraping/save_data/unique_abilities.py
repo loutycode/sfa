@@ -10,28 +10,26 @@ from rich.progress import Progress, TaskID
 class UniqueAbilities:
     def __init__(
         self,
-        name: str,
-        name_from_url: str,
+        # UA_name: str,
+        # UA_name_from_url: str,
         UAbilities: list | dict,
-        category: str = "",
+        # UA_category: str = "",
         **kwargs,
     ):
         super().__init__(**kwargs)
-        self.name = name
-        self.name_from_url = name_from_url
         self.UAbilities = UAbilities
-        self.category = category
         self.sem: asyncio.Semaphore = asyncio.Semaphore(
             GLOBAL_VAR.MAX_CONCURENT_DOWNLOADS
         )
 
-    async def process(
+    async def UA_process(
         self,
         uniqueAbility: dict,
         request: APIRequestContext,
         progress: Progress,
         uniqueAbilityPreview_task: TaskID,
         uniqueAbilityIcon_task: TaskID,
+        category: str = "",
     ):
         folder = GLOBAL_VAR.ASSET_FOLDER / f"data/{self.name}/uniqueAbilities"
         folder.mkdir(parents=True, exist_ok=True)
@@ -48,13 +46,13 @@ class UniqueAbilities:
             if self.category:
                 uniqueAbilityPreview_destFile = (
                     folder
-                    / self.category
+                    / category
                     / uniqueAbility["name"]
                     / f"{uniqueAbility['name']}___{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(uniqueAbilityPreview_url))}"
                 )
                 uniqueAbilityIcon_destFile = (
                     folder
-                    / self.category
+                    / category
                     / uniqueAbility["name"]
                     / f"{uniqueAbility['name']}___{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(uniqueAbilityIcon_url))}"
                 )
@@ -91,7 +89,7 @@ class UniqueAbilities:
                     sem=self.sem,
                     progress=progress,
                     global_action=f"Unique Ability: {uniqueAbility['name']}",
-                    task_name="Abilityb icon",
+                    task_name="Ability icon",
                     task_id=uniqueAbilityIcon_task,
                     destination_file=uniqueAbilityIcon_destFile,
                     url=uniqueAbilityIcon_url,
@@ -101,7 +99,7 @@ class UniqueAbilities:
                 ),
             )
 
-    async def main_1(self, progress: Progress):
+    async def UA_main_1(self, progress: Progress):
         uniqueAbilities_task = progress.add_task("[bold cyan]Unique Abilities")
         uniqueAbilityPreview_task = progress.add_task("[bold cyan]Preview")
         uniqueAbilityIcon_task = progress.add_task("[bolde cyan]Icon")
@@ -116,7 +114,7 @@ class UniqueAbilities:
                     uniqueAbilities_task,
                     description=f"[bold cyan]Unique Ability: {uniqueAbility['name']}",
                 )
-                await self.process(
+                await self.UA_process(
                     uniqueAbility=uniqueAbility,
                     request=request,
                     progress=progress,
@@ -140,7 +138,7 @@ class UniqueAbilities:
 
         progress.remove_task(uniqueAbilities_task)
 
-    async def main_2(self, progress: Progress):
+    async def UA_main_2(self, progress: Progress):
         uniqueAbilities_task = progress.add_task("[bold #0087ff]Unique Abilities")
         uniqueAbilitiesPreview_task = progress.add_task("[bold #0087ff]Preview")
         uniqueAbilitiesIcon_task = progress.add_task("[bold #0087ff]Icon")
@@ -156,13 +154,13 @@ class UniqueAbilities:
                 )
 
                 for uniqueAbility in uniqueAbilities:
-                    await self.process(
+                    await self.UA_process(
                         uniqueAbility=uniqueAbility,
                         request=request,
                         progress=progress,
                         uniqueAbilityPreview_task=uniqueAbilitiesPreview_task,
                         uniqueAbilityIcon_task=uniqueAbilitiesIcon_task,
-                        uniqueAbilities_task=uniqueAbilities_task,
+                        category=category,
                     )
             await browser.close()
 

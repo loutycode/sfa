@@ -12,10 +12,10 @@
             "detailed": "With Three Styles Path talent, Xiang Tzu's staff attack grants him more rage.\nWith Adrenalin Trace talent, Xiang Tzu's lost adrenaline turn into rage.\nWith Seeing Red talent, the explosion pushes the opponent further and covers the distance of the entire map.\nWith Cycle of Rage talent, successful attacks in Rampage gives Xiang Tzu Rage.\nWith Pain is Everything talent, Xiang Tzu can stab a sai into his leg to gain a lot of rage while taking damage."
         },
         "previews local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Blazing Rage\\Blazing Rage___Xiang_Tzu_ability_1.gif"
+            null
         ],
         "icons local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Blazing Rage\\Blazing Rage___Xiangtzuabil.png"
+            null
         ]
     },
     {
@@ -32,11 +32,11 @@
             "detailed": "With Prison Shank talent, he gains a knife as ranged attack, hitting the opponent with the ranged attack in Rampage causes them to be knocked down.\nWith All Or Nothing talent, successful attacks in Rampage set the opponent on fire, but Xiang Tzu becomes more vulnerable to damage."
         },
         "previews local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Rampage\\Rampage___Xiang_Tzu_ability_1.gif"
+            null
         ],
         "icons local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Rampage\\Rampage___Xiangtzuabil2.png",
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Rampage\\Rampage___Xiang_tzu_ability_2.png"
+            null,
+            null
         ]
     },
     {
@@ -53,11 +53,11 @@
             "detailed": "With Immediate Payback talent, all the adrenaline turns back into health.\nWith Vendetta talent, the Adrenaline cannot drop down below a certain point.\nWith Pain Is Nothing talent, Xiang Tzu health directly turns into adrenaline instead of receiving damage, but losing adrenaline will cause Xiang Tzu to lose health."
         },
         "previews local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Adrenaline in the Blood\\Adrenaline in the Blood___Xiang_Tzu_ability_3.gif"
+            null
         ],
         "icons local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Adrenaline in the Blood\\Adrenaline in the Blood___Xiangtzuabil1.png",
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\uniqueAbilities\\Epic\\Adrenaline in the Blood\\Adrenaline in the Blood___Xiang_Tzu_ability_01.png"
+            null,
+            null
         ]
     }
 ]

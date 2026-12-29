@@ -12,10 +12,10 @@
             "detailed": "With Demon Hook talent, a successful Hook throw gives the Butcher a large amount of shadow energy.\nWith Wrath Hook talent, after a successful Hook throw, next cleaver attack will break through block."
         },
         "previews local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\uniqueAbilities\\Epic\\Meat Hook\\Meat Hook___ButcherRangedAttack.gif"
+            null
         ],
         "icons local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\uniqueAbilities\\Epic\\Meat Hook\\Meat Hook___Icon_ability_Butcher_Hook.png"
+            null
         ]
     },
     {
@@ -32,11 +32,11 @@
             "detailed": "With Demon Flesh talent, Shadow form duration is increased.\nWith Slaughterhouse talent, The Butcher deals extra damage to the opponent as he pummels him into the walls of the Cage.\nWith Demon's Crucible talent, the walls of the Cage appear closer together.\nWith Despair talent, inside the Cage the Butcher takes a lot less damage, and it cannot be lethal."
         },
         "previews local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\uniqueAbilities\\Epic\\Cattle Cage\\Cattle Cage___ButcherCattleCage.gif"
+            null
         ],
         "icons local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\uniqueAbilities\\Epic\\Cattle Cage\\Cattle Cage___Icon_ability_Butcher_Walls.png",
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\uniqueAbilities\\Epic\\Cattle Cage\\Cattle Cage___Butcher_ability_1.png"
+            null,
+            null
         ]
     }
 ]

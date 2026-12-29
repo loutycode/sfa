@@ -12,10 +12,10 @@
             "detailed": "Widow's appearance changes according to the amount of opponent's enchanted health. If the shadow ability is instakill, her horns grow bigger and more blue.\nWith Obsession talent, she enchants more of the opponent's health.\nWith Devotion talent, A portion of the opponent's health is always enchanted.\nWith Malevolent Love talent, The more enchanted health the opponent has, the more physical damage Widow deals.\nWith Sacrifice Savouring talent, Destroying enchanted health with Shadow Ability will restore some of Widow's health."
         },
         "previews local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Price of Love\\Price of Love___WidowabilityC.gif"
+            null
         ],
         "icons local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Price of Love\\Price of Love___Price_of_love.png"
+            null
         ]
     },
     {
@@ -31,10 +31,10 @@
             "detailed": "With Craving Attention talent, The opponent's health restoration reduces the cooldown of Sanguine Silk.\nWith Pleasure talent, Sanguine Silk has two charges.\nWith Widow's Kiss talent, Instead of restoring health, Widow destroys all of her opponent's enchanted health upon successful use of Sanguine Silk in shadow form."
         },
         "previews local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Sanguine Silk\\Sanguine Silk___Widow_Ranged_Attack.gif"
+            null
         ],
         "icons local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Sanguine Silk\\Sanguine Silk___Sanguine_silk.png"
+            null
         ]
     },
     {
@@ -50,10 +50,10 @@
             "detailed": "With Pain talent, Each attack under the effect of Demonic Intuition permanently reduces the opponent's maximum health."
         },
         "previews local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Demonic Intuition\\Demonic Intuition___WidowabilityA.gif"
+            null
         ],
         "icons local": [
-            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\uniqueAbilities\\Epic\\Demonic Intuition\\Demonic Intuition___Demonic_Intuition.png"
+            null
         ]
     }
 ]
