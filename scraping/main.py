@@ -1,40 +1,44 @@
 import asyncio
 
-# from pprint import pprint
 import characters
 import GLOBAL_VAR
 
 isUniqueAbilities = False
 isAttacks = False
 isShadow = False
-isHeroLevels = True
+isHeroLevels = False
+isTalents = True
 with GLOBAL_VAR.PROGRESS as progress:
     HERO: characters.Character
-    # for faction, HEROES in {
-    #     # "dynasty": [characters.EMPEROR],
-    #     # "legions": [characters.IRONCLAD],
-    #     "dynasty": [characters.JUNE],
-    # }.items():
-    for faction, HEROES in characters.CHARACTERS.items():
+    for faction, HEROES in {
+        # "dynasty": [characters.EMPEROR],
+        # "legions": [characters.IRONCLAD],
+        "dynasty": [characters.JUNE],
+    }.items():
+        # for faction, HEROES in characters.CHARACTERS.items():
         print(f"{'=== === ' * 5}{faction} {'=== === ' * 5}")
         for HERO in HEROES:
             print(f"{'*** ' * 5}{HERO.name.title()} {'*** ' * 5}")
             if isUniqueAbilities:
-                print("==> Unique Abilities")
+                print("===> Unique Abilities")
                 if isinstance(HERO.UAbilities, dict):
                     asyncio.run(HERO.UA_main_2(progress=progress))
                 elif isinstance(HERO.UAbilities, list):
                     asyncio.run(HERO.UA_main_1(progress=progress))
             if isAttacks:
-                print("==> Attacks")
+                print("===> Attacks")
                 asyncio.run(HERO.ATK_main(progress=progress))
                 # move_lists: dict = HERO.move_lists()
                 # pprint(move_lists["attack"])
                 # print(len(move_lists["attack"]["Original"]))
             if isShadow:
-                print("==> Shadow Abilities")
+                print("===> Shadow Abilities")
                 asyncio.run(HERO.SH_main(progress=progress))
             if isHeroLevels:
                 print("===> Hero Levels")
                 asyncio.run(HERO.HL_main(progress=progress))
                 # pprint(HERO.hero_levels())
+            if isTalents:
+                print("===> Talents")
+                asyncio.run(HERO.TA_main(progress=progress))
+                # pprint(HERO.talents())

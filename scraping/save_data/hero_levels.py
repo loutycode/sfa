@@ -9,7 +9,7 @@ from save_data.sections import Section
 
 
 class HeroLevel(Section):
-    def __init__(self, HeroLevels: list[dict[str:dict]], **kwargs):
+    def __init__(self, HeroLevels: list[dict[str, dict]], **kwargs):
         super().__init__(**kwargs)
         self.HeroLevels = HeroLevels
         self.sem: asyncio.Semaphore = asyncio.Semaphore(

@@ -5,15 +5,13 @@ from itertools import zip_longest
 import GLOBAL_VAR
 from playwright.async_api import APIRequestContext, async_playwright
 from rich.progress import Progress, TaskID
+from save_data.sections import Section
 
 
-class UniqueAbilities:
+class UniqueAbilities(Section):
     def __init__(
         self,
-        # UA_name: str,
-        # UA_name_from_url: str,
         UAbilities: list | dict,
-        # UA_category: str = "",
         **kwargs,
     ):
         super().__init__(**kwargs)

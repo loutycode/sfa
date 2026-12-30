@@ -1,4 +1,5 @@
 import re
+from pprint import pprint
 
 # import GLOBAL_VAR
 from bs4 import BeautifulSoup
@@ -24,6 +25,13 @@ class PlayableCharacter:
         )
         self.heroLevels_h2 = next(
             filter(lambda h2: h2.get_text("", strip=True) == "Hero Levels[]", self.H2S),
+            None,
+        )
+        self.talents_h2 = next(
+            filter(
+                lambda h2: h2.get_text("", strip=True) == "Talents[]",
+                self.H2S,
+            ),
             None,
         )
 
@@ -702,6 +710,50 @@ class PlayableCharacter:
                             )
                             else 0,
                         },
+                    },
+                }
+            )
+
+        return data
+
+    def talents(self):
+        table = None
+        for sibling in self.talents_h2.find_next_siblings():
+            if sibling.name == "table":
+                table = sibling
+                break
+            elif sibling.name == "div":
+                table = sibling.find("div").find("table")
+                break
+
+        trs = table.find_all("tr")
+        data = []
+
+        for tr in trs[1:]:
+            tds = tr.find_all("td")
+            names = [td.find("b").text.strip() for td in tds[:2]]
+
+            data.append(
+                {
+                    "option 1": {
+                        "name": names[0],
+                        "icon": tds[0].find("a").get("href"),
+                        "description": "\n".join(
+                            p.get_text(" ", strip=True)
+                            for p in tds[0].find_all("p")[2:]
+                        ),
+                    },
+                    "option 2": {
+                        "name": names[1],
+                        "icon": tds[1].find("a").get("href"),
+                        "description": "\n".join(
+                            p.get_text(" ", strip=True)
+                            for p in tds[1].find_all("p")[2:]
+                        ),
+                    },
+                    "number of shard required": {
+                        "icon": tds[2].find("a").get("href"),
+                        "number": int(tds[2].text.strip()),
                     },
                 }
             )

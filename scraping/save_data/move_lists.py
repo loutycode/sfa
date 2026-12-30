@@ -11,7 +11,7 @@ from save_data.sections import Section
 class MoveList(Section):
     def __init__(
         self,
-        Attacks: dict[str : dict[str:list]],
+        Attacks: dict[str : dict[str, list]],
         ShadowAttacks: dict[str : dict[str:list]],
         **kwargs,
     ):

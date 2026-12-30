@@ -7,11 +7,12 @@ from bs4 import BeautifulSoup
 from rich.progress import Progress
 from save_data.hero_levels import HeroLevel
 from save_data.move_lists import MoveList
+from save_data.talents import Talent
 from save_data.unique_abilities import UniqueAbilities
 from scraping.playable_character import PlayableCharacter
 
 
-class Character(PlayableCharacter, UniqueAbilities, MoveList, HeroLevel):
+class Character(PlayableCharacter, UniqueAbilities, MoveList, HeroLevel, Talent):
     def __init__(
         self,
         name: str,
@@ -44,6 +45,11 @@ class Character(PlayableCharacter, UniqueAbilities, MoveList, HeroLevel):
                 GLOBAL_VAR.ASSET_FOLDER
                 / f"links/{self.name.lower()}/heroLevels/{self.name.lower()}__heroLevels.json"
             )
+            TA_filePath = (
+                GLOBAL_VAR.ASSET_FOLDER
+                / f"links/{self.name.lower()}/talents/{self.name.lower()}__talents.json"
+            )
+
             if not UA_filePath.is_file():
                 self.save_details_json_file(
                     name=self.name,
@@ -56,15 +62,23 @@ class Character(PlayableCharacter, UniqueAbilities, MoveList, HeroLevel):
                     name=self.name,
                     progress=progress,
                     destination="moveLists",
-                    section="move Lists",
+                    section="Move Lists",
                 )
             if not HL_filePath.is_file():
                 self.save_details_json_file(
                     name=self.name,
                     progress=progress,
                     destination="heroLevels",
-                    section="hero Levels",
+                    section="Hero Levels",
                 )
+            if not TA_filePath.is_file():
+                self.save_details_json_file(
+                    name=self.name,
+                    progress=progress,
+                    destination="talents",
+                    section="Talents",
+                )
+
             UAbilities = json.loads(UA_filePath.read_text(encoding="utf-8"))
             MoveLists = json.loads(ML_filePath.read_text(encoding="utf-8"))
             Attacks = MoveLists["attack"]
@@ -73,21 +87,17 @@ class Character(PlayableCharacter, UniqueAbilities, MoveList, HeroLevel):
             else:
                 ShadowAttacks = {}
             HeroLevels = json.loads(HL_filePath.read_text(encoding="utf-8"))
+            Talents = json.loads(TA_filePath.read_text(encoding="utf-8"))
 
             super().__init__(
                 character_h2s=self.details(progress=progress, init=True),
-                # UA_name=self.name,
-                # ML_name=self.name,
                 name=self.name,
-                # UA_name_from_url=self.name_from_url,
-                # ML_name_from_url=self.name_from_url,
                 name_from_url=self.name_from_url,
                 UAbilities=UAbilities,
                 Attacks=Attacks,
                 ShadowAttacks=ShadowAttacks,
                 HeroLevels=HeroLevels,
-                # UA_category=self.category,
-                # ML_category=self.category,
+                Talents=Talents,
                 category=self.category,
             )
 
@@ -114,10 +124,12 @@ class Character(PlayableCharacter, UniqueAbilities, MoveList, HeroLevel):
 
         if section == "Unique Abilities":
             data = PlayableCharacter(H2S).unique_abilities()
-        elif section == "move Lists":
+        elif section == "Move Lists":
             data = PlayableCharacter(H2S).move_lists()
-        elif section == "hero Levels":
+        elif section == "Hero Levels":
             data = PlayableCharacter(H2S).hero_levels()
+        elif section == "Talents":
+            data = PlayableCharacter(H2S).talents()
 
         task = progress.add_task(f"[bold cyan]Saving {name}'s {destination} details...")
         file_path.write_text(
