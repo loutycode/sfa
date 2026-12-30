@@ -5,6 +5,7 @@ import json
 import GLOBAL_VAR
 from bs4 import BeautifulSoup
 from rich.progress import Progress
+from save_data.customizations import Customization
 from save_data.hero_levels import HeroLevel
 from save_data.move_lists import MoveList
 from save_data.talents import Talent
@@ -12,7 +13,9 @@ from save_data.unique_abilities import UniqueAbilities
 from scraping.playable_character import PlayableCharacter
 
 
-class Character(PlayableCharacter, UniqueAbilities, MoveList, HeroLevel, Talent):
+class Character(
+    PlayableCharacter, UniqueAbilities, MoveList, HeroLevel, Talent, Customization
+):
     def __init__(
         self,
         name: str,
@@ -49,6 +52,10 @@ class Character(PlayableCharacter, UniqueAbilities, MoveList, HeroLevel, Talent)
                 GLOBAL_VAR.ASSET_FOLDER
                 / f"links/{self.name.lower()}/talents/{self.name.lower()}__talents.json"
             )
+            CT_filePath = (
+                GLOBAL_VAR.ASSET_FOLDER
+                / f"links/{self.name.lower()}/customizations/{self.name.lower()}__customizations.json"
+            )
 
             if not UA_filePath.is_file():
                 self.save_details_json_file(
@@ -78,6 +85,13 @@ class Character(PlayableCharacter, UniqueAbilities, MoveList, HeroLevel, Talent)
                     destination="talents",
                     section="Talents",
                 )
+            if not CT_filePath.is_file():
+                self.save_details_json_file(
+                    name=self.name,
+                    progress=progress,
+                    destination="customizations",
+                    section="Customizations",
+                )
 
             UAbilities = json.loads(UA_filePath.read_text(encoding="utf-8"))
             MoveLists = json.loads(ML_filePath.read_text(encoding="utf-8"))
@@ -88,6 +102,8 @@ class Character(PlayableCharacter, UniqueAbilities, MoveList, HeroLevel, Talent)
                 ShadowAttacks = {}
             HeroLevels = json.loads(HL_filePath.read_text(encoding="utf-8"))
             Talents = json.loads(TA_filePath.read_text(encoding="utf-8"))
+            customizations = json.loads(CT_filePath.read_text(encoding="utf-8"))
+            Skins = customizations["Skins"]
 
             super().__init__(
                 character_h2s=self.details(progress=progress, init=True),
@@ -98,6 +114,7 @@ class Character(PlayableCharacter, UniqueAbilities, MoveList, HeroLevel, Talent)
                 ShadowAttacks=ShadowAttacks,
                 HeroLevels=HeroLevels,
                 Talents=Talents,
+                Skins=Skins,
                 category=self.category,
             )
 
@@ -130,6 +147,8 @@ class Character(PlayableCharacter, UniqueAbilities, MoveList, HeroLevel, Talent)
             data = PlayableCharacter(H2S).hero_levels()
         elif section == "Talents":
             data = PlayableCharacter(H2S).talents()
+        elif section == "Customizations":
+            data = PlayableCharacter(H2S).customizations()
 
         task = progress.add_task(f"[bold cyan]Saving {name}'s {destination} details...")
         file_path.write_text(
@@ -440,39 +459,39 @@ SARGE = Character(
 CHARACTERS: dict[list[Character]] = {
     "dynasty": [
         SHANG,
+        HONG_JOO,
+        JET,
+        YUKKA,
+        YUNLIN,
         BUTCHER,
         EMPEROR,
         XIANG_TZU,
         WIDOW,
         MONKEY_KING,
         JUNE,
-        HONG_JOO,
-        JET,
-        YUKKA,
-        YUNLIN,
     ],
     "heralds": [
         AZUMA,
         FIREGUARD,
+        COBRA,
+        LING,
         KIBO,
         LYNX,
         MIDNIGHT,
         RAIKICHI,
         ITU,
         SHOGUN,
-        COBRA,
-        LING,
     ],
     "legions": [
         KATE,
         IRONCLAD,
         JACK_BULWARK,
+        HELGA,
+        SARGE,
         MARCUS,
         LORD_GUIDEON,
         GRAND_INQUISITOR,
         KOTL,
         NONNA,
-        HELGA,
-        SARGE,
     ],
 }

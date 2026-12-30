@@ -1,5 +1,4 @@
 import re
-from pprint import pprint
 
 # import GLOBAL_VAR
 from bs4 import BeautifulSoup
@@ -34,8 +33,13 @@ class PlayableCharacter:
             ),
             None,
         )
+        self.customizations_h2 = next(
+            filter(
+                lambda h2: h2.get_text("", strip=True) == "Customization[]", self.H2S
+            ),
+            None,
+        )
 
-    # PART 1: UNIQUE ABILITIES
     def unique_abilities(self):
         if self.uniqueAbilities_h2.find_next_sibling().name == "div":
             divs = self.uniqueAbilities_h2.find_next_sibling("div").find_all(
@@ -759,3 +763,52 @@ class PlayableCharacter:
             )
 
         return data
+
+    def customizations(self):
+        sections: list[BeautifulSoup] = []
+        data = {}
+        for sibling in self.customizations_h2.find_next_siblings():
+            if sibling.name == "h2":
+                break
+            elif sibling.name == "h3":
+                sections.append(sibling)
+                data[sibling.get_text("", strip=True).replace("[]", "")] = {}
+
+        # SKINS: section[0]
+        skin_h3 = sections[0]
+
+        next_sibling = skin_h3.find_next_sibling()
+        if next_sibling.name == "table":
+            skin_table = next_sibling
+        elif next_sibling.name == "div":
+            skin_table = next_sibling.find("div").find("table")
+
+        skin_trs = skin_table.find_all("tr")
+
+        headers = [th.get_text(" ", strip=True) for th in skin_trs[0].find_all("th")]
+        headers_count = {}
+        for th in skin_trs[0].find_all("th"):
+            headers_count[th.get_text(separator=" ", strip=True)] = (
+                int(th.get("colspan").strip()) if th.get("colspan") else 1
+            )
+
+        beguin, end = 0, 0
+        tds = skin_trs[-1].find_all("td")
+        for header in headers:
+            beguin = end
+            end = end + headers_count[header]
+            data[skin_h3.text.strip().replace("[]", "")][header] = []
+            for td in tds[beguin:end]:
+                icon = td.find("a").get("href")
+                name = td.get_text(separator=" ", strip=True)
+                data[skin_h3.text.strip().replace("[]", "")][header].append(
+                    {name: icon}
+                )
+
+        # STANCES: section[1]
+        # TAUNTS: section[2]
+        # VICTORY POSES: section[3]
+        # WEAPONS: section[4]
+
+        return data
+        return [th.get_text("", strip=True) for th in skin_trs[0].find_all("th")]

@@ -1,4 +1,5 @@
 import asyncio
+from pprint import pprint
 
 import characters
 import GLOBAL_VAR
@@ -7,15 +8,18 @@ isUniqueAbilities = False
 isAttacks = False
 isShadow = False
 isHeroLevels = False
-isTalents = True
+isTalents = False
+# isCustomization = True
+isSkin = True
 with GLOBAL_VAR.PROGRESS as progress:
     HERO: characters.Character
-    for faction, HEROES in {
-        # "dynasty": [characters.EMPEROR],
-        # "legions": [characters.IRONCLAD],
-        "dynasty": [characters.JUNE],
-    }.items():
-        # for faction, HEROES in characters.CHARACTERS.items():
+    # for faction, HEROES in {
+    #     # "dynasty": [characters.EMPEROR],
+    #     # "legions": [characters.IRONCLAD],
+    #     "dynasty": [characters.JUNE],
+    #     "legion": [characters.MARCUS],
+    # }.items():
+    for faction, HEROES in characters.CHARACTERS.items():
         print(f"{'=== === ' * 5}{faction} {'=== === ' * 5}")
         for HERO in HEROES:
             print(f"{'*** ' * 5}{HERO.name.title()} {'*** ' * 5}")
@@ -42,3 +46,9 @@ with GLOBAL_VAR.PROGRESS as progress:
                 print("===> Talents")
                 asyncio.run(HERO.TA_main(progress=progress))
                 # pprint(HERO.talents())
+            if isSkin:
+                print("===> Skins")
+                asyncio.run(HERO.SK_main(progress=progress))
+                # for d in HERO.customizations():
+                #     for data in HERO.customizations()[d]:
+                #         pprint(data)

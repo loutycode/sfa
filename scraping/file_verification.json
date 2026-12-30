@@ -169,7 +169,18 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\talents\\talent 6\\Option2___Supershade.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\talents\\talent 6\\Option1___Bullet.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\skins\\Common\\Liquidator Private__Preview_art_Liquidator_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\skins\\Rare\\Twilight Soldier__Preview_art_Liquidator_R_Purple.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\skins\\Rare\\Dawnburner__Preview_art_Liquidator_R_Rec_Boss.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\skins\\Epic\\Scourge Liquidator__Preview_art_Liquidator_E_White.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\skins\\Epic\\Storm of the Wolf Valley__Preview_art_Liquidator_E_Valkyrie.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\skins\\Epic\\Liquidator Captain__Preview_art_Liquidator_S_Gold.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\skins\\Epic\\Forged Wyvern__Preview_art_Liquidator_E_Forged.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\skins\\Epic\\Heretic Tormentor__Preview_art_Liquidator_E_Forged_Rec_Joust.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\skins\\Seasonal\\Seasoned Soldier__Preview_art_Liquidator_E_Valkyrie_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kate\\skins\\Seasonal\\Sovereign of Duty__Preview_art_Liquidator_E_Forged_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -347,7 +358,19 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ironclad\\talents\\talent 6\\Option1___Ground_blast.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ironclad\\talents\\talent 6\\Option2___Shadowshield.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ironclad\\skins\\Common\\Defaulter__Preview_art_Ironclad_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ironclad\\skins\\Rare\\Frontrunner__Preview_art_Ironclad_R_Orange.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ironclad\\skins\\Epic\\Bully in White__Preview_art_Ironclad_E_Rust_Rec_Boss.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ironclad\\skins\\Epic\\Sir-Milord de Ironclad__Preview_art_skin_hero_Ironclad_E_Fervor.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ironclad\\skins\\Epic\\Vibrant Vanquisher__Preview_art_Ironclad_E_Gladiator_Rec_Holi.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ironclad\\skins\\Epic\\Champion of the Pit__Preview_art_Ironclad_E_Rust.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ironclad\\skins\\Epic\\Lionclaw the Punisher__Preview_art_Ironclad_E_Gladiator.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ironclad\\skins\\Epic\\The Monument__Preview_art_ironclad_e_fervor_rec_patina.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ironclad\\skins\\Seasonal\\Seasoned Gladiator__Preview_art_Ironclad_E_Gladiator_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ironclad\\skins\\Seasonal\\Sovereign of Bedlam__Preview_art_Raikichi_E_Fervor_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ironclad\\skins\\Legendary\\Ironclad, the Gold-blooded Beast__Preview_art_Ironclad_L_Bull.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -525,7 +548,18 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jack Bulwark\\talents\\talent 6\\Option1___Ground_blast.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jack Bulwark\\talents\\talent 6\\Option2___Shadowshield.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jack Bulwark\\skins\\Common\\Shadow Suppressor__Preview_art_Bulwark_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jack Bulwark\\skins\\Rare\\Burning Protector__Preview_art_Bulwark_R_Rec_Boss.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jack Bulwark\\skins\\Rare\\Blue Baron__Preview_art_Bulwark_R_Jewel.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jack Bulwark\\skins\\Epic\\Golden Eraser__Preview_art_Bulwark_E_Gold.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jack Bulwark\\skins\\Epic\\Fortune's Favorite__Preview_art_Bulwark_E_Clover.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jack Bulwark\\skins\\Epic\\Jarl of the Frozen Sea__Preview_art_Bulwark_E_Snow.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jack Bulwark\\skins\\Epic\\Scarlet Rampart__Preview_art_Bulwark_R_Black.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jack Bulwark\\skins\\Epic\\Ember Peacemaker__Preview_art_Bulwark_E_Clover_Rec_Chill.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jack Bulwark\\skins\\Epic\\Martyr of the Thicket__Preview_art_Bulwark_E_Ivy.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jack Bulwark\\skins\\Seasonal\\Mighty Protector__Preview_art_Bulwark_E_Snow_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -691,7 +725,19 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Helga\\talents\\talent 6\\Option2___Healing2.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Helga\\talents\\talent 6\\Option1___Reg.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Helga\\skins\\Common\\Abdicator__Preview_art_Helga_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Helga\\skins\\Rare\\Tower's Novice__Preview_art_Helga_R_Unsight.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Helga\\skins\\Rare\\Knight of the Tender Light__Preview_art_Helga_R_Valentine.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Helga\\skins\\Epic\\High Abdicator__Preview_art_Helga_E_Paladin.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Helga\\skins\\Epic\\Throne Keeper__Preview_art_Helga_E_Phoenix_Rec_Boss.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Helga\\skins\\Epic\\Dreadmoon's Luminary__Preview_art_Helga_E_Vampire.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Helga\\skins\\Epic\\Amber Phoenix__Preview_art_Helga_E_Phoenix.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Helga\\skins\\Epic\\Daybreak Angel__Preview_art_Helga_E_Phoenix_Rec_Glory.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Helga\\skins\\Epic\\Warrior of the Blooming Tree__Preview_art_Helga_E_Vampire_Rec_Sakura.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Helga\\skins\\Epic\\The Saint of Bright Swords__Preview_art_helga_e_duellist.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Helga\\skins\\Seasonal\\Flawless Priestess__Preview_art_Helga_E_Vampire_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -857,7 +903,18 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Sarge\\talents\\talent 6\\Option1___Ground_blast.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Sarge\\talents\\talent 6\\Option2___Shadetime.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Sarge\\skins\\Common\\Legion Commander__Preview_art_Sarge_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Sarge\\skins\\Rare\\The Hand of Elders__Preview_art_Sarge_R_Dark.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Sarge\\skins\\Epic\\Capital Savior__Preview_art_Sarge_E_Jailer_Rec_Boss.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Sarge\\skins\\Epic\\Drevar of the Falcon's Gorge__Preview_art_Sarge_E_Viking.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Sarge\\skins\\Epic\\Dire Metamorphosis__Preview_art_Sarge_E_Chitin.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Sarge\\skins\\Epic\\Soul Warden__Preview_art_Sarge_E_Jailer.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Sarge\\skins\\Epic\\Legion's Frost Shield__Preview_art_Sarge_E_Chitin_Rec_Winter.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Sarge\\skins\\Epic\\Blonde Nostalgia__Preview_art_Sarge_E_Sunny.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Sarge\\skins\\Seasonal\\Seasoned Commander__Preview_art_Sarge_E_Viking_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Sarge\\skins\\Seasonal\\Sovereign of Discipline__Preview_art_Sarge_E_Chitin_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -1011,7 +1068,19 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Marcus\\talents\\talent 6\\Option1___Shadowshield.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Marcus\\talents\\talent 6\\Option2___Supershade.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Marcus\\skins\\Common\\General of the Legion__Preview_art_Marcus_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Marcus\\skins\\Rare\\Leader of the Crimson Army__Preview_art_Marcus_R_Winy.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Marcus\\skins\\Epic\\Shadow Lord__Preview_art_Marcus_E_Lord.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Marcus\\skins\\Epic\\Master of the Hunt__Preview_art_Marcus_E_Lord_Rec_Fall.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Marcus\\skins\\Epic\\Bugmarcus..?__Preview_art_Marcus_E_Magma_Rec_Glitch.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Marcus\\skins\\Epic\\Bugmarcus__Preview_art_Marcus_E_Magma_Rec_Glitch.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Marcus\\skins\\Epic\\Knight of the Golden Thorns__Preview_art_Marcus_E_Royal.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Marcus\\skins\\Epic\\Magmarcus__Preview_art_Marcus_E_Magma.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Marcus\\skins\\Epic\\Eternal War General__Preview_art_Marcus_E_Veteran.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Marcus\\skins\\Epic\\Meridian Watcher__Preview_art_Marcus_E_Veteran_Rec_Nouveau.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Marcus\\skins\\Seasonal\\Flawless General__Preview_art_Marcus_E_Veteran_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -1165,7 +1234,15 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lord Guideon\\talents\\talent 6\\Option2___Bullet.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lord Guideon\\talents\\talent 6\\Option1___Shadowshield.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lord Guideon\\skins\\Common\\Soul Collector__Preview_art_Gideon_default.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lord Guideon\\skins\\Epic\\Carnivorous Socialite__Preview_art_Gideon_E_Mask.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lord Guideon\\skins\\Epic\\Aristocrat of the Prairies__Preview_skin_hero_Gideon_R_Cowboy.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lord Guideon\\skins\\Epic\\Polar Pioneer__Preview_art_Gideon_E_Forwarder.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lord Guideon\\skins\\Epic\\Cursed by the Hunger__Preview_art_gideon_e_raider.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lord Guideon\\skins\\Seasonal\\Sovereign of Luxury__Preview_art_Gideon_E_Mask_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lord Guideon\\skins\\Legendary\\Gideon, the Hunger Itself__Preview_art_gideon_l_decay.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -1319,7 +1396,10 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Grand Inquisitor\\talents\\talent 6\\Option2___Healing2.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Grand Inquisitor\\talents\\talent 6\\Option1___Bullet.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Grand Inquisitor\\skins\\Common\\His Radiance__Preview_art_inquisitor_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Grand Inquisitor\\skins\\Rare\\Hierophant of the First Word__Preview_art_inquisitor_r_black.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -1461,7 +1541,16 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\King Of The Legion\\talents\\talent 6\\Option1___Healing2.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\King Of The Legion\\talents\\talent 6\\Option2___Shadetime.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\King Of The Legion\\skins\\Common\\Overlord__Preview_art_King_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\King Of The Legion\\skins\\Rare\\Regal Purple__Preview_art_King_R_Viny.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\King Of The Legion\\skins\\Rare\\Flaming Ruler__Preview_art_Legion_King_R_Rec_Boss.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\King Of The Legion\\skins\\Epic\\Lord of the Dreadmoon__Preview_art_Legion_King_E_Bone.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\King Of The Legion\\skins\\Epic\\Devourer of the Will__Preview_art_Legion_King_E_Bone_Rec_Lich.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\King Of The Legion\\skins\\Epic\\Paragon__Preview_art_Legion_King_E_Prince.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\King Of The Legion\\skins\\Seasonal\\Seasoned Necromancer__Preview_art_Legion_King_E_Prince_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\King Of The Legion\\skins\\Legendary\\King of the Legion, the Founder__Preview_art_Legion_King_L_Castle.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -1603,7 +1692,12 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Nonna\\talents\\talent 6\\Option2___Bullet.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Nonna\\talents\\talent 6\\Option1___Shadowshield.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Nonna\\skins\\Common\\Northern Chieftain__Preview_art_Nonna_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Nonna\\skins\\Rare\\Silver Oak__Preview_art_Nonna_R_Celtic.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Nonna\\skins\\Epic\\Skald of Death__Preview_art_Nonna_E_Valkyrie.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Nonna\\skins\\Seasonal\\Haunted Warlady__Preview_art_Nonna_E_Valkyrie_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -1781,7 +1875,18 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\talents\\talent 6\\Option2___Healing2.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\talents\\talent 6\\Option1___Shadetime.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\skins\\Common\\Mysterious Cultist__Preview_art_Monk_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\skins\\Rare\\Shadow Elite__Preview_art_Monk_R_Blue.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\skins\\Epic\\Path of Redemption__Preview_art_Monk_E_White.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\skins\\Epic\\Guide of Treacherous Bloods__Preview_art_preview_art_Monk_E_Cursed_Rec_Creepy.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\skins\\Epic\\Despair Envoy__Preview_art_Monk_E_Royal.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\skins\\Epic\\Soul of the Thicket__Preview_art_Monk_E_Cursed.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\skins\\Epic\\Rebirth of the Sky Tyrant__Preview_art_Monk_E_Royal_Rec_Gold.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\skins\\Epic\\Widow's Chosen__Preview_art_Monk_E_Moth.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\skins\\Epic\\Siren's Mercy__Preview_art_Monk_E_Moth_Rec_Seahorse.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shang\\skins\\Seasonal\\Servant of Luxury__Preview_art_Monk_E_Moth_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -1947,7 +2052,17 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Hong-Joo\\talents\\talent 6\\Option2___Bullet.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Hong-Joo\\talents\\talent 6\\Option1___Hongjoo6a.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Hong-Joo\\skins\\Common\\Acrobat__Preview_art_HongJoo_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Hong-Joo\\skins\\Rare\\Son of the Sun__Preview_art_HongJoo_R_base_Rec_Flame.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Hong-Joo\\skins\\Epic\\Theater of Legends__Preview_art_HongJoo_E_Equilibrist.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Hong-Joo\\skins\\Epic\\Flourishing Cavalier__Preview_art_HongJoo_E_Equilibrist_Rec_Sakura.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Hong-Joo\\skins\\Epic\\Juggler of Feelings__Preview_art_HongJoo_E_Cupid.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Hong-Joo\\skins\\Epic\\Wandering Performer__Preview_art_HongJoo_E_Pilgrim.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Hong-Joo\\skins\\Epic\\Vulture of Desires__Preview_art_HongJoo_E_Cupid_Rec_Dark.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Hong-Joo\\skins\\Epic\\Turquoise Wetlands Croaker__Preview_art_HongJoo_E_Frog.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Hong-Joo\\skins\\Seasonal\\Flawless Acrobat__Preview_art_HongJoo_E_Pilgrim_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -2113,7 +2228,17 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jet\\talents\\talent 6\\Option1___Reg.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jet\\talents\\talent 6\\Option2___Shadetime.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jet\\skins\\Common\\Nomad__Preview_art_Jet_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jet\\skins\\Epic\\Dawn of the Dynasty__Preview_art_Jet_E_RedMask.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jet\\skins\\Epic\\Blooming Creek__Preview_art_Jet_E_Water_Rec_Pink.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jet\\skins\\Epic\\Ruby Rogue__Preview_art_Jet_R_base_Rec_Purple.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jet\\skins\\Epic\\Immaterial__Preview_art_Jet_E_Water.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jet\\skins\\Epic\\Wind Raised__Preview_art_Jet_E_Nomad.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jet\\skins\\Epic\\Dustbound Renegade__Preview_art_Jet_E_Burglar.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jet\\skins\\Seasonal\\Flawless Wanderer__Preview_art_Jet_E_Nomad_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Jet\\skins\\Seasonal\\Haunted Thief__Preview_art_Jet_E_Burglar_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -2279,7 +2404,17 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yukka\\talents\\talent 6\\Option2___Healing1.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yukka\\talents\\talent 6\\Option1___Reg.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yukka\\skins\\Common\\Hunter__Preview_art_Yukka_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yukka\\skins\\Epic\\Northern Wanderer__Preview_art_Yukka_E_Cat.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yukka\\skins\\Epic\\Bounty Hunter__Preview_art_Yukka_E_Cat_Rec_Black.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yukka\\skins\\Epic\\Insusceptible__Preview_art_Yukka_R_Red.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yukka\\skins\\Epic\\Caravanner of Storm Valley__Preview_art_Yukka_E_Wayfarer.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yukka\\skins\\Epic\\The Corsaire__Preview_art_Yukka_E_Rebel.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yukka\\skins\\Epic\\Spark of Resistance__Preview_art_Yukka_E_Wayfarer_Rec_Flower.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yukka\\skins\\Seasonal\\Flawless Rebel__Preview_art_Yukka_E_Rebel_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yukka\\skins\\Seasonal\\Haunted Vagabond__Preview_art_yukka_e_cat_rec_season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -2445,7 +2580,17 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yunlin\\talents\\talent 6\\Option1___Shadowshield.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yunlin\\talents\\talent 6\\Option2___Healing2.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yunlin\\skins\\Common\\Moon Messenger__Preview_art_Yunlin_C_default.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yunlin\\skins\\Rare\\Mystery of Mists__Preview_art_Yunlin_R_Hazу.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yunlin\\skins\\Rare\\Timid Blush__Preview_art_Yunlin_R_Spring.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yunlin\\skins\\Epic\\Sacrificial Bride__Preview_art_Yunlin_E_Bride.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yunlin\\skins\\Epic\\Benevolent Karma__Preview_art_Yunlin_E_Bride_Rec_Indian.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yunlin\\skins\\Epic\\Pilgrim of the Whispering Peaks__Preview_art_Yunlin_E_Winter.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yunlin\\skins\\Seasonal\\Flawless Musician__Preview_art_Yunlin_E_Bride_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yunlin\\skins\\Seasonal\\Haunted Demigoddess__Preview_art_Yunlin_E_Winter_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Yunlin\\skins\\Legendary\\Yunlin, Chang'e's Reflection__Preview_art_Yunlin_L_Moon.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -2599,7 +2744,16 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\talents\\talent 6\\Option2___Bullet.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\talents\\talent 6\\Option1___Supershade.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\skins\\Common\\Wrath Demon__Preview_art_Butcher_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\skins\\Rare\\Wasp's Quartermaster__Preview_art_Butcher_R_Purple.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\skins\\Rare\\Dark Wasteland Rider__Preview_art_Butcher_R_Biker.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\skins\\Epic\\Fearmonger Demon__Preview_art_Butcher_E_Mogwai.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\skins\\Epic\\Khan of the Ashen Shores__Preview_art_Butcher_E_Khan.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\skins\\Epic\\Fishmonger__Preview_art_Butcher_E_Sushi.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\skins\\Seasonal\\Seasoned Cutthroat__Preview_art_Butcher_E_Mogwai_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Butcher\\skins\\Seasonal\\Sovereign of Cruelty__Preview_art_Butcher_E_Khan_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -2753,7 +2907,16 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\talents\\talent 6\\Option1___Supershade.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\talents\\talent 6\\Option2___Bullet.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\skins\\Common\\Forgotten Ruler__Preview_art_Emperor_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\skins\\Epic\\Catharsis__Preview_art_Emperor_E_Doomed_Rec_Enlighten_alone.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\skins\\Epic\\Zenith of Power__Preview_art_Emperor_E_Dragon.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\skins\\Epic\\Shadow Sapphire__Preview_art_Emperor_R_Cyan.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\skins\\Epic\\Corrupted Monarch__Preview_art_Emperor_E_Doomed.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\skins\\Epic\\Past Glory__Preview_art_Emperor_E_Dragon_Rec_Orange.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\skins\\Epic\\The Prominent Tea-bringer__Preview_art_emperor_e_teamaster.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Emperor\\skins\\Seasonal\\Flawless Ruler__Preview_art_Emperor_E_Dragon_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -2907,7 +3070,16 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\talents\\talent 6\\Option2___Shadetime.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\talents\\talent 6\\Option1___Xiangtzu6a.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\skins\\Common\\Three Styles Master__Preview_art_Xiang_Tzu_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\skins\\Rare\\Emerald Brawler__Preview_art_Xiang_Tzu_R_Fighter.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\skins\\Epic\\Maharaja__Preview_art_Xiang_Tzu_E_Indian.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\skins\\Epic\\Finalist of the Pit__Preview_art_Xiang_Tzu_E_Winner.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\skins\\Epic\\Hero of All Trades__Preview_art_Xiang_Tzu_E_Reaver.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\skins\\Epic\\Rakshasa Fighter__Preview_art_Xiang_Tzu_E_Indian_Rec_White.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\skins\\Seasonal\\Flawless Fighter__Preview_art_Xiang_Tzu_E_Reaver_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Xiang Tzu\\skins\\Seasonal\\Haunted Daredevil__Preview_art_xiang_tzu_e_serpent_rec_season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -3061,7 +3233,14 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\talents\\talent 6\\Option2___Healing2.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\talents\\talent 6\\Option1___Reg.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\skins\\Common\\Demon of Love__Preview_art_Widow_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\skins\\Rare\\Witch of Grievous Tears__Preview_art_Widow_R_Seer.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\skins\\Epic\\Bonewinged Banshee__Preview_art_Widow_E_Bonemoth.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\skins\\Epic\\Bejeweled Enchantress__Preview_art_Widow_E_Night.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\skins\\Epic\\Porcelain Demon__Preview_art_widow_e_night_rec_blue.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Widow\\skins\\Seasonal\\Sovereign of Silk__Preview_art_Widow_E_Bonemoth_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -3203,7 +3382,18 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Monkey King\\talents\\talent 6\\Option2___Healing1.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Monkey King\\talents\\talent 6\\Option1___Shadowshield.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Monkey King\\skins\\Common\\Sun Wukong__Preview_art_Monkey_King_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Monkey King\\skins\\Rare\\Sanzang's Disciple__Preview_art_Monkey_King_R_base_Rec_Blaze.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Monkey King\\skins\\Epic\\The Great Sage__Preview_art_Monkey_King_E_Stranger.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Monkey King\\skins\\Epic\\Singing Grove Keeper__Preview_art_Monkey_King_E_Sylvan.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Monkey King\\skins\\Epic\\Master of Transformation__Preview_art_Monkey_King_E_Dragon.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Monkey King\\skins\\Epic\\Dark Heavens__Preview_art_monkeyking_E_Cruel.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Monkey King\\skins\\Epic\\Keeper of the Silver Garden__Preview_art_Monkey_king_E_Sylvan_Rec_Moon.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Monkey King\\skins\\Seasonal\\Seasoned Legend__Preview_art_Monkey_King_E_Cruel_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Monkey King\\skins\\Seasonal\\Haunted Pretender__Preview_art_Monkey_King_E_Dragon_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Monkey King\\skins\\Legendary\\Monkey King, the Crystal's Voice__Preview_art_Monkey_King_L_Crystal.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -3358,7 +3548,15 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\June\\talents\\talent 6\\Option2___Healing2.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\June\\talents\\talent 6\\Option1___Ground_blast.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\June\\skins\\Common\\Old Friend__Preview_art_June_default.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\June\\skins\\Rare\\Star Whisperer__Preview_art_June_R_Star.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\June\\skins\\Epic\\Petals of Renewal__Preview_art_June_E_Sakura.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\June\\skins\\Epic\\Empress of Sapphire Skies__Preview_art_June_E_Empress.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\June\\skins\\Epic\\Junior Arcanist__Preview_art_june_e_witch.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\June\\skins\\Seasonal\\Flawless Empress__Preview_art_June_E_Empress_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\June\\skins\\Seasonal\\Haunted Princess__Preview_art_June_E_Sakura_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -3536,7 +3734,17 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Azuma\\talents\\talent 6\\Option1___Shadetime.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Azuma\\talents\\talent 6\\Option2___Bullet.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Azuma\\skins\\Common\\Foreman__Preview_art_Feldsher_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Azuma\\skins\\Rare\\Field Specialist__Preview_art_Feldsher_R_Rusty.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Azuma\\skins\\Epic\\Guide of the Darklands__Preview_art_Feldsher_E_Plague_Rec_Vampire.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Azuma\\skins\\Epic\\Restrainer of Depths__Preview_art_Feldsher_E_Diver.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Azuma\\skins\\Epic\\Colonel Azuma__Preview_art_Feldsher_E_Suit.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Azuma\\skins\\Epic\\Harbinger of Grief__Preview_art_Feldsher_E_Plague.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Azuma\\skins\\Epic\\Magma Driller__Preview_art_Feldsher_E_Diver_Rec_Heated.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Azuma\\skins\\Seasonal\\Seasoned Neutraliser__Preview_art_Feldsher_E_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Azuma\\skins\\Seasonal\\Sovereign of Purgation__Preview_art_Feldsher_E_Diver_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -3714,7 +3922,19 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Fireguard\\talents\\talent 6\\Option2___Reg.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Fireguard\\talents\\talent 6\\Option1___Shadowshield.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Fireguard\\skins\\Common\\Model 2.3.7__Preview_art_Fireguard_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Fireguard\\skins\\Rare\\Incinerator__Preview_art_Fireguard_R_Red.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Fireguard\\skins\\Epic\\Melted Amber__Preview_art_Fireguard_E_Porcelain.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Fireguard\\skins\\Epic\\Constellation Algorithm__Preview_art_Fireguard_E_Porcelain_Rec_Star.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Fireguard\\skins\\Epic\\Phantom__Preview_art_Fireguard_E_White.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Fireguard\\skins\\Epic\\Metachitinous Scarab__Preview_art_Fireguard_E_White_Rec_Void.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Fireguard\\skins\\Epic\\Aquamarine Abyss__Preview_art_Fireguard_E_Cyber.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Fireguard\\skins\\Epic\\Delta Mantis__Preview_art_Fireguard_E_Cyber_Rec_Green.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Fireguard\\skins\\Seasonal\\Seasoned Incinerator__Preview_art_Fireguard_E_Cyber_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Fireguard\\skins\\Seasonal\\Sovereign of Pyromancy__Preview_art_Fireguard_E_Porcelain_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Fireguard\\skins\\Common\\Model 237__Preview_art_Fireguard_base.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -3880,7 +4100,16 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Cobra\\talents\\talent 6\\Option2___Healing2.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Cobra\\talents\\talent 6\\Option1___Reg.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Cobra\\skins\\Common\\The Outlaw__Preview_art_Viper_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Cobra\\skins\\Rare\\Neon Serpent__Preview_art_Viper_R_base_Rec_Brat.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Cobra\\skins\\Rare\\Vampire Lord__Preview_art_Viper_R_base_Rec_Vampire.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Cobra\\skins\\Epic\\Backstage Governor__Preview_art_Viper_E_Mobster.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Cobra\\skins\\Epic\\Urban Legend__Preview_art_Viper_E_Graffiti.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Cobra\\skins\\Epic\\Vindictive Capitalist__Preview_art_Viper_E_Mobster_Rec_Glow.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Cobra\\skins\\Epic\\Shogunate's Negotiator__Preview_art_Viper_E_Shogun.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Cobra\\skins\\Seasonal\\Flawless Ringleader__Preview_art_Viper_E_Graffiti_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -4046,7 +4275,18 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ling\\talents\\talent 6\\Option1___Ground_blast.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ling\\talents\\talent 6\\Option2___Reg.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ling\\skins\\Common\\Old Master__Preview_art_Ling_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ling\\skins\\Rare\\Lucky Samurai__Preview_art_Ling_R_Red.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ling\\skins\\Epic\\Silver Dragon__Preview_art_Ling_E_Samurai.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ling\\skins\\Epic\\Guardian of the Banner__Preview_art_Ling_E_Samurai_Rec_Gold.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ling\\skins\\Epic\\Raven of the Looming Night__Preview_art_Ling_E_Raven.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ling\\skins\\Epic\\Ronin__Preview_art_Ling_E_Ronin.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ling\\skins\\Epic\\Prefecture's Defender__Preview_art_Ling_E_Ronin_Rec_Black.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ling\\skins\\Epic\\Raven of the Still Twilight__Preview_art_Ling_E_Raven_Rec_Blue.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ling\\skins\\Seasonal\\Seasoned Samurai__Preview_art_Ling_E_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Ling\\skins\\Seasonal\\Sovereign of Experience__Preview_art_Ling_E_Ronin_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -4200,7 +4440,18 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kibo\\talents\\talent 6\\Option2___Bullet.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kibo\\talents\\talent 6\\Option1___Ground_blast.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kibo\\skins\\Common\\Loner__Preview_art_Kibo_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kibo\\skins\\Rare\\Crimson Death__Preview_art_Kibo_R_Rose.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kibo\\skins\\Epic\\Duelist__Preview_art_Kibo_E_Gray.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kibo\\skins\\Epic\\Oath to the Vermilion Dawn__Preview_art_Kibo_E_Oriental.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kibo\\skins\\Epic\\Sunrise Bringer__Preview_art_Kibo_E_Oriental_Rec_Sakura.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kibo\\skins\\Epic\\Call of the Silent Manor__Preview_art_Kibo_E_Crane.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kibo\\skins\\Epic\\Rattlesnake__Preview_art_Kibo_E_Gray_Rec_Venom.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kibo\\skins\\Epic\\Grand Arbiter__Preview_art_Kibo_E_judge.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kibo\\skins\\Seasonal\\Flawless Vengeance__Preview_art_Kibo_E_Crane_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Kibo\\skins\\Legendary\\Kibo, the Final Eclipse__Preview_art_Kibo_L_Eclipse.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -4354,7 +4605,16 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lynx\\talents\\talent 6\\Option1___Reg.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lynx\\talents\\talent 6\\Option2___Shadetime.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lynx\\skins\\Common\\Shadow Demon__Preview_art_Lynx_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lynx\\skins\\Epic\\Predator of Sneer Street__Preview_art_Lynx_E_Mafia.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lynx\\skins\\Epic\\Head of the Order__Preview_art_Lynx_E_Original.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lynx\\skins\\Epic\\Venturer__Preview_art_Lynx_R_base_Rec_Fancy.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lynx\\skins\\Epic\\Daimyo Shinobi__Preview_art_Lynx_E_Original_Rec_White.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lynx\\skins\\Epic\\Syndicate Duke__Preview_art_Lynx_E_Mafia_Rec_Violet.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lynx\\skins\\Seasonal\\Flawless Demon__Preview_art_Lynx_E_Mafia_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Lynx\\skins\\Legendary\\Lynx, the Namestealer__Preview_art_Lynx_L_Hood.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -4508,7 +4768,18 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Midnight\\talents\\talent 6\\Option2___Shadetime.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Midnight\\talents\\talent 6\\Option1___Ground_blast.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Midnight\\skins\\Common\\Herald's Agent__Preview_art_Midnight_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Midnight\\skins\\Rare\\Nocturnal Huntress__Preview_art_Midnight_R_Blue.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Midnight\\skins\\Epic\\Ice-Cold Assassin__Preview_art_Midnight_E_Ghost.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Midnight\\skins\\Epic\\Barracuda__Preview_art_Midnight_E_Witch.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Midnight\\skins\\Epic\\Twilight Hunt Triumphant__Preview_art_Midnight_E_Assassin.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Midnight\\skins\\Epic\\Paradise Killer__Preview_art_Midnight_E_Asassin_Rec_White.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Midnight\\skins\\Epic\\Sinister's Ball Swan__Preview_art_Midnight_E_Shinobi.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Midnight\\skins\\Epic\\Enigmatic Guest__Preview_art_midnight_e_shinobi_rec_purple.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Midnight\\skins\\Seasonal\\Seasoned Assassin__Preview_Art_Midnight_E_Witch_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Midnight\\skins\\Seasonal\\Sovereign of Suddenness__Preview_art_Midnight_E_Asassin_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -4662,7 +4933,13 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Raikichi\\talents\\talent 6\\Option1___Shadowshield.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Raikichi\\talents\\talent 6\\Option2___Shadetime.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Raikichi\\skins\\Common\\Athlete__Preview_art_Raikichi_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Raikichi\\skins\\Rare\\Red Lightning__Preview_art_Raikichi_R_Base_Rec_Inky.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Raikichi\\skins\\Epic\\Scorched Gusoku__Preview_art_Raikichi_E_Burned.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Raikichi\\skins\\Epic\\Roaring Hurricane__Preview_art_Raikichi_E_brawler.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Raikichi\\skins\\Seasonal\\Haunted Champion__Preview_art_Raikichi_E_Burned_Rec_Season.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -4804,7 +5081,16 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Itu\\talents\\talent 6\\Option1___Reg.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Itu\\talents\\talent 6\\Option2___Supershade.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Itu\\skins\\Common\\Chancellor__Preview_art_Itu_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Itu\\skins\\Rare\\Seeker of Truth__Preview_art_Itu_R_Red.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Itu\\skins\\Rare\\Stargazer__Preview_art_Itu_R_Star.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Itu\\skins\\Epic\\Dark Puppeteer__Preview_art_Itu_E_Master.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Itu\\skins\\Epic\\The Destroyer of Epochs__Preview_art_Itu_E_Demon.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Itu\\skins\\Seasonal\\Seasoned Chancellor__Preview_art_Itu_E_Deamon_Rec_Season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Itu\\skins\\Seasonal\\Haunted Scholar__Preview_art_itu_e_master_rec_season.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Itu\\skins\\Legendary\\Itu, the Void's Dream__Preview_art_Itu_L_Cosmic.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
@@ -4946,7 +5232,11 @@
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shogun\\talents\\talent 6\\Option2___Ground_blast.png",
             "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shogun\\talents\\talent 6\\Option1___Supershade.png"
         ],
-        "skins": [],
+        "skins": [
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shogun\\skins\\Common\\Demon of Power__Preview_art_Shogun_base.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shogun\\skins\\Rare\\Blaze of War__Preview_art_Shogun_R_Red.png",
+            "C:\\Users\\louty\\Documents\\sfa\\app\\assets\\data\\Shogun\\skins\\Epic\\Doomed to Dominion__Preview_art_shogun_e_lycoris.png"
+        ],
         "weapons": [],
         "stances": [],
         "victoryPoses": [],
