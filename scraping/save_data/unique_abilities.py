@@ -178,13 +178,3 @@ class UniqueAbilities:
         progress.remove_task(task)
 
         progress.remove_task(uniqueAbilities_task)
-
-
-if __name__ == "__main__":
-    import characters
-
-    file_path = (
-        GLOBAL_VAR.ASSET_FOLDER
-        / f"links/{characters.IRONCLAD.name_from_url}/uniqueAbilities/{characters.IRONCLAD.name_from_url}__uniqueAbilities.json"
-    )
-    IC_ua = UniqueAbilities()

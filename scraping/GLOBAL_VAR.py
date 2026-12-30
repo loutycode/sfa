@@ -89,6 +89,7 @@ async def DOWNLOAD(
     result: list,
     idx: int = 0,
     indent: int = 1,
+    isHeroLevel: bool = False,
 ):
     if url is None:
         progress.update(
@@ -116,7 +117,19 @@ async def DOWNLOAD(
                     break
                 except (RuntimeError, TimeoutError, Error) as e:
                     if attempt == RETRIES - 1:
-                        progress.console.log(f"[bold red]✘[red] [cyan]{url}: [red]{e}")
+                        if isHeroLevel:
+                            if url in ["attack", "defense"]:
+                                progress.console.log(
+                                    f"[bold yellow]~[/] [yellow]no[/] [bold yellow]{url}[/] [yellow]increased for this level"
+                                )
+                            else:
+                                progress.console.log(
+                                    f"[bold yellow]~[/] [yellow]Character does not have[/] [bold yellow]{url}[/] [yellow]Abilities"
+                                )
+                        else:
+                            progress.console.log(
+                                f"[bold red]✘[red] [cyan]{url}: [red]{e}"
+                            )
                 finally:
                     if isinstance(result, list):
                         result[idx] = str(destination_file)

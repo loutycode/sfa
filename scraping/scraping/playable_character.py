@@ -415,6 +415,295 @@ class PlayableCharacter:
 
         return data
 
+    def hero_levels(self):
+        table = self.heroLevels_h2.find_next_sibling("table")
+        trs = table.find_all("tr")
 
-# if __name__ == "__main__":
-#     import GLOBAL_VAR
+        data = []
+
+        for i in range(int(trs[1].find_all("td")[0].text.strip())):
+            data.append(
+                {
+                    "level": i + 1,
+                    "number of cards required": 0,
+                    "cost to level up": 0,
+                    "xp gained": 0,
+                    "attributes increase": 0,
+                }
+            )
+
+        for tr in trs[2:]:
+            tds = tr.find_all("td")
+            attributes_spans = tds[4].find_all("span")
+
+            data.append(
+                {
+                    "level": int(tds[0].text.strip()),
+                    "number of cards required": {
+                        "card icon": tds[1].find("a").get("href"),
+                        "number": int(
+                            "".join(tds[1].find_all(string=True, recursive=False))
+                            .strip()
+                            .replace(",", "")
+                        ),
+                    },
+                    "cost to level up": {
+                        "coin icon": tds[2].find("a").get("href"),
+                        "cost": int(
+                            "".join(tds[2].find_all(string=True, recursive=False))
+                            .strip()
+                            .replace(",", "")
+                        ),
+                    },
+                    "xp gained": {
+                        "xp icon": tds[3].find("a").get("href"),
+                        "xp": int(
+                            "".join(tds[3].find_all(string=True, recursive=False))
+                            .strip()
+                            .replace(",", "")
+                        ),
+                    },
+                    "attributes increase": {
+                        "attack": {
+                            "icon": "https://static.wikia.nocookie.net/shadowfight/images/3/34/Icon_attribute_attack.png"
+                            if any(
+                                "Icon_attribute_attack" in span.find("a").get("href")
+                                for span in attributes_spans
+                            )
+                            else "attack",
+                            "percentage": int(
+                                span.find_next_sibling("b")
+                                .get_text("", strip=True)
+                                .strip("+%")
+                            )
+                            if (
+                                span := next(
+                                    (
+                                        s
+                                        for s in attributes_spans
+                                        if "Icon_attribute_attack" in s.a["href"]
+                                    ),
+                                    # "+0%",
+                                    None,
+                                )
+                            )
+                            else 0,
+                        },
+                        "defense": {
+                            "icon": "https://static.wikia.nocookie.net/shadowfight/images/7/7c/Icon_attribute_defense.png"
+                            if any(
+                                "Icon_attribute_defense" in span.find("a").get("href")
+                                for span in attributes_spans
+                            )
+                            else "defense",
+                            "percentage": int(
+                                span.find_next_sibling("b")
+                                .get_text("", strip=True)
+                                .strip("+%")
+                            )
+                            if (
+                                span := next(
+                                    (
+                                        s
+                                        for s in attributes_spans
+                                        if "Icon_attribute_defense" in s.a["href"]
+                                    ),
+                                    # "+0%",
+                                    None,
+                                )
+                            )
+                            else 0,
+                        },
+                        "shadow": {
+                            "icon": "https://static.wikia.nocookie.net/shadowfight/images/1/1e/Icon_attribute_shadow.png"
+                            if any(
+                                "Icon_attribute_shadow" in span.find("a").get("href")
+                                for span in attributes_spans
+                            )
+                            else "shadow",
+                            "percentage": int(
+                                span.find_next_sibling("b")
+                                .get_text("", strip=True)
+                                .replace("+", "")
+                                .replace("%", "")
+                            )
+                            if (
+                                span := next(
+                                    filter(
+                                        lambda att_span: (
+                                            "Icon_attribute_shadow"
+                                            in att_span.find("a").get("href")
+                                        ),
+                                        attributes_spans,
+                                    ),
+                                    None,
+                                )
+                            )
+                            else 0,
+                        },
+                        "jingu": {
+                            "icon": "https://static.wikia.nocookie.net/shadowfight/images/e/e6/Icon_attribute_monkey.png"
+                            if any(
+                                "Icon_attribute_monkey" in span.find("a").get("href")
+                                for span in attributes_spans
+                            )
+                            else "jingu",
+                            "percentage": int(
+                                span.find_next_sibling("b")
+                                .get_text("", strip=True)
+                                .replace("+", "")
+                                .replace("%", "")
+                            )
+                            if (
+                                span := next(
+                                    filter(
+                                        lambda att_span: (
+                                            "Icon_attribute_monkey"
+                                            in att_span.find("a").get("href")
+                                        ),
+                                        attributes_spans,
+                                    ),
+                                    None,
+                                )
+                            )
+                            else 0,
+                        },
+                        "astral": {
+                            "icon": "https://static.wikia.nocookie.net/shadowfight/images/8/8f/Chaos.png"
+                            if any(
+                                "Chaos" in span.find("a").get("href")
+                                for span in attributes_spans
+                            )
+                            else "astral",
+                            "percentage": int(
+                                span.find_next_sibling("b")
+                                .get_text("", strip=True)
+                                .replace("+", "")
+                                .replace("%", "")
+                            )
+                            if (
+                                span := next(
+                                    filter(
+                                        lambda att_span: (
+                                            "Chaos" in att_span.find("a").get("href")
+                                        ),
+                                        attributes_spans,
+                                    ),
+                                    None,
+                                )
+                            )
+                            else 0,
+                        },
+                        "light": {
+                            "icon": "https://static.wikia.nocookie.net/shadowfight/images/e/e3/Icon_attribute_light.png"
+                            if any(
+                                "Icon_attribute_light" in span.find("a").get("href")
+                                for span in attributes_spans
+                            )
+                            else "light",
+                            "percentage": int(
+                                span.find_next_sibling("b")
+                                .get_text("", strip=True)
+                                .replace("+", "")
+                                .replace("%", "")
+                            )
+                            if (
+                                span := next(
+                                    filter(
+                                        lambda att_span: (
+                                            "Icon_attribute_light"
+                                            in att_span.find("a").get("href")
+                                        ),
+                                        attributes_spans,
+                                    ),
+                                    None,
+                                )
+                            )
+                            else 0,
+                        },
+                        "rage": {
+                            "icon": "https://static.wikia.nocookie.net/shadowfight/images/3/34/Icon_blazing_rage.png"
+                            if any(
+                                "Icon_blazing_rage" in span.find("a").get("href")
+                                for span in attributes_spans
+                            )
+                            else "rage",
+                            "percentage": int(
+                                span.find_next_sibling("b")
+                                .get_text("", strip=True)
+                                .replace("+", "")
+                                .replace("%", "")
+                            )
+                            if (
+                                span := next(
+                                    filter(
+                                        lambda att_span: (
+                                            "Icon_blazing_rage"
+                                            in att_span.find("a").get("href")
+                                        ),
+                                        attributes_spans,
+                                    ),
+                                    None,
+                                )
+                            )
+                            else 0,
+                        },
+                        "thunder": {
+                            "icon": "https://static.wikia.nocookie.net/shadowfight/images/6/6e/Icon_attribute_thunder.png"
+                            if any(
+                                "Icon_attribute_thunder" in span.find("a").get("href")
+                                for span in attributes_spans
+                            )
+                            else "thunder",
+                            "percentage": int(
+                                span.find_next_sibling("b")
+                                .get_text("", strip=True)
+                                .replace("+", "")
+                                .replace("%", "")
+                            )
+                            if (
+                                span := next(
+                                    filter(
+                                        lambda att_span: (
+                                            "Icon_attribute_thunder"
+                                            in att_span.find("a").get("href")
+                                        ),
+                                        attributes_spans,
+                                    ),
+                                    None,
+                                )
+                            )
+                            else 0,
+                        },
+                        "thiumph": {
+                            "icon": "https://static.wikia.nocookie.net/shadowfight/images/3/38/Icon_attribute_triumph.png"
+                            if any(
+                                "Icon_attribute_triumph" in span.find("a").get("href")
+                                for span in attributes_spans
+                            )
+                            else "triumph",
+                            "percentage": int(
+                                span.find_next_sibling("b")
+                                .get_text("", strip=True)
+                                .replace("+", "")
+                                .replace("%", "")
+                            )
+                            if (
+                                span := next(
+                                    filter(
+                                        lambda att_span: (
+                                            "Icon_attribute_triumph"
+                                            in att_span.find("a").get("href")
+                                        ),
+                                        attributes_spans,
+                                    ),
+                                    None,
+                                )
+                            )
+                            else 0,
+                        },
+                    },
+                }
+            )
+
+        return data

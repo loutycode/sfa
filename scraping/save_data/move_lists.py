@@ -11,11 +11,8 @@ from save_data.sections import Section
 class MoveList(Section):
     def __init__(
         self,
-        # ML_name: str,
-        # ML_name_from_url: str,
         Attacks: dict[str : dict[str:list]],
         ShadowAttacks: dict[str : dict[str:list]],
-        # ML_category: str = "",
         **kwargs,
     ):
         super().__init__(**kwargs)
