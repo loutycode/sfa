@@ -104,6 +104,7 @@ class Character(
             Talents = json.loads(TA_filePath.read_text(encoding="utf-8"))
             customizations = json.loads(CT_filePath.read_text(encoding="utf-8"))
             Skins = customizations["Skins"]
+            Weapons = customizations["Weapons"]
 
             super().__init__(
                 character_h2s=self.details(progress=progress, init=True),
@@ -115,6 +116,7 @@ class Character(
                 HeroLevels=HeroLevels,
                 Talents=Talents,
                 Skins=Skins,
+                Weapons=Weapons,
                 category=self.category,
             )
 

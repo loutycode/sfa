@@ -90,6 +90,8 @@ async def DOWNLOAD(
     idx: int = 0,
     indent: int = 1,
     isHeroLevel: bool = False,
+    isWeapon: bool = False,
+    weaponName: str = "",
 ):
     if url is None:
         progress.update(
@@ -125,6 +127,15 @@ async def DOWNLOAD(
                             else:
                                 progress.console.log(
                                     f"[bold yellow]~[/] [yellow]Character does not have[/] [bold yellow]{url}[/] [yellow]Abilities"
+                                )
+                        elif isWeapon:
+                            if url == "no ability":
+                                progress.console.log(
+                                    f"[bold yellow]~[/] [bold yellow]{weaponName}[/] [yellow]does not have any special ability"
+                                )
+                            else:
+                                progress.console.log(
+                                    f"[bold red]✘[red] [cyan]{url}: [red]{e}"
                                 )
                         else:
                             progress.console.log(

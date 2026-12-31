@@ -10,14 +10,15 @@ isShadow = False
 isHeroLevels = False
 isTalents = False
 # isCustomization = True
-isSkin = True
+isSkin = False
+isWeapon = True
 with GLOBAL_VAR.PROGRESS as progress:
     HERO: characters.Character
     # for faction, HEROES in {
-    #     # "dynasty": [characters.EMPEROR],
-    #     # "legions": [characters.IRONCLAD],
     #     "dynasty": [characters.JUNE],
-    #     "legion": [characters.MARCUS],
+    #     "legions": [characters.MARCUS],
+    #     # "dynasty": [characters.JUNE],
+    #     # "legion": [characters.MARCUS],
     # }.items():
     for faction, HEROES in characters.CHARACTERS.items():
         print(f"{'=== === ' * 5}{faction} {'=== === ' * 5}")
@@ -52,3 +53,7 @@ with GLOBAL_VAR.PROGRESS as progress:
                 # for d in HERO.customizations():
                 #     for data in HERO.customizations()[d]:
                 #         pprint(data)
+            if isWeapon:
+                print("===> Weapon")
+                asyncio.run(HERO.WP_main(progress=progress))
+                # pprint(HERO.customizations()["Weapons"])

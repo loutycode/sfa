@@ -805,10 +805,207 @@ class PlayableCharacter:
                     {name: icon}
                 )
 
-        # STANCES: section[1]
-        # TAUNTS: section[2]
+        # WEAPONS: section[1]
+        weapon_h3 = sections[1]
+
+        divs = weapon_h3.find_next_sibling("div").find_all("div", recursive=False)
+        categories = [li.text.strip() for li in divs[0].find_all("li")]
+        legendary_weapon_name = ""
+
+        for i, div in enumerate(divs[1:]):
+            table = div.find("table")
+            weapon_trs = table.find_all("tr")
+
+            data[weapon_h3.text.strip().replace("[]", "")][categories[i]] = []
+
+            if categories[i] == "Legendary":
+                for tr in weapon_trs[2:]:
+                    tds = tr.find_all("td")
+
+                    icons = []
+                    lis = (
+                        tds[1].find_all("li")
+                        if tds[0].has_attr("rowspan")
+                        else tds[0].find_all("li")
+                    )
+
+                    for k in range(len([li for li in lis if li.find("a")])):
+                        icons.append(
+                            {
+                                "icon": lis[k].find("a").get("href"),
+                                "percentage": int(
+                                    lis[k]
+                                    .text.strip()
+                                    .replace("+", "")
+                                    .replace("%", "")
+                                ),
+                            }
+                        )
+
+                    if tds[0].has_attr("rowspan"):
+                        legendary_weapon_name = tds[0].get_text("", strip=True)
+                        legendary_weapon_image = tds[3].find("a").get("href")
+                        weapon_ability_icon = tds[1].find("div").find("a").get("href")
+                        weapon_form = lis[-1].text.replace("Weapon Form:", "").strip()
+                        legendary_attack = (
+                            next(tds[1].find("div").find_all("div")[1].stripped_strings)
+                            .replace("Legendary attack:", "")
+                            .strip(" .")
+                        )
+                        description = " ".join(
+                            list(
+                                tds[1].find("div").find_all("div")[1].stripped_strings
+                            )[1:]
+                        )
+                        image = tds[2].find("a").get("href")
+                    else:
+                        weapon_ability_icon = (
+                            tds[0].find_all("div")[0].find("a").get("href")
+                        )
+                        weapon_form = lis[-1].text.replace("Weapon Form:", "").strip()
+                        legendary_attack = (
+                            next(tds[0].find("div").find_all("div")[1].stripped_strings)
+                            .replace("Legendary attack:", "")
+                            .strip(" .")
+                        )
+                        description = " ".join(
+                            list(
+                                tds[0].find("div").find_all("div")[1].stripped_strings
+                            )[1:]
+                        )
+                        image = tds[1].find("a").get("href")
+
+                    stats = {
+                        "icons": icons,
+                        "description": description,
+                    }
+
+                    if (
+                        len(data[weapon_h3.text.strip().replace("[]", "")]["Legendary"])
+                        == 0
+                    ):
+                        data[weapon_h3.text.strip().replace("[]", "")][
+                            "Legendary"
+                        ].append(
+                            {
+                                "category": "Legendary",
+                                "name": legendary_weapon_name,
+                                "image": legendary_weapon_image,
+                                "forms": {
+                                    weapon_form: {
+                                        "stats": stats,
+                                        "icon": weapon_ability_icon,
+                                        "preview": image,
+                                        "attack": legendary_attack,
+                                    }
+                                },
+                            }
+                        )
+
+                    for weapon in data[weapon_h3.text.strip().replace("[]", "")][
+                        "Legendary"
+                    ]:
+                        if weapon["name"] == legendary_weapon_name:
+                            weapon["forms"][weapon_form] = {
+                                "stats": stats,
+                                "icon": weapon_ability_icon,
+                                "preview": image,
+                                "attack": legendary_attack,
+                            }
+                        else:
+                            data[weapon_h3.text.strip().replace("[]", "")][
+                                "Legendary"
+                            ].append(
+                                {
+                                    "category": "Legendary",
+                                    "name": legendary_weapon_name,
+                                    "image": legendary_weapon_image,
+                                    "forms": {
+                                        weapon_form: {
+                                            "stats": stats,
+                                            "icon": weapon_ability_icon,
+                                            "preview": image,
+                                            "attack": legendary_attack,
+                                        }
+                                    },
+                                }
+                            )
+                # data[weapon_h3.text.strip().replace("[]", "")][categories[i]].append(
+                #     {
+                #         "name": "",
+                #         "stats": {
+                #             "icons": [{"icon": "", "percentage": 0}],
+                #             "description": "",
+                #         },
+                #         "icon": "",
+                #         "preview": "",
+                #     }
+                # )
+            else:
+                for tr in weapon_trs[1:]:
+                    tds = tr.find_all("td")
+
+                    if tds[1].find("div"):
+                        lis = tds[1].find_all("li")
+                        icons = []
+
+                        for j in range(len([li for li in lis if li.find("a")])):
+                            icons.append(
+                                {
+                                    "icon": lis[j].find("a").get("href"),
+                                    "percentage": int(
+                                        lis[j]
+                                        .text.strip()
+                                        .replace("+", "")
+                                        .replace("%", "")
+                                    ),
+                                }
+                            )
+
+                        weapon_ability_icon = tds[1].find("div").find("a").get("href")
+                        stats = {
+                            "icons": icons,
+                            "description": tds[1].find("div").get_text(" ", strip=True),
+                        }
+                    else:
+                        lis = tds[1].find_all("li")
+                        icons = []
+                        for j in range(len([li for li in lis if li.find("a")])):
+                            icons.append(
+                                {
+                                    "icon": lis[j].find("a").get("href"),
+                                    "percentage": int(
+                                        lis[j]
+                                        .text.strip()
+                                        .replace("+", "")
+                                        .replace("%", "")
+                                    ),
+                                }
+                            )
+
+                        weapon_ability_icon = "no ability"
+                        stats = {
+                            "icons": icons,
+                            "descriptions": lis[-1].get_text(" ", strip=True),
+                        }
+
+                    image = tds[2].find("a").get("href")
+
+                    data[weapon_h3.text.strip().replace("[]", "")][
+                        categories[i]
+                    ].append(
+                        {
+                            "name": tds[0].get_text(" ", strip=True),
+                            "stats": stats,
+                            "icon": weapon_ability_icon,
+                            "preview": image,
+                            "category": categories[i],
+                        }
+                    )
+
+        # STANCES: section[2]
         # VICTORY POSES: section[3]
-        # WEAPONS: section[4]
+        # TAUNTS: section[4]
 
         return data
         return [th.get_text("", strip=True) for th in skin_trs[0].find_all("th")]
