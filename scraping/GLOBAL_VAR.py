@@ -92,6 +92,7 @@ async def DOWNLOAD(
     isHeroLevel: bool = False,
     isWeapon: bool = False,
     weaponName: str = "",
+    legendaryWeaponName: str = "no legendary weapon",
 ):
     if url is None:
         progress.update(
@@ -99,9 +100,14 @@ async def DOWNLOAD(
             description=f"{'\t' * indent}[green]{global_action.title()}'s {task_name.title()} done",
         )
     elif destination_file.is_file():
-        progress.console.log(
-            f"[bold green]✔ [bold cyan]{global_action}'s {idx + 1}-th {task_name} already exist!!!"
-        )
+        if isWeapon and destination_file.stem.startswith(legendaryWeaponName):
+            progress.console.log(
+                f"[bold green]~[/] [bold #0087ff]{legendaryWeaponName}[/] [#0087ff]Image previously downloaded"
+            )
+        else:
+            progress.console.log(
+                f"[bold green]✔ [bold cyan]{global_action}'s {idx + 1}-th {task_name} already exist!!!"
+            )
     else:
         progress.update(
             task_id=task_id,
@@ -287,7 +293,7 @@ with PROGRESS as progress:
             browser.close()
 
         progress.console.log(
-            f"[bold green]✔[bold green] SF4 character htm file saved to[/] [bold #0087ff]{SFA_CHARACTERS_HTML_FILE}"
+            f"[bold green]✔[bold green] SF4 character htm file saved to[/] [bold cyan]{SFA_CHARACTERS_HTML_FILE}"
         )
 
         html = SFA_CHARACTERS_HTML_FILE.read_text(encoding="utf-8")
@@ -295,7 +301,7 @@ with PROGRESS as progress:
         SFA_PAGE_H2S = SFA_SOUP.find_all("h2")
     else:
         progress.console.log(
-            f"[bold green]✔[bold green] SF4 character html file already exist at[/] [bold #0087ff]{SFA_CHARACTERS_HTML_FILE}"
+            f"[bold green]✔[bold green] SF4 character html file already exist at[/] [bold cyan]{SFA_CHARACTERS_HTML_FILE}"
         )
 
         html = SFA_CHARACTERS_HTML_FILE.read_text(encoding="utf-8")

@@ -62,7 +62,11 @@ class Customization(Section):
 
     async def LWP_progress(
         self,
-        legendaryWeapon: dict,
+        legendaryForm: dict,
+        formName: str,
+        legendaryWeaponImage_url: str,
+        legendaryWeaponImage_result: dict,
+        legendaryWeaponName: str,
         request: APIRequestContext,
         progress: Progress,
         legendaryWeaponImage_task: TaskID,
@@ -73,124 +77,116 @@ class Customization(Section):
         folder = GLOBAL_VAR.ASSET_FOLDER / f"data/{self.name}/weapons"
         folder.mkdir(parents=True, exist_ok=True)
 
-        legendaryWeapon_name = legendaryWeapon["name"].replace(".", "").replace("?", "")
-        legendaryWeapon_image = legendaryWeapon["image"]
-        legendaryWeaponForms: dict = legendaryWeapon["forms"]
-        legendaryWeapon["image local"] = [None]
+        form_images = [legendaryForm["preview"]]
+        form_statsIcons = [stat["icon"] for stat in legendaryForm["stats"]["icons"]]
+        form_icons = [legendaryForm["icon"]]
 
-        legendaryWeaponImage_destFile = (
-            folder
-            / "Legendary"
-            / legendaryWeapon_name
-            / f"{legendaryWeapon_name}__{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(legendaryWeapon_image))}"
-        )
-        await GLOBAL_VAR.DOWNLOAD(
-            name=self.name_from_url,
-            request=request,
-            sem=self.sem,
-            progress=progress,
-            global_action=f"Legendary Weapon: {legendaryWeapon_name}",
-            task_name="Legendary Weapon image",
-            task_id=legendaryWeaponImage_task,
-            destination_file=legendaryWeaponImage_destFile,
-            url=legendaryWeapon_image,
-            result=legendaryWeapon["image local"],
-            indent=2,
-            isWeapon=True,
-            section="weapons",
-            weaponName=legendaryWeapon_name,
-        )
-        progress.remove_task(legendaryWeaponImage_task)
+        legendaryForm["preview local"] = [None] * len(form_images)
+        legendaryForm["icon local"] = [None] * len(form_icons)
+        legendaryForm["stats"]["icons local"] = [None] * len(form_statsIcons)
 
-        for formName, form in legendaryWeaponForms.items():
-            form_images = [form["preview"]]
-            form_statsIcons = [stat["icon"] for stat in form["stats"]["icons"]]
-            form_icons = [form["icon"]]
+        for i, (formImage_url, formStatIcon_url, formIcon_url) in enumerate(
+            zip_longest(form_images, form_statsIcons, form_icons)
+        ):
+            legendaryWeaponImage_destFile = (
+                folder
+                / "Legendary"
+                / legendaryWeaponName
+                / f"{legendaryWeaponName}__{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(legendaryWeaponImage_url))}"
+            )
+            formImage_destFile = (
+                folder
+                / "Legendary"
+                / legendaryWeaponName
+                / f"{formName}"
+                / f"{formName}__{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(formImage_url))}"
+            )
+            formStatIcon_destFile = (
+                folder
+                / "Legendary"
+                / legendaryWeaponName
+                / f"{formName}"
+                / f"{formName}__{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(formStatIcon_url))}"
+            )
+            formIcon_destFile = (
+                folder
+                / "Legendary"
+                / legendaryWeaponName
+                / f"{formName}"
+                / f"{formName}__{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(formIcon_url))}"
+            )
 
-            form["preview local"] = [None] * len(form_images)
-            form["icon local"] = [None] * len(form_icons)
-            form["stats"]["icons local"] = [None] * len(form_statsIcons)
-
-            for i, (
-                formImage_url,
-                formStatIcon_url,
-                formIcon_url,
-            ) in enumerate(zip_longest(form_images, form_statsIcons, form_icons)):
-                formImage_destFile = (
-                    folder
-                    / "Legendary"
-                    / legendaryWeapon_name
-                    / formName
-                    / f"{formName}__{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(formImage_url))}"
-                )
-                formStatIcon_destFile = (
-                    folder
-                    / "Legendary"
-                    / legendaryWeapon_name
-                    / formName
-                    / f"{formName}__{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(formStatIcon_url))}"
-                )
-                formIcon_destFile = (
-                    folder
-                    / "Legendary"
-                    / legendaryWeapon_name
-                    / formName
-                    / f"{formName}__{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(formIcon_url))}"
-                )
-
-                await asyncio.gather(
-                    GLOBAL_VAR.DOWNLOAD(
-                        name=self.name_from_url,
-                        request=request,
-                        sem=self.sem,
-                        progress=progress,
-                        global_action=f"Legendary Weapon: {legendaryWeapon_name}",
-                        task_name=f"Legendary Weapon form '{formName}' image",
-                        task_id=formImage_task,
-                        destination_file=formImage_destFile,
-                        url=formImage_url,
-                        result=form["preview local"],
-                        idx=i,
-                        indent=2,
-                        isWeapon=True,
-                        section="weapons",
-                        weaponName=formName,
-                    ),
-                    GLOBAL_VAR.DOWNLOAD(
-                        name=self.name_from_url,
-                        request=request,
-                        sem=self.sem,
-                        progress=progress,
-                        global_action=f"Legendary Weapon: {legendaryWeapon_name}",
-                        task_name=f"Legendary Weapon form '{formName}' image",
-                        task_id=formStatIcon_task,
-                        destination_file=formStatIcon_destFile,
-                        url=formStatIcon_url,
-                        result=form["stats"]["icons local"],
-                        indent=2,
-                        idx=i,
-                        isWeapon=True,
-                        section="weapons",
-                        weaponName=formName,
-                    ),
-                    GLOBAL_VAR.DOWNLOAD(
-                        name=self.name_from_url,
-                        request=request,
-                        sem=self.sem,
-                        progress=progress,
-                        global_action=f"Legendary Weapon: {legendaryWeapon_name}",
-                        task_name=f"Legendary Weapon form '{formName}' image",
-                        task_id=formIcon_task,
-                        destination_file=formIcon_destFile,
-                        url=formIcon_url,
-                        result=form["icon local"],
-                        idx=i,
-                        indent=2,
-                        isWeapon=True,
-                        section="weapons",
-                        weaponName=formName,
-                    ),
-                )
+            await asyncio.gather(
+                GLOBAL_VAR.DOWNLOAD(
+                    name=self.name_from_url,
+                    request=request,
+                    sem=self.sem,
+                    progress=progress,
+                    global_action=f"Legendary Weapon {legendaryWeaponName}",
+                    task_name="Legendary Weapon Image",
+                    task_id=legendaryWeaponImage_task,
+                    destination_file=legendaryWeaponImage_destFile,
+                    url=legendaryWeaponImage_url,
+                    result=legendaryWeaponImage_result,
+                    section="weapons",
+                    idx=i,
+                    indent=2,
+                    isWeapon=True,
+                    weaponName=legendaryWeaponName,
+                    legendaryWeaponName=legendaryWeaponName,
+                ),
+                GLOBAL_VAR.DOWNLOAD(
+                    name=self.name_from_url,
+                    request=request,
+                    sem=self.sem,
+                    progress=progress,
+                    global_action=f"Legendary Weapon {legendaryWeaponName}",
+                    task_name=f"Legendary Weapon form '{formName}' image",
+                    task_id=formImage_task,
+                    destination_file=formImage_destFile,
+                    url=formImage_url,
+                    result=legendaryForm["preview local"],
+                    section="weapons",
+                    idx=i,
+                    indent=2,
+                    isWeapon=True,
+                    weaponName=formName,
+                ),
+                GLOBAL_VAR.DOWNLOAD(
+                    name=self.name_from_url,
+                    request=request,
+                    sem=self.sem,
+                    progress=progress,
+                    global_action=f"Legendary Weapon {legendaryWeaponName}",
+                    task_name=f"Legendary Weapon form '{formName}' Stat Icon",
+                    task_id=formStatIcon_task,
+                    destination_file=formStatIcon_destFile,
+                    url=formStatIcon_url,
+                    result=legendaryForm["stats"]["icons local"],
+                    section="weapons",
+                    idx=i,
+                    indent=2,
+                    isWeapon=True,
+                    weaponName=formName,
+                ),
+                GLOBAL_VAR.DOWNLOAD(
+                    name=self.name_from_url,
+                    request=request,
+                    sem=self.sem,
+                    progress=progress,
+                    global_action=f"Legendary Weapon {legendaryWeaponName}",
+                    task_name=f"Legendary Weapon form '{formName}' icon",
+                    task_id=formIcon_task,
+                    destination_file=formIcon_destFile,
+                    url=formIcon_url,
+                    result=legendaryForm["icon local"],
+                    section="weapons",
+                    idx=i,
+                    indent=2,
+                    isWeapon=True,
+                    weaponName=formName,
+                ),
+            )
 
     async def WP_process(
         self,
@@ -373,20 +369,23 @@ class Customization(Section):
                         "[bold cyan]Legendary Weapon image"
                     )
                     for legendary_weapon in self.Weapons[category]:
-                        progress.update(
-                            weapons_task,
-                            description=f"\t[bold cyan]Legendary Weapon: {legendary_weapon['name']}",
-                        )
-
-                        await self.LWP_progress(
-                            legendaryWeapon=legendary_weapon,
-                            request=request,
-                            progress=progress,
-                            legendaryWeaponImage_task=legendaryWeaponImage_task,
-                            formImage_task=weaponImage_task,
-                            formStatIcon_task=weaponStatIcon_task,
-                            formIcon_task=weaponIcon_task,
-                        )
+                        legendary_weapon["image local"] = [None]
+                        for formName, form in legendary_weapon["forms"].items():
+                            await self.LWP_progress(
+                                legendaryForm=form,
+                                formName=formName,
+                                legendaryWeaponImage_url=legendary_weapon["image"],
+                                legendaryWeaponImage_result=legendary_weapon[
+                                    "image local"
+                                ],
+                                legendaryWeaponName=legendary_weapon["name"],
+                                request=request,
+                                progress=progress,
+                                legendaryWeaponImage_task=legendaryWeaponImage_task,
+                                formImage_task=weaponImage_task,
+                                formStatIcon_task=weaponStatIcon_task,
+                                formIcon_task=weaponIcon_task,
+                            )
             await browser.close()
 
         progress.remove_task(weaponImage_task)

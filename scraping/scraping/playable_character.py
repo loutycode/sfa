@@ -1004,6 +1004,7 @@ class PlayableCharacter:
                     )
 
         # STANCES: section[2]
+        # stance_h3 = sections[2]
         # VICTORY POSES: section[3]
         # TAUNTS: section[4]
 

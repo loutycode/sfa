@@ -1,5 +1,4 @@
 import asyncio
-from pprint import pprint
 
 import characters
 import GLOBAL_VAR
@@ -14,13 +13,14 @@ isSkin = False
 isWeapon = True
 with GLOBAL_VAR.PROGRESS as progress:
     HERO: characters.Character
-    # for faction, HEROES in {
-    #     "dynasty": [characters.JUNE],
-    #     "legions": [characters.MARCUS],
-    #     # "dynasty": [characters.JUNE],
-    #     # "legion": [characters.MARCUS],
-    # }.items():
-    for faction, HEROES in characters.CHARACTERS.items():
+    for faction, HEROES in {
+        # "dynasty": [characters.JUNE],
+        # "legions": [characters.MARCUS],
+        "dynasty": [characters.BUTCHER],
+        "heralds": [characters.LING],
+        # "legion": [characters.MARCUS],
+    }.items():
+        # for faction, HEROES in characters.CHARACTERS.items():
         print(f"{'=== === ' * 5}{faction} {'=== === ' * 5}")
         for HERO in HEROES:
             print(f"{'*** ' * 5}{HERO.name.title()} {'*** ' * 5}")
