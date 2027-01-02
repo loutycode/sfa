@@ -42,6 +42,10 @@ class PlayableCharacter:
         self.emotes_h2 = next(
             filter(lambda h2: h2.get_text("", strip=True) == "Emotes[]", self.H2S), None
         )
+        self.voiceLines_h2 = next(
+            filter(lambda h2: h2.get_text("", strip=True) == "Voice Lines[]", self.H2S),
+            None,
+        )
 
     def unique_abilities(self):
         if self.uniqueAbilities_h2.find_next_sibling().name == "div":
@@ -1176,5 +1180,283 @@ class PlayableCharacter:
                         "preview": td.find("div").find("span").find("a").get("href"),
                     }
                 )
+
+        return data
+
+    def voice_lines(self):
+        divs = self.voiceLines_h2.find_next_sibling("div").find_all(
+            "div", recursive=False
+        )
+        situations = [li.get_text(" ", strip=True) for li in divs[0].find_all("li")]
+        data: dict[list] = {}
+
+        for i, div in enumerate(divs[1:]):
+            data[situations[i]] = {}
+
+            if div.find("div", recursive=False):
+                div__inner_div = div.find("div", recursive=False)
+
+                div__inner_div__inner_divs = div__inner_div.find_all(
+                    "div", recursive=False
+                )
+                situation_situations = [
+                    li.get_text("", strip=True)
+                    for li in div__inner_div__inner_divs[0].find_all("li")
+                ]
+                for j, div__inner_div__inner_div in enumerate(
+                    div__inner_div__inner_divs[1:]
+                ):
+                    if div__inner_div__inner_div.find("div", recursive=False):
+                        data[situations[i]][situation_situations[j]] = {}
+                        div__inner_div__inner_div__inner_div = (
+                            div__inner_div__inner_div.find("div", recursive=False)
+                        )
+
+                        div__inner_div__inner_div__inner_div_inner_divs = (
+                            div__inner_div__inner_div__inner_div.find_all(
+                                "div", recursive=False
+                            )
+                        )
+                        situation_situation_situations = [
+                            li.get_text("", strip=True)
+                            for li in div__inner_div__inner_div__inner_div_inner_divs[
+                                0
+                            ].find_all("li")
+                        ]
+                        for (
+                            k,
+                            div__inner_div__inner_div__inner_div_inner_div,
+                        ) in enumerate(
+                            div__inner_div__inner_div__inner_div_inner_divs[1:]
+                        ):
+                            data[situations[i]][situation_situations[j]][
+                                situation_situation_situations[k]
+                            ] = []
+                            ul = div__inner_div__inner_div__inner_div_inner_div.find(
+                                "ul"
+                            )
+                            for audio_i, audio_li in enumerate(ul.find_all("li")):
+                                spans = []
+                                for span in audio_li.find_all("span", recursive=False):
+                                    if span.get_text(strip=True) == "▶":
+                                        spans.append(span)
+                                if len(spans) > 1:
+                                    voiceLine = {
+                                        "number of tone": len(spans),
+                                        "name": f"voice line {audio_i + 1}",
+                                        "text": re.search(
+                                            r"(.+) \(Tone 1\).+",
+                                            " ".join(
+                                                audio_li.get_text(
+                                                    "/", strip=True
+                                                ).split("/")[1:]
+                                            ),
+                                        )
+                                        .group(1)
+                                        .strip(),
+                                        "audio": {
+                                            f"tone {tone_no + 1}": span.find("a").get(
+                                                "href"
+                                            )
+                                            for (tone_no, span) in enumerate(spans)
+                                        },
+                                    }
+                                    voiceLine["isVariance"] = bool(audio_li.find("ul"))
+                                elif len(spans) == 1:
+                                    voiceLine = {
+                                        "number of tone": 1,
+                                        "name": f"voice line {audio_i + 1}",
+                                        "text": " ".join(
+                                            audio_li.get_text("/", strip=True).split(
+                                                "/"
+                                            )[1:]
+                                        )
+                                        .strip()
+                                        .split("▶")[0],
+                                        "audio": audio_li.find("span")
+                                        .find("a")
+                                        .get("href"),
+                                    }
+
+                                    if audio_li.find("ul"):
+                                        voiceLine["isVariance"] = True
+                                        voiceLine["variances"] = {}
+                                        for variance_i, variance_li in enumerate(
+                                            audio_li.find("ul").find_all("li")
+                                        ):
+                                            voiceLine["variances"][
+                                                f"variance {variance_i + 1}"
+                                            ] = {
+                                                "name": f"voice line variance {variance_i + 1}",
+                                                "text": " ".join(
+                                                    variance_li.get_text(
+                                                        "/", strip=True
+                                                    ).split("/")[1:]
+                                                ),
+                                                "audio": variance_li.find("span")
+                                                .find("a")
+                                                .get("href"),
+                                            }
+                                    else:
+                                        voiceLine["isVariance"] = False
+
+                                if div__inner_div__inner_div__inner_div_inner_div.find(
+                                    "p", recursive=False
+                                ):
+                                    voiceLine["note"] = (
+                                        div__inner_div__inner_div__inner_div_inner_div.find(
+                                            "p"
+                                        )
+                                        .get_text("", strip=True)
+                                        .replace("[Note", "")
+                                        .replace("]", "")
+                                        .strip()
+                                    )
+                                data[situations[i]][situation_situations[j]][
+                                    situation_situation_situations[k]
+                                ].append(voiceLine)
+                    elif div__inner_div__inner_div.find("ul", recursive=False):
+                        data[situations[i]][situation_situations[j]] = []
+                        ul = div__inner_div__inner_div.find("ul", recursive=False)
+                        for audio_i, audio_li in enumerate(ul.find_all("li")):
+                            spans = []
+                            for span in audio_li.find_all("span", recursive=False):
+                                if span.get_text(strip=True) == "▶":
+                                    spans.append(span)
+                            if len(spans) > 1:
+                                voiceLine = {
+                                    "number of tone": len(spans),
+                                    "name": f"voice line {audio_i + 1}",
+                                    "text": re.search(
+                                        r"(.+) \(Tone 1\).+",
+                                        " ".join(
+                                            audio_li.get_text("/", strip=True).split(
+                                                "/"
+                                            )[1:]
+                                        ),
+                                    )
+                                    .group(1)
+                                    .strip(),
+                                    "audio": {
+                                        f"tone {tone_no + 1}": span.find("a").get(
+                                            "href"
+                                        )
+                                        for (tone_no, span) in enumerate(spans)
+                                    },
+                                }
+                                voiceLine["isVariance"] = bool(audio_li.find("ul"))
+                            elif len(spans) == 1:
+                                voiceLine = {
+                                    "number of tone": 1,
+                                    "name": f"voice line {audio_i + 1}",
+                                    "text": " ".join(
+                                        audio_li.get_text("/", strip=True).split("/")[
+                                            1:
+                                        ]
+                                    ),
+                                    "audio": audio_li.find("span")
+                                    .find("a")
+                                    .get("href"),
+                                }
+
+                                if audio_li.find("ul"):
+                                    voiceLine["isVariance"] = True
+                                    voiceLine["variances"] = {}
+                                    for variance_i, variance_li in enumerate(
+                                        audio_li.find("ul").find_all("li")
+                                    ):
+                                        voiceLine["variances"][
+                                            f"variance {variance_i + 1}"
+                                        ] = {
+                                            "name": f"voice line variance {variance_i + 1}",
+                                            "text": " ".join(
+                                                variance_li.get_text(
+                                                    "/", strip=True
+                                                ).split("/")[1:]
+                                            ),
+                                            "audio": variance_li.find("span")
+                                            .find("a")
+                                            .get("href"),
+                                        }
+                                else:
+                                    voiceLine["isVariance"] = False
+
+                            if div__inner_div__inner_div.find("p", recursive=False):
+                                voiceLine["note"] = (
+                                    div__inner_div__inner_div.find("p")
+                                    .get_text("", strip=True)
+                                    .replace("[Note", "")
+                                    .replace("]", "")
+                                    .strip()
+                                )
+                            data[situations[i]][situation_situations[j]].append(
+                                voiceLine
+                            )
+            elif div.find("ul", recursive=False):
+                data[situations[i]] = []
+                ul = div.find("ul", recursive=False)
+
+                for audio_i, audio_li in enumerate(ul.find_all("li")):
+                    spans = []
+                    for span in audio_li.find_all("span", recursive=False):
+                        if span.get_text(strip=True) == "▶":
+                            spans.append(span)
+
+                    if len(spans) > 1:
+                        voiceLine = {
+                            "number of tone": len(spans),
+                            "name": f"voice line {audio_i + 1}",
+                            "text": re.search(
+                                r"(.+) ?\(Tone 1\).+",
+                                " ".join(
+                                    audio_li.get_text("/", strip=True).split("/")[1:]
+                                ),
+                            )
+                            .group(1)
+                            .strip(),
+                            "audio": {
+                                f"tone {tone_no + 1}": span.find("a").get("href")
+                                for (tone_no, span) in enumerate(spans)
+                            },
+                        }
+                        voiceLine["isVariance"] = bool(audio_li.find("ul"))
+                    elif len(spans) == 1:
+                        voiceLine = {
+                            "number of tone": 1,
+                            "name": f"voice line {audio_i + 1}",
+                            "text": " ".join(
+                                audio_li.get_text("/", strip=True).split("/")[1:]
+                            ),
+                            "audio": audio_li.find("span").find("a").get("href"),
+                        }
+
+                        if audio_li.find("ul"):
+                            voiceLine["isVariance"] = True
+                            voiceLine["variances"] = {}
+
+                            for variance_i, variance_li in enumerate(
+                                audio_li.find("ul").find_all("li")
+                            ):
+                                voiceLine["variances"][f"variance {variance_i + 1}"] = {
+                                    "name": f"voice line variance {variance_i + 1}",
+                                    "text": variance_li.get_text("/", strip=True)
+                                    .split("/")[1]
+                                    .strip(),
+                                    "audio": variance_li.find("span")
+                                    .find("a")
+                                    .get("href"),
+                                }
+                        else:
+                            voiceLine["isVariance"] = False
+
+                    if div.find("p", recursive=False):
+                        voiceLine["note"] = (
+                            div.find("p")
+                            .get_text("", strip=True)
+                            .replace("[Note", "")
+                            .replace("]", "")
+                            .strip()
+                        )
+                    data[situations[i]].append(voiceLine)
 
         return data

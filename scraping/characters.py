@@ -11,6 +11,7 @@ from save_data.hero_levels import HeroLevel
 from save_data.move_lists import MoveList
 from save_data.talents import Talent
 from save_data.unique_abilities import UniqueAbilities
+from save_data.voice_lines import VoiceLine
 from scraping.playable_character import PlayableCharacter
 
 
@@ -22,6 +23,7 @@ class Character(
     Talent,
     Customization,
     Emote,
+    VoiceLine,
 ):
     def __init__(
         self,
@@ -65,6 +67,10 @@ class Character(
                 GLOBAL_VAR.ASSET_FOLDER
                 / f"links/{self.name.lower()}/customizations/{self.name.lower()}__customizations.json"
             )
+            VL_filePath = (
+                GLOBAL_VAR.ASSET_FOLDER
+                / f"links/{self.name.lower()}/voiceLines/{self.name.lower()}__voiceLines.json"
+            )
 
             if not UA_filePath.is_file():
                 self.save_details_json_file(
@@ -101,6 +107,13 @@ class Character(
                     destination="customizations",
                     section="Customizations",
                 )
+            if not VL_filePath.is_file():
+                self.save_details_json_file(
+                    name=self.name,
+                    progress=progress,
+                    destination="voiceLines",
+                    section="Voice Lines",
+                )
 
             UAbilities = json.loads(UA_filePath.read_text(encoding="utf-8"))
             MoveLists = json.loads(ML_filePath.read_text(encoding="utf-8"))
@@ -132,6 +145,7 @@ class Character(
                 Emotes = json.loads(EM_filePath.read_text(encoding="utf-8"))
             else:
                 Emotes = []
+            VoiceLines = json.loads(VL_filePath.read_text(encoding="utf-8"))
 
             super().__init__(
                 character_h2s=self.details(progress=progress, init=True),
@@ -148,6 +162,7 @@ class Character(
                 VictoryPoses=VictoryPoses,
                 Taunts=Taunts,
                 Emotes=Emotes,
+                VoiceLines=VoiceLines,
                 category=self.category,
             )
 
@@ -182,6 +197,8 @@ class Character(
             data = PlayableCharacter(H2S).customizations()
         elif section == "Emotes":
             data = PlayableCharacter(H2S).emotes()
+        elif section == "Voice Lines":
+            data = PlayableCharacter(H2S).voice_lines()
 
         task = progress.add_task(f"[bold cyan]Saving {name}'s {destination} details...")
         file_path.write_text(

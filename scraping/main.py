@@ -1,6 +1,6 @@
 import asyncio
-from pprint import pprint
 
+# from pprint import pprint
 import characters
 import GLOBAL_VAR
 
@@ -15,13 +15,16 @@ isWeapon = False
 isStance = False
 isVictoryPose = False
 isTaunt = False
-isEmote = True
+isEmote = False
+isVoiceLine = True
 with GLOBAL_VAR.PROGRESS as progress:
     HERO: characters.Character
     for faction, HEROES in {
-        "dynasty": [characters.JUNE, characters.WIDOW],
-        "heralds": [characters.ITU, characters.SHOGUN],
-        "legions": [characters.KOTL, characters.NONNA],
+        # "dynasty": [characters.JUNE, characters.WIDOW],
+        # "heralds": [characters.ITU, characters.SHOGUN],
+        # "legions": [characters.KOTL, characters.NONNA],
+        # "legions": [characters.NONNA],
+        "heralds": [characters.SHOGUN]
     }.items():
         # for faction, HEROES in characters.CHARACTERS.items():
         print(f"{'=== === ' * 5}{faction} {'=== === ' * 5}")
@@ -86,3 +89,6 @@ with GLOBAL_VAR.PROGRESS as progress:
                     progress.console.log(
                         f"[bold yellow]~ {HERO.name.upper()}[/] [yellow]does not have emotes."
                     )
+            if isVoiceLine:
+                print("===> Voice Lines")
+                # pprint(HERO.voice_lines())
