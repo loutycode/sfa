@@ -226,3 +226,6 @@ __marimo__/
 
 # Asset folder files
 app/assets
+
+# HTML files
+scraping/html_files

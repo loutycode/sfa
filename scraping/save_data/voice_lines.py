@@ -1,10 +1,6 @@
 import asyncio
-import json
-from itertools import zip_longest
 
 import GLOBAL_VAR
-from playwright.async_api import APIRequestContext, async_playwright
-from rich.progress import Progress, TaskID
 from save_data.sections import Section
 
 
