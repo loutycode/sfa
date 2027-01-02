@@ -9,10 +9,21 @@ from save_data.sections import Section
 
 
 class Customization(Section):
-    def __init__(self, Skins: dict[str, list], Weapons: dict[str, list], **kwargs):
+    def __init__(
+        self,
+        Skins: dict[str, list],
+        Weapons: dict[str, list],
+        Stances: dict[str, list],
+        VictoryPoses: dict[str, list],
+        Taunts: dict[str, list],
+        **kwargs,
+    ):
         super().__init__(**kwargs)
         self.Skins = Skins
         self.Weapons = Weapons
+        self.Stances = Stances
+        self.VictoryPoses = VictoryPoses
+        self.Taunts = Taunts
         self.sem: asyncio.Semaphore = asyncio.Semaphore(
             GLOBAL_VAR.MAX_CONCURENT_DOWNLOADS
         )
@@ -288,6 +299,213 @@ class Customization(Section):
                 ),
             )
 
+    async def ST_process(
+        self,
+        stance: dict,
+        request: APIRequestContext,
+        progress: Progress,
+        stanceImage_task: TaskID,
+        stancePreview_task: TaskID,
+        category: str = "",
+    ):
+        folder = GLOBAL_VAR.ASSET_FOLDER / f"data/{self.name}/stances"
+        folder.mkdir(parents=True, exist_ok=True)
+
+        stanceName = stance["name"].replace(".", "").replace("?", "")
+        stance_images = [stance["image"]]
+        stance_previews = stance["previews"]
+
+        stance["image local"] = [None]
+        stance["previews local"] = [None] * len(stance_previews)
+
+        for i, (stanceImage_url, stancePreview) in enumerate(
+            zip_longest(stance_images, stance_previews)
+        ):
+            stanceImage_destFile = (
+                folder
+                / category
+                / stanceName
+                / f"{stanceName}__{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(stanceImage_url))}"
+            )
+            stancePreview_destFile = (
+                folder
+                / category
+                / stanceName
+                / f"{next(iter(stancePreview.keys())).replace('"', '')}"
+                / f"{next(iter(stancePreview.keys())).replace('"', '')}__{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(next(iter(stancePreview.values()))))}"
+            )
+
+            await asyncio.gather(
+                GLOBAL_VAR.DOWNLOAD(
+                    name=self.name_from_url,
+                    request=request,
+                    sem=self.sem,
+                    progress=progress,
+                    global_action=f"Stance: {stanceName}",
+                    task_name="Stance Image",
+                    task_id=stanceImage_task,
+                    destination_file=stanceImage_destFile,
+                    url=stanceImage_url,
+                    result=stance["image local"],
+                    section="stances",
+                    idx=i,
+                    indent=2,
+                ),
+                GLOBAL_VAR.DOWNLOAD(
+                    name=self.name_from_url,
+                    request=request,
+                    sem=self.sem,
+                    progress=progress,
+                    global_action=f"Stance: {stanceName}",
+                    task_name=f"Stance Preview: {next(iter(stancePreview.keys()))}",
+                    task_id=stancePreview_task,
+                    destination_file=stancePreview_destFile,
+                    url=next(iter(stancePreview.values())),
+                    result=stance["previews local"],
+                    section="stances",
+                    idx=i,
+                    indent=2,
+                ),
+            )
+
+    async def VP_process(
+        self,
+        victoryPose: dict,
+        request: APIRequestContext,
+        progress: Progress,
+        victoryPoseImage_task: TaskID,
+        victoryPosePreview_task: TaskID,
+        category: str = "",
+    ):
+        folder = GLOBAL_VAR.ASSET_FOLDER / f"data/{self.name}/victoryPoses"
+        folder.mkdir(parents=True, exist_ok=True)
+
+        victoryPoseName = victoryPose["name"].replace(".", "").replace("?", "")
+        victoryPose_images = [victoryPose["image"]]
+        victoryPose_previews = victoryPose["previews"]
+
+        victoryPose["image local"] = [None]
+        victoryPose["previews local"] = [None] * len(victoryPose_previews)
+
+        for i, (victoryPoseImage_url, victoryPosePreview) in enumerate(
+            zip_longest(victoryPose_images, victoryPose_previews)
+        ):
+            victoryPoseImage_destFile = (
+                folder
+                / category
+                / victoryPoseName
+                / f"{victoryPoseName}__{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(victoryPoseImage_url))}"
+            )
+            victoryPosePreview_destFile = (
+                folder
+                / category
+                / victoryPoseName
+                / f"{next(iter(victoryPosePreview.keys())).replace('"', '')}"
+                / f"{next(iter(victoryPosePreview.keys())).replace('"', '')}__{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(next(iter(victoryPosePreview.values()))))}"
+            )
+
+            await asyncio.gather(
+                GLOBAL_VAR.DOWNLOAD(
+                    name=self.name_from_url,
+                    request=request,
+                    sem=self.sem,
+                    progress=progress,
+                    global_action=f"Victory Pose: {victoryPoseName}",
+                    task_name="Stance Image",
+                    task_id=victoryPoseImage_task,
+                    destination_file=victoryPoseImage_destFile,
+                    url=victoryPoseImage_url,
+                    result=victoryPose["image local"],
+                    section="stances",
+                    idx=i,
+                    indent=2,
+                ),
+                GLOBAL_VAR.DOWNLOAD(
+                    name=self.name_from_url,
+                    request=request,
+                    sem=self.sem,
+                    progress=progress,
+                    global_action=f"Victory Pose: {victoryPoseName}",
+                    task_name=f"victoryPose Preview: {next(iter(victoryPosePreview.keys()))}",
+                    task_id=victoryPosePreview_task,
+                    destination_file=victoryPosePreview_destFile,
+                    url=next(iter(victoryPosePreview.values())),
+                    result=victoryPose["previews local"],
+                    section="victoryPoses",
+                    idx=i,
+                    indent=2,
+                ),
+            )
+
+    async def TT_process(
+        self,
+        taunt: dict,
+        request: APIRequestContext,
+        progress: Progress,
+        tauntImage_task: TaskID,
+        tauntPreview_task: TaskID,
+        category: str = "",
+    ):
+        folder = GLOBAL_VAR.ASSET_FOLDER / f"data/{self.name}/taunts"
+        folder.mkdir(parents=True, exist_ok=True)
+
+        tauntName = taunt["name"].replace(".", "").replace("?", "")
+        taunt_images = [taunt["image"]]
+        taunt_previews = taunt["previews"]
+
+        taunt["image local"] = [None]
+        taunt["previews local"] = [None] * len(taunt_previews)
+
+        for i, (tauntImage_url, tauntPreview) in enumerate(
+            zip_longest(taunt_images, taunt_previews)
+        ):
+            tauntImage_destFile = (
+                folder
+                / category
+                / tauntName
+                / f"{tauntName}__{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(tauntImage_url))}"
+            )
+            tauntPreview_destFile = (
+                folder
+                / category
+                / tauntName
+                / f"{next(iter(tauntPreview.keys())).replace('"', '')}"
+                / f"{next(iter(tauntPreview.keys())).replace('"', '')}__{GLOBAL_VAR.FILENAME_FROM_URL(GLOBAL_VAR.GET_TRUE_URL(next(iter(tauntPreview.values()))))}"
+            )
+
+            await asyncio.gather(
+                GLOBAL_VAR.DOWNLOAD(
+                    name=self.name_from_url,
+                    request=request,
+                    sem=self.sem,
+                    progress=progress,
+                    global_action=f"Taunt: {tauntName}",
+                    task_name="Taunt Image",
+                    task_id=tauntImage_task,
+                    destination_file=tauntImage_destFile,
+                    url=tauntImage_url,
+                    result=taunt["image local"],
+                    section="taunts",
+                    idx=i,
+                    indent=2,
+                ),
+                GLOBAL_VAR.DOWNLOAD(
+                    name=self.name_from_url,
+                    request=request,
+                    sem=self.sem,
+                    progress=progress,
+                    global_action=f"Taunt: {tauntName}",
+                    task_name=f"Taunt Preview: {next(iter(tauntPreview.keys()))}",
+                    task_id=tauntPreview_task,
+                    destination_file=tauntPreview_destFile,
+                    url=next(iter(tauntPreview.values())),
+                    result=taunt["previews local"],
+                    section="taunts",
+                    idx=i,
+                    indent=2,
+                ),
+            )
+
     async def SK_main(self, progress: Progress):
         category_task = progress.add_task("[bold cyan]Categories")
         skins_task = progress.add_task("[bold cyan]Skins")
@@ -403,4 +621,145 @@ class Customization(Section):
         progress.remove_task(task)
 
         progress.remove_task(weapons_task)
+        progress.remove_task(category_task)
+
+    async def ST_main(self, progress: Progress):
+        category_task = progress.add_task("[bold cyan]Categories")
+        stances_task = progress.add_task("[bold cyan]Stances")
+        stanceImage_task = progress.add_task("[bold cyan]Stance Image")
+        stancePreview_task = progress.add_task("[bold cyan]Stance Preview")
+
+        async with async_playwright() as p:
+            browser = await p.firefox.launch(headless=True)
+            context = await browser.new_context()
+            request: APIRequestContext = context.request
+
+            for category in self.Stances:
+                progress.update(
+                    category_task, description=f"[bold cyan]Category: {category}"
+                )
+                for stance in self.Stances[category]:
+                    progress.update(
+                        stances_task,
+                        description=f"\t[bold cyan]Stance: {stance['name']}",
+                    )
+
+                    await self.ST_process(
+                        stance=stance,
+                        request=request,
+                        progress=progress,
+                        stanceImage_task=stanceImage_task,
+                        stancePreview_task=stancePreview_task,
+                        category=category,
+                    )
+            await browser.close()
+
+        progress.remove_task(stanceImage_task)
+        progress.remove_task(stancePreview_task)
+
+        task = progress.add_task("[bold cyan]Saving the total paths json file...")
+        file = (
+            GLOBAL_VAR.ASSET_FOLDER
+            / f"links/{self.name}/customizations/{self.name}_stances_with_local_paths.json"
+        )
+        file.write_text(
+            json.dumps(self.Stances, indent=4, ensure_ascii=False), encoding="utf-8"
+        )
+        progress.remove_task(task)
+
+        progress.remove_task(stances_task)
+        progress.remove_task(category_task)
+
+    async def VP_main(self, progress: Progress):
+        category_task = progress.add_task("[bold cyan]Categories")
+        victoryPoses_task = progress.add_task("[bold cyan]Victory Poses")
+        victoryPoseImage_task = progress.add_task("[bold cyan]Victory Pose Image")
+        victoryPosePreview_task = progress.add_task("[bold cyan]Victory Pose Preview")
+
+        async with async_playwright() as p:
+            browser = await p.firefox.launch(headless=True)
+            context = await browser.new_context()
+            request: APIRequestContext = context.request
+
+            for category in self.VictoryPoses:
+                progress.update(
+                    category_task, description=f"[bold cyan]Category: {category}"
+                )
+                for victoryPose in self.VictoryPoses[category]:
+                    progress.update(
+                        victoryPoses_task,
+                        description=f"\t[bold cyan]Victory Pose: {victoryPose['name']}",
+                    )
+
+                    await self.VP_process(
+                        victoryPose=victoryPose,
+                        request=request,
+                        progress=progress,
+                        victoryPoseImage_task=victoryPoseImage_task,
+                        victoryPosePreview_task=victoryPosePreview_task,
+                        category=category,
+                    )
+            await browser.close()
+
+        progress.remove_task(victoryPoseImage_task)
+        progress.remove_task(victoryPosePreview_task)
+
+        task = progress.add_task("[bold cyan]Saving the total paths json file...")
+        file = (
+            GLOBAL_VAR.ASSET_FOLDER
+            / f"links/{self.name}/customizations/{self.name}_victoryPoses_with_local_paths.json"
+        )
+        file.write_text(
+            json.dumps(self.Stances, indent=4, ensure_ascii=False), encoding="utf-8"
+        )
+        progress.remove_task(task)
+
+        progress.remove_task(victoryPoses_task)
+        progress.remove_task(category_task)
+
+    async def TT_main(self, progress: Progress):
+        category_task = progress.add_task("[bold cyan]Categories")
+        taunts_task = progress.add_task("[bold cyan]Taunts")
+        tauntImage_task = progress.add_task("[bold cyan]Taunt Image")
+        tauntPreview_task = progress.add_task("[bold cyan]Taunt Preview")
+
+        async with async_playwright() as p:
+            browser = await p.firefox.launch(headless=True)
+            context = await browser.new_context()
+            request: APIRequestContext = context.request
+
+            for category in self.Taunts:
+                progress.update(
+                    category_task, description=f"[bold cyan]Category: {category}"
+                )
+                for taunt in self.Taunts[category]:
+                    progress.update(
+                        taunts_task,
+                        description=f"\t[bold cyan]Victory Pose: {taunt['name']}",
+                    )
+
+                    await self.TT_process(
+                        taunt=taunt,
+                        request=request,
+                        progress=progress,
+                        tauntImage_task=tauntImage_task,
+                        tauntPreview_task=tauntPreview_task,
+                        category=category,
+                    )
+            await browser.close()
+
+        progress.remove_task(tauntImage_task)
+        progress.remove_task(tauntPreview_task)
+
+        task = progress.add_task("[bold cyan]Saving the total paths json file...")
+        file = (
+            GLOBAL_VAR.ASSET_FOLDER
+            / f"links/{self.name}/customizations/{self.name}_customizations_with_local_paths.json"
+        )
+        file.write_text(
+            json.dumps(self.Stances, indent=4, ensure_ascii=False), encoding="utf-8"
+        )
+        progress.remove_task(task)
+
+        progress.remove_task(taunts_task)
         progress.remove_task(category_task)

@@ -1,4 +1,5 @@
 import asyncio
+from pprint import pprint
 
 import characters
 import GLOBAL_VAR
@@ -10,15 +11,17 @@ isHeroLevels = False
 isTalents = False
 # isCustomization = True
 isSkin = False
-isWeapon = True
+isWeapon = False
+isStance = False
+isVictoryPose = False
+isTaunt = False
+isEmote = True
 with GLOBAL_VAR.PROGRESS as progress:
     HERO: characters.Character
     for faction, HEROES in {
-        # "dynasty": [characters.JUNE],
-        # "legions": [characters.MARCUS],
-        "dynasty": [characters.BUTCHER],
-        "heralds": [characters.LING],
-        # "legion": [characters.MARCUS],
+        "dynasty": [characters.JUNE, characters.WIDOW],
+        "heralds": [characters.ITU, characters.SHOGUN],
+        "legions": [characters.KOTL, characters.NONNA],
     }.items():
         # for faction, HEROES in characters.CHARACTERS.items():
         print(f"{'=== === ' * 5}{faction} {'=== === ' * 5}")
@@ -38,7 +41,12 @@ with GLOBAL_VAR.PROGRESS as progress:
                 # print(len(move_lists["attack"]["Original"]))
             if isShadow:
                 print("===> Shadow Abilities")
-                asyncio.run(HERO.SH_main(progress=progress))
+                if HERO.isShadow:
+                    asyncio.run(HERO.SH_main(progress=progress))
+                else:
+                    progress.console.log(
+                        f"[bold yellow]~ {HERO.name.upper()}[/] [yellow]does not have some special shadow move or alternatives."
+                    )
             if isHeroLevels:
                 print("===> Hero Levels")
                 asyncio.run(HERO.HL_main(progress=progress))
@@ -57,3 +65,24 @@ with GLOBAL_VAR.PROGRESS as progress:
                 print("===> Weapon")
                 asyncio.run(HERO.WP_main(progress=progress))
                 # pprint(HERO.customizations()["Weapons"])
+            if isStance:
+                print("===> Stances")
+                asyncio.run(HERO.ST_main(progress=progress))
+                # pprint(HERO.customizations()["Stances"])
+            if isVictoryPose:
+                print("===> Victory Pose")
+                asyncio.run(HERO.VP_main(progress=progress))
+                # pprint(HERO.customizations()["Victory Poses"])
+            if isTaunt:
+                print("===> Taunts")
+                asyncio.run(HERO.TT_main(progress=progress))
+                # pprint(HERO.customizations()["Taunts"])
+            if isEmote:
+                print("===> Emotes")
+                if HERO.isEmote:
+                    asyncio.run(HERO.EM_main(progress=progress))
+                    # pprint(HERO.emotes())
+                else:
+                    progress.console.log(
+                        f"[bold yellow]~ {HERO.name.upper()}[/] [yellow]does not have emotes."
+                    )

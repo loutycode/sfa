@@ -6,6 +6,7 @@ import GLOBAL_VAR
 from bs4 import BeautifulSoup
 from rich.progress import Progress
 from save_data.customizations import Customization
+from save_data.emotes import Emote
 from save_data.hero_levels import HeroLevel
 from save_data.move_lists import MoveList
 from save_data.talents import Talent
@@ -14,7 +15,13 @@ from scraping.playable_character import PlayableCharacter
 
 
 class Character(
-    PlayableCharacter, UniqueAbilities, MoveList, HeroLevel, Talent, Customization
+    PlayableCharacter,
+    UniqueAbilities,
+    MoveList,
+    HeroLevel,
+    Talent,
+    Customization,
+    Emote,
 ):
     def __init__(
         self,
@@ -24,6 +31,7 @@ class Character(
         url: str,
         image_url: str,
         isShadow: bool = True,
+        isEmote: bool = True,
     ):
         self.name = name
         self.faction = faction
@@ -32,6 +40,7 @@ class Character(
         self.image_url = image_url
         self.name_from_url = url.split("/")[-1]
         self.isShadow = isShadow
+        self.isEmote = isEmote
         self.__detailed_attributes()
 
     def __detailed_attributes(self):
@@ -105,6 +114,24 @@ class Character(
             customizations = json.loads(CT_filePath.read_text(encoding="utf-8"))
             Skins = customizations["Skins"]
             Weapons = customizations["Weapons"]
+            Stances = customizations["Stances"]
+            VictoryPoses = customizations["Victory Poses"]
+            Taunts = customizations["Taunts"]
+            if self.isEmote:
+                EM_filePath = (
+                    GLOBAL_VAR.ASSET_FOLDER
+                    / f"links/{self.name.lower()}/emotes/{self.name.lower()}__emotes.json"
+                )
+                if not EM_filePath.is_file():
+                    self.save_details_json_file(
+                        name=self.name,
+                        progress=progress,
+                        destination="emotes",
+                        section="Emotes",
+                    )
+                Emotes = json.loads(EM_filePath.read_text(encoding="utf-8"))
+            else:
+                Emotes = []
 
             super().__init__(
                 character_h2s=self.details(progress=progress, init=True),
@@ -117,6 +144,10 @@ class Character(
                 Talents=Talents,
                 Skins=Skins,
                 Weapons=Weapons,
+                Stances=Stances,
+                VictoryPoses=VictoryPoses,
+                Taunts=Taunts,
+                Emotes=Emotes,
                 category=self.category,
             )
 
@@ -132,13 +163,11 @@ class Character(
         progress: Progress,
         destination: str,
         section: str,
-        # h2_identifire: str,
-        # func: Callable[[BeautifulSoup], Any],
     ):
-        folder = GLOBAL_VAR.ASSET_FOLDER / f"links/{name}/{destination}"
+        folder = GLOBAL_VAR.ASSET_FOLDER / f"links/{name.lower()}/{destination}"
         folder.mkdir(parents=True, exist_ok=True)
 
-        file_path = folder / f"{name}__{destination}.json"
+        file_path = folder / f"{name.lower()}__{destination}.json"
         H2S = self.details(progress=progress)
 
         if section == "Unique Abilities":
@@ -151,6 +180,8 @@ class Character(
             data = PlayableCharacter(H2S).talents()
         elif section == "Customizations":
             data = PlayableCharacter(H2S).customizations()
+        elif section == "Emotes":
+            data = PlayableCharacter(H2S).emotes()
 
         task = progress.add_task(f"[bold cyan]Saving {name}'s {destination} details...")
         file_path.write_text(
@@ -237,6 +268,7 @@ XIANG_TZU = Character(
 WIDOW = Character(
     name="Widow",
     faction="Dynasty",
+    isEmote=False,
     category="Epic",
     url="https://shadowfight.fandom.com/wiki/Widow_(SF4)",
     image_url="https://static.wikia.nocookie.net/shadowfight/images/e/e0/Preview_art_Widow_base.png",
@@ -336,6 +368,7 @@ MIDNIGHT = Character(
 RAIKICHI = Character(
     name="Raikichi",
     faction="Heralds",
+    isEmote=False,
     category="Epic",
     url="https://shadowfight.fandom.com/wiki/Raikichi",
     image_url="https://static.wikia.nocookie.net/shadowfight/images/9/9a/Preview_art_Raikichi_base.png",
@@ -353,6 +386,7 @@ ITU = Character(
 SHOGUN = Character(
     name="Shogun",
     faction="Heralds",
+    isEmote=False,
     category="Legendary",
     url="https://shadowfight.fandom.com/wiki/Shogun_(SF4)",
     image_url="https://static.wikia.nocookie.net/shadowfight/images/2/22/Preview_art_Shogun_base.png",
@@ -419,6 +453,7 @@ LORD_GUIDEON = Character(
 GRAND_INQUISITOR = Character(
     name="Grand Inquisitor",
     faction="Legion",
+    isEmote=False,
     category="Epic",
     url="https://shadowfight.fandom.com/wiki/Grand_Inquisitor",
     image_url="https://static.wikia.nocookie.net/shadowfight/images/2/2f/Preview_art_inquisitor_base.png",
@@ -436,6 +471,7 @@ NONNA = Character(
     name="Nonna",
     faction="Legion",
     isShadow=False,
+    isEmote=False,
     category="Legendary",
     url="https://shadowfight.fandom.com/wiki/Nonna_(SF4)",
     image_url="https://static.wikia.nocookie.net/shadowfight/images/3/34/Preview_art_Nonna_base.png",

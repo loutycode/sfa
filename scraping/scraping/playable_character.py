@@ -39,6 +39,9 @@ class PlayableCharacter:
             ),
             None,
         )
+        self.emotes_h2 = next(
+            filter(lambda h2: h2.get_text("", strip=True) == "Emotes[]", self.H2S), None
+        )
 
     def unique_abilities(self):
         if self.uniqueAbilities_h2.find_next_sibling().name == "div":
@@ -930,17 +933,7 @@ class PlayableCharacter:
                                     },
                                 }
                             )
-                # data[weapon_h3.text.strip().replace("[]", "")][categories[i]].append(
-                #     {
-                #         "name": "",
-                #         "stats": {
-                #             "icons": [{"icon": "", "percentage": 0}],
-                #             "description": "",
-                #         },
-                #         "icon": "",
-                #         "preview": "",
-                #     }
-                # )
+
             else:
                 for tr in weapon_trs[1:]:
                     tds = tr.find_all("td")
@@ -1004,9 +997,184 @@ class PlayableCharacter:
                     )
 
         # STANCES: section[2]
-        # stance_h3 = sections[2]
+        stance_h3 = sections[2]
+        stance_divs = stance_h3.find_next_sibling("div").find_all(
+            "div", recursive=False
+        )
+        stance_categories = [
+            li.get_text("", strip=True) for li in stance_divs[0].find_all("li")
+        ]
+
+        for i, div in enumerate(stance_divs[1:]):
+            table = div.find("table")
+            trs = table.find_all("tr")
+
+            data[stance_h3.text.strip().replace("[]", "")][stance_categories[i]] = []
+            for tr in trs[1:]:
+                for td in tr.find_all("td"):
+                    if not td.find("a"):
+                        continue
+
+                    # a_s = td.find_all("a")
+                    spans = td.find_all("span", recursive=False)
+
+                    stance = {
+                        "image": spans[0].find("a").get("href"),
+                        "name": spans[1].get_text(" ", strip=True),
+                        "previews": [
+                            {
+                                "original": td.find("div")
+                                .find_all("span")[0]
+                                .find("a")
+                                .get("href")
+                            }
+                        ],
+                    }
+
+                    if td.find("div").find_all("div")[1].get_text("", strip=True) != "":
+                        stance["previews"].append(
+                            {
+                                td.find("div")
+                                .find_all("div")[1]
+                                .get_text("", strip=True): td.find("div")
+                                .find_all("div")[0]
+                                .find("span")
+                                .find("a")
+                                .get("href")
+                            }
+                        )
+
+                    data[stance_h3.text.strip().replace("[]", "")][
+                        stance_categories[i]
+                    ].append(stance)
+
         # VICTORY POSES: section[3]
+        victoryPose_h3 = sections[3]
+
+        victoryPose_divs = victoryPose_h3.find_next_sibling("div").find_all(
+            "div", recursive=False
+        )
+        victoryPose_categories = [
+            li.get_text("", strip=True) for li in victoryPose_divs[0].find_all("li")
+        ]
+
+        for i, div in enumerate(victoryPose_divs[1:]):
+            table = div.find("table")
+            trs = table.find_all("tr")
+
+            data[victoryPose_h3.text.strip().replace("[]", "")][
+                victoryPose_categories[i]
+            ] = []
+            for tr in trs[1:]:
+                for td in tr.find_all("td"):
+                    if not td.find("a"):
+                        continue
+
+                    # a_s = td.find_all("a")
+                    spans = td.find_all("span", recursive=False)
+
+                    victoryPose = {
+                        "image": spans[0].find("a").get("href"),
+                        "name": spans[1].get_text(" ", strip=True),
+                        "previews": [
+                            {
+                                "original": td.find("div")
+                                .find_all("span")[0]
+                                .find("a")
+                                .get("href")
+                            }
+                        ],
+                    }
+
+                    if td.find("div").find_all("div")[1].get_text("", strip=True) != "":
+                        victoryPose["previews"].append(
+                            {
+                                td.find("div")
+                                .find_all("div")[1]
+                                .get_text("", strip=True): td.find("div")
+                                .find_all("div")[0]
+                                .find("span")
+                                .find("a")
+                                .get("href")
+                            }
+                        )
+
+                    data[victoryPose_h3.text.strip().replace("[]", "")][
+                        victoryPose_categories[i]
+                    ].append(victoryPose)
         # TAUNTS: section[4]
+        taunt_h3 = sections[4]
+
+        taunt_divs = taunt_h3.find_next_sibling("div").find_all("div", recursive=False)
+        taunt_categories = [
+            li.get_text("", strip=True) for li in taunt_divs[0].find_all("li")
+        ]
+
+        for i, div in enumerate(taunt_divs[1:]):
+            table = div.find("table")
+            trs = table.find_all("tr")
+
+            data[taunt_h3.text.strip().replace("[]", "")][taunt_categories[i]] = []
+            for tr in trs[1:]:
+                for td in tr.find_all("td"):
+                    if not td.find("a"):
+                        continue
+
+                    spans = td.find_all("span", recursive=False)
+
+                    taunt = {
+                        "image": spans[0].find("a").get("href"),
+                        "name": spans[1].get_text(" ", strip=True),
+                        "previews": [
+                            {
+                                "original": td.find("div")
+                                .find_all("span")[0]
+                                .find("a")
+                                .get("href")
+                            }
+                        ],
+                    }
+
+                    if td.find("div").find_all("div")[1].get_text("", strip=True) != "":
+                        taunt["previews"].append(
+                            {
+                                td.find("div")
+                                .find_all("div")[1]
+                                .get_text("", strip=True): td.find("div")
+                                .find_all("div")[0]
+                                .find("span")
+                                .find("a")
+                                .get("href")
+                            }
+                        )
+
+                    data[taunt_h3.text.strip().replace("[]", "")][
+                        taunt_categories[i]
+                    ].append(taunt)
 
         return data
         return [th.get_text("", strip=True) for th in skin_trs[0].find_all("th")]
+
+    def emotes(self):
+        table = (
+            self.emotes_h2.find_next_sibling("table")
+            if self.emotes_h2.find_next_sibling("table")
+            else self.emotes_h2.find_next_sibling("div").find("table")
+        )
+        trs = table.find_all("tr")
+
+        data = []
+        for tr in trs[1:]:
+            for i, td in enumerate(tr.find_all("td")):
+                if not td.find("a"):
+                    continue
+
+                data.append(
+                    {
+                        "image": td.find("span", recursive=False).find("a").get("href"),
+                        "name": f"emote {i + 1}",
+                        "preview": td.find("div").find("span").find("a").get("href"),
+                    }
+                )
+
+        return data
